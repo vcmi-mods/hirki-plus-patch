@@ -2,7 +2,7 @@
 	"core:phoenix" : {
 		"abilities" : {
 			"rebirth" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "rebirth",
 				"addInfo" : {
 					"guaranteed" : false
@@ -23,7 +23,7 @@
 				]
 			},
 			"rebirth_luck_minus_1" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "rebirth",
 				"addInfo" : {
 					"guaranteed" : false
@@ -39,7 +39,7 @@
 				]
 			},
 			"rebirth_luck_minus_2" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "rebirth",
 				"addInfo" : {
 					"guaranteed" : false
@@ -55,7 +55,7 @@
 				]
 			},
 			"rebirth_luck_minus_3" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "rebirth",
 				"addInfo" : {
 					"guaranteed" : false
@@ -70,7 +70,7 @@
 				]
 			},
 			"rebirth_luck_1" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "rebirth",
 				"addInfo" : {
 					"guaranteed" : false
@@ -86,7 +86,7 @@
 				]
 			},
 			"rebirth_luck_2" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "rebirth",
 				"addInfo" : {
 					"guaranteed" : false
@@ -102,7 +102,7 @@
 				]
 			},
 			"rebirth_luck_3" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "rebirth",
 				"addInfo" : {
 					"guaranteed" : false

@@ -156,7 +156,7 @@
 								]
 							},
 							"scheduleStageTwo" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage2"
@@ -381,7 +381,7 @@
 								]
 							},
 							"scheduleStageTwo" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage2"
@@ -606,7 +606,7 @@
 								]
 							},
 							"scheduleStageTwo" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage2"
@@ -937,7 +937,7 @@
 								]
 							},
 							"scheduleStageTwo" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage2"
@@ -1304,7 +1304,7 @@
 								]
 							},
 							"scheduleStage3" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage3"
@@ -1630,7 +1630,7 @@
 								]
 							},
 							"scheduleStage3" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage3"
@@ -1956,7 +1956,7 @@
 								]
 							},
 							"scheduleStage3" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage3"
@@ -2282,7 +2282,7 @@
 								]
 							},
 							"scheduleStage3" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage3"
@@ -2634,7 +2634,7 @@
 								]
 							},
 							"scheduleStage4" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage4"
@@ -2930,7 +2930,7 @@
 								]
 							},
 							"scheduleStage4" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage4"
@@ -3226,7 +3226,7 @@
 								]
 							},
 							"scheduleStage4" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage4"
@@ -3522,7 +3522,7 @@
 								]
 							},
 							"scheduleStage4" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage4"
@@ -3844,7 +3844,7 @@
 								]
 							},
 							"scheduleStage5" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage5"
@@ -4110,7 +4110,7 @@
 								]
 							},
 							"scheduleStage5" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage5"
@@ -4376,7 +4376,7 @@
 								]
 							},
 							"scheduleStage5" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage5"
@@ -4642,7 +4642,7 @@
 								]
 							},
 							"scheduleStage5" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage5"
@@ -4934,7 +4934,7 @@
 								]
 							},
 							"scheduleStage6" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage6"
@@ -5170,7 +5170,7 @@
 								]
 							},
 							"scheduleStage6" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage6"
@@ -5406,7 +5406,7 @@
 								]
 							},
 							"scheduleStage6" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage6"
@@ -5642,7 +5642,7 @@
 								]
 							},
 							"scheduleStage6" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage6"
@@ -5904,7 +5904,7 @@
 								]
 							},
 							"scheduleStage7" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage7"
@@ -6110,7 +6110,7 @@
 								]
 							},
 							"scheduleStage7" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage7"
@@ -6316,7 +6316,7 @@
 								]
 							},
 							"scheduleStage7" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage7"
@@ -6522,7 +6522,7 @@
 								]
 							},
 							"scheduleStage7" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage7"
@@ -6754,7 +6754,7 @@
 								]
 							},
 							"scheduleStage8" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage8"
@@ -6930,7 +6930,7 @@
 								]
 							},
 							"scheduleStage8" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage8"
@@ -7106,7 +7106,7 @@
 								]
 							},
 							"scheduleStage8" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage8"
@@ -7282,7 +7282,7 @@
 								]
 							},
 							"scheduleStage8" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage8"
@@ -7484,7 +7484,7 @@
 								]
 							},
 							"scheduleStage9" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage9"
@@ -7630,7 +7630,7 @@
 								]
 							},
 							"scheduleStage9" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage9"
@@ -7776,7 +7776,7 @@
 								]
 							},
 							"scheduleStage9" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage9"
@@ -7922,7 +7922,7 @@
 								]
 							},
 							"scheduleStage9" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage9"
@@ -8094,7 +8094,7 @@
 								]
 							},
 							"scheduleStage10" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage10"
@@ -8210,7 +8210,7 @@
 								]
 							},
 							"scheduleStage10" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage10"
@@ -8326,7 +8326,7 @@
 								]
 							},
 							"scheduleStage10" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage10"
@@ -8442,7 +8442,7 @@
 								]
 							},
 							"scheduleStage10" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage10"
@@ -8584,7 +8584,7 @@
 								]
 							},
 							"refreshStage10" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage10"
@@ -8670,7 +8670,7 @@
 								]
 							},
 							"refreshStage10" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage10"
@@ -8756,7 +8756,7 @@
 								]
 							},
 							"refreshStage10" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage10"
@@ -8842,7 +8842,7 @@
 								]
 							},
 							"refreshStage10" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "enchanted",
 								"addInfo" : {
 									"spell" : "spell.acidBurstStage10"
