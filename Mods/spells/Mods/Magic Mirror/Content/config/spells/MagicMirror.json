@@ -28,7 +28,7 @@
 								"val" : 20,
 								"duration" : "N_TURNS",
 								"type" : "MAGIC_MIRROR",
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							}
 						}
 					}
@@ -49,7 +49,7 @@
 								"val" : 20,
 								"duration" : "N_TURNS",
 								"type" : "MAGIC_MIRROR",
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							}
 						}
 					}
@@ -70,13 +70,13 @@
 								"val" : 25,
 								"duration" : "N_TURNS",
 								"type" : "MAGIC_MIRROR",
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							},
 							"magicResistance" : {
 								"duration" : "N_TURNS",
 								"type" : "MAGIC_RESISTANCE",
 								"val" : 15,
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							}
 						}
 					}
@@ -97,13 +97,13 @@
 								"val" : 25,
 								"duration" : "N_TURNS",
 								"type" : "MAGIC_MIRROR",
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							},
 							"magicResistance" : {
 								"duration" : "N_TURNS",
 								"type" : "MAGIC_RESISTANCE",
 								"val" : 20,
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							}
 						}
 					}

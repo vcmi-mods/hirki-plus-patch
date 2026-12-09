@@ -27,7 +27,7 @@
 							"moraleMin" : {
 								"type" : "MORALE",
 								"duration" : "N_TURNS",
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							}
 						}
 					}

@@ -40,13 +40,13 @@
 				"type" : "SPELL",
 				"subtype" : "spell.hppArmageddonsBladeArmageddon",
 				"val" : 3,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 			"hppFireProtection" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"subtype" : "spellSchool.fire",
 				"val" : 75,
-				"valueType" : "INDEPENDENT_MAX",
+				"valueType" : "AT_LEAST",
 				"propagator" : "BATTLE_WIDE",
 				"limiters" : [
 					"noneOf",
