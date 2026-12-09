@@ -27,7 +27,7 @@
 							"luckMin" : {
 								"type" : "LUCK",
 								"duration" : "N_TURNS",
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							}
 						}
 					}

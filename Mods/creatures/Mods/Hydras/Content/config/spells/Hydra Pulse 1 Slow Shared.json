@@ -55,7 +55,7 @@
 							},
 							"stacksSpeedFloor" : {
 								"type" : "STACKS_SPEED",
-								"valueType" : "INDEPENDENT_MAX",
+								"valueType" : "AT_LEAST",
 								"val" : 2,
 								"duration" : "ONE_BATTLE"
 							}
@@ -88,7 +88,7 @@
 							},
 							"stacksSpeedFloor" : {
 								"type" : "STACKS_SPEED",
-								"valueType" : "INDEPENDENT_MAX",
+								"valueType" : "AT_LEAST",
 								"val" : 2,
 								"duration" : "ONE_BATTLE"
 							}
@@ -121,7 +121,7 @@
 							},
 							"stacksSpeedFloor" : {
 								"type" : "STACKS_SPEED",
-								"valueType" : "INDEPENDENT_MAX",
+								"valueType" : "AT_LEAST",
 								"val" : 2,
 								"duration" : "ONE_BATTLE"
 							}
@@ -154,7 +154,7 @@
 							},
 							"stacksSpeedFloor" : {
 								"type" : "STACKS_SPEED",
-								"valueType" : "INDEPENDENT_MAX",
+								"valueType" : "AT_LEAST",
 								"val" : 2,
 								"duration" : "ONE_BATTLE"
 							}

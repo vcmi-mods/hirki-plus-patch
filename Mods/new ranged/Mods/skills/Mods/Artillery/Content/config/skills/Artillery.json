@@ -11,7 +11,7 @@
 							"creature" : "ballista"
 						}
 					],
-					"valueType" : "INDEPENDENT_MIN"
+					"valueType" : "AT_MOST"
 				},
 				"cannonExtra" : {
 					"subtype" : "cannon",
@@ -32,7 +32,7 @@
 							"creature" : "cannon"
 						}
 					],
-					"valueType" : "INDEPENDENT_MIN"
+					"valueType" : "AT_MOST"
 				},
 				"manualControlCannon" : {
 					"type" : "MANUAL_CONTROL",
@@ -92,7 +92,7 @@
 					"type" : "DAMAGE_RECEIVED_CAP",
 					"propagator" : "ARMY",
 					"val" : 50,
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
@@ -110,7 +110,7 @@
 					"type" : "DAMAGE_RECEIVED_CAP",
 					"propagator" : "ARMY",
 					"val" : 40,
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
@@ -174,7 +174,7 @@
 					"type" : "DAMAGE_RECEIVED_CAP",
 					"propagator" : "ARMY",
 					"val" : 40,
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
@@ -192,7 +192,7 @@
 					"type" : "DAMAGE_RECEIVED_CAP",
 					"propagator" : "ARMY",
 					"val" : 30,
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
@@ -256,7 +256,7 @@
 					"type" : "DAMAGE_RECEIVED_CAP",
 					"propagator" : "ARMY",
 					"val" : 30,
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
@@ -274,7 +274,7 @@
 					"type" : "DAMAGE_RECEIVED_CAP",
 					"propagator" : "ARMY",
 					"val" : 20,
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",

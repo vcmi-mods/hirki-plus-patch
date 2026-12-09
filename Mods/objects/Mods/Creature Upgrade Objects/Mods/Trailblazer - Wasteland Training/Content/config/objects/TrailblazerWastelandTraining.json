@@ -40,7 +40,7 @@
 								],
 								"type" : "BASE_TILE_MOVEMENT_COST",
 								"val" : 75,
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							}
 						],
 						"limiter" : {
@@ -96,7 +96,7 @@
 								],
 								"type" : "BASE_TILE_MOVEMENT_COST",
 								"val" : 75,
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							}
 						],
 						"limiter" : {
@@ -147,7 +147,7 @@
 								],
 								"type" : "BASE_TILE_MOVEMENT_COST",
 								"val" : 75,
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							}
 						],
 						"limiter" : {
@@ -198,7 +198,7 @@
 								],
 								"type" : "BASE_TILE_MOVEMENT_COST",
 								"val" : 75,
-								"valueType" : "INDEPENDENT_MAX"
+								"valueType" : "AT_LEAST"
 							}
 						],
 						"message" : "{Trailblazer}\n\n\"I know these wastelands like the back of my hand. Even if I haven't been somewhere, I'll figure out how to find the way. I suppose I could tag along with you for a week if you need a hand,\" says the man in this tent."

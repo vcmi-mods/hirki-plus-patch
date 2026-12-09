@@ -8,7 +8,7 @@
 				"damageCap" : {
 					"type" : "DAMAGE_RECEIVED_CAP",
 					"propagator" : "ARMY",
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
@@ -43,7 +43,7 @@
 					"type" : "DAMAGE_RECEIVED_CAP",
 					"propagator" : "ARMY",
 					"val" : 20,
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
