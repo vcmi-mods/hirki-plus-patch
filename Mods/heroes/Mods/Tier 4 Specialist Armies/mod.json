@@ -11,9 +11,6 @@
 		"hota.factory",
 		"hota.bulwark"
 	],
-	"compatibility" : {
-		"min" : "1.7.4"
-	},
 	"heroes" : [
 		"config/heroes/Tier4SpecialistArmies.json"
 	],

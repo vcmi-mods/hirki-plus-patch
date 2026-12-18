@@ -4,9 +4,6 @@
 	"author" : "bew_",
 	"version" : "1.0.0",
 	"modType" : "Spells",
-	"compatibility" : {
-		"min" : "1.7.4"
-	},
 	"depends" : [
 		"hota"
 	],

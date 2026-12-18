@@ -9,9 +9,6 @@
 		"hota.wastelandterrain",
 		"hota.mapobjects"
 	],
-	"compatibility" : {
-		"min" : "1.7.4"
-	},
 	"objects" : [
 		"config/objects/CampfireLuckScaling.json",
 		"config/objects/CorpseLuckScaling.json",

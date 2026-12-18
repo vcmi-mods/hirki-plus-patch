@@ -9,9 +9,6 @@
 		"hota.artifacts",
 		"hirki-plus-patch.skills.estates"
 	],
-	"compatibility" : {
-		"min" : "1.7.4"
-	},
 	"artifacts" : [
 		"config/artifacts/GoldenGoose.json"
 	],
