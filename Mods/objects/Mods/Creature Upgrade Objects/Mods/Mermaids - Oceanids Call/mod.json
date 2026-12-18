@@ -8,9 +8,6 @@
 		"hota",
 		"hota.cove"
 	],
-	"compatibility" : {
-		"min" : "1.7.4"
-	},
 	"english" : {
 		"translations" : [
 			"config/translation/hpp/english/game.json"

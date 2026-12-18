@@ -7,9 +7,6 @@
 	"depends" : [
 		"hota"
 	],
-	"compatibility" : {
-		"min" : "1.7.4"
-	},
 	"changelog" : {
 		"1.1.0" : [
 			"Initial release."

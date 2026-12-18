@@ -8,9 +8,6 @@
 		"hota",
 		"hota.artifacts"
 	],
-	"compatibility" : {
-		"min" : "1.7.4"
-	},
 	"artifacts" : [
 		"config/artifacts/MovementArtifactClassOverrides.json",
 		"config/artifacts/ReinforcementsBoots.json"

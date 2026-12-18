@@ -6,7 +6,7 @@ The mod focuses on making underused creatures, skills, spells, heroes, war machi
 
 ## Requirements
 
-- VCMI 1.7.4 or newer
+- VCMI 1.8.0 or newer
 - Horn of the Abyss on VCMI
 
 ## This mod includes

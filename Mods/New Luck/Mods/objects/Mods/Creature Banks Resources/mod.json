@@ -7,9 +7,6 @@
 	"depends" : [
 		"hota"
 	],
-	"compatibility" : {
-		"min" : "1.7.4"
-	},
 	"objects" : [
 		"config/objects/CryptLuckScaling.json",
 		"config/objects/BlackTowerLuckScaling.json",

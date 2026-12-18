@@ -7,9 +7,6 @@
 	"depends" : [
 		"hota"
 	],
-	"compatibility" : {
-		"min" : "1.7.4"
-	},
 	"polish" : {
 		"name" : "Obiekty",
 		"description" : "Moduły obiektów mapy dla Hirki Plus Patch.\n\nTen moduł nadrzędny grupuje opcjonalne zmiany dotyczące obiektów mapy przygody. Moduły te mogą rozwijać istniejące obiekty, dodawać nową logikę nagród, zmieniać rezultaty banków stworzeń albo wprowadzać dodatkowe interakcje na mapie, zachowując pierwotną tożsamość i rolę danego obiektu, gdy tylko jest to możliwe.\n\nSzczegółowe wartości nagród, zasady wizyt, zakres działania obiektów i uwagi kompatybilności są opisane w modułach podrzędnych.\n\n## Aktualne moduły obiektów\n\n* **Obiekty ulepszające jednostki** — kolekcja modułów obiektów mapy przygody, które dodają darmowe ulepszenia lub transmutacje jednostek, podobnie jak **Stajnie** mogą ulepszać **Kawalerzystów** w **Czempionów** bez kosztu surowców.\n* **Barłóg — Nagroda Hydr** — zmienia **Barłóg** w nagrodę banku stworzeń w klimacie Fortecy, zastępując złoto **Hydrami**, ale zachowując oryginalnych strażników, wygląd, układ, rozmieszczenie terenowe i zachowanie obiektu."
