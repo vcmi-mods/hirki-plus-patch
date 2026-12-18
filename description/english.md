@@ -71,7 +71,7 @@ H.P.P. is built to work alongside **Horn of the Abyss** on VCMI and uses the con
 
 ## Compatibility and Localization
 
-_Hirki Plus Patch (H.P.P.)_ requires **VCMI 1.7.4 or newer** and depends on **Horn of the Abyss**. The mod was developed and tested for the VCMI 1.7.x line.
+_Hirki Plus Patch (H.P.P.)_ requires **VCMI 1.8.0 or newer** and depends on **Horn of the Abyss**.
 
 H.P.P. is built as a modular patch for HotA on VCMI, with individual submodules describing their own detailed mechanics, thresholds, values, and compatibility notes.
 
