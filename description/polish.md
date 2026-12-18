@@ -116,8 +116,8 @@ systemach rozgrywki zapewnianych przez HotA.
 
 ## Kompatybilność i lokalizacja
 
-_Hirki Plus Patch (H.P.P.)_ wymaga **VCMI 1.7.4 lub nowszego** oraz **Horn of
-the Abyss**. Mod był przygotowywany i testowany z myślą o linii VCMI 1.7.x.
+_Hirki Plus Patch (H.P.P.)_ wymaga **VCMI 1.8.0 lub nowszego** oraz **Horn of
+the Abyss**.
 
 H.P.P. jest modularnym patchem dla HotA na VCMI, a poszczególne submoduły
 opisują własne szczegółowe mechaniki, progi, wartości i uwagi dotyczące
