@@ -34,12 +34,12 @@
 		"speed" : 0,
 		"abilities" : {
 			"inactive" : {
-				"icon" : "zvs/Lib1.res/inactive",
+				"icon" : "hplus/new_ranged/abilities/inactive.png",
 				"type" : "NOT_ACTIVE",
 				"description" : "{Not Active}\nThe Ammo Cart is passive and takes no turns."
 			},
 			"noLuck" : {
-				"icon" : "hotaGameBalance/creatures/noLuck.png",
+				"icon" : "hplus/new_ranged/abilities/noLuck.png",
 				"type" : "NO_LUCK",
 				"description" : "{No Luck}\nThe Ammo Cart is unaffected by luck."
 			},
@@ -54,7 +54,7 @@
 				"hidden" : true
 			},
 			"siegeWeapon" : {
-				"icon" : "zvs/Lib1.res/cart",
+				"icon" : "hplus/new_ranged/abilities/cart.png",
 				"type" : "SIEGE_WEAPON",
 				"description" : "{Ammunition Supply}\nGrants allied shooters {+5 shots} per battle."
 			}

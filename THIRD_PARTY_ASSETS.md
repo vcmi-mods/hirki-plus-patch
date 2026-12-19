@@ -43,3 +43,8 @@ This also applies to dependencies and references such as `hota`, `hota.cove`, `h
 ## Planescape: Torment
 
 - **Ice Storm** — visual reconstruction of the `Stygian Ice Storm` spell from Planescape: Torment. The HPP artwork and fullscreen animation were recreated for HPP based on the original visual design and animation sequence rather than by directly reusing the original Planescape: Torment animation frames or icon assets.
+
+## Ammo Cart ability icons
+
+- `inactive.png` and `cart.png` come from [VCMI Extras](https://github.com/vcmi-mods/vcmi-extras/tree/vcmi-1.8/Mods/bonusIcons), Bonus and Ability Icons by Andruids. Both files are unchanged copies from `Lib1.res`.
+- [`noLuck.png`](https://github.com/vcmi-mods/horn-of-the-abyss/blob/vcmi-1.8/mods/gameBalance/mods/creatures/content/sprites/hotaGameBalance/creatures/noLuck.png) comes from HotA Game Balance for VCMI. The HotA port credits the HotA Crew for the assets and lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) in its manifest. The PNG is unchanged.
