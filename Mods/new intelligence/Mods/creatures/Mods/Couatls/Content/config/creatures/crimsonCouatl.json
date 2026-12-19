@@ -120,7 +120,7 @@
 			},
 			"intelligenceCrimsonCouatlAdvancedT1" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 15,
+				"val" : 5,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -143,7 +143,7 @@
 			},
 			"intelligenceCrimsonCouatlAdvancedT5" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 12,
+				"val" : 4,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -166,7 +166,7 @@
 			},
 			"intelligenceCrimsonCouatlAdvancedT10" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 9,
+				"val" : 3,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -189,7 +189,7 @@
 			},
 			"intelligenceCrimsonCouatlAdvancedT18" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 9,
+				"val" : 3,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -210,32 +210,9 @@
 				},
 				"stacking" : "intelligenceCrimsonCouatlAdvancedT18"
 			},
-			"intelligenceCrimsonCouatlAdvancedT30" : {
-				"type" : "COMBAT_MANA_BONUS",
-				"val" : 5,
-				"propagator" : "HERO",
-				"limiters" : [
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "COMBAT_MANA_BONUS",
-						"bonusSourceType" : "SECONDARY_SKILL",
-						"bonusSourceID" : "secondarySkill.intelligence",
-						"bonusMinValue" : 10,
-						"bonusMaxValue" : 15
-					}
-				],
-				"updater" : {
-					"type" : "TIMES_ARMY_SIZE",
-					"filteredCreature" : "hota.factory:crimsonCouatl",
-					"minimum" : 0,
-					"maximum" : 1,
-					"stepSize" : 30
-				},
-				"stacking" : "intelligenceCrimsonCouatlAdvancedT30"
-			},
 			"intelligenceCrimsonCouatlExpertT1" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 20,
+				"val" : 5,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -258,7 +235,7 @@
 			},
 			"intelligenceCrimsonCouatlExpertT5" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 16,
+				"val" : 4,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -281,7 +258,7 @@
 			},
 			"intelligenceCrimsonCouatlExpertT10" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 12,
+				"val" : 3,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -304,7 +281,7 @@
 			},
 			"intelligenceCrimsonCouatlExpertT18" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 12,
+				"val" : 3,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -324,29 +301,6 @@
 					"stepSize" : 18
 				},
 				"stacking" : "intelligenceCrimsonCouatlExpertT18"
-			},
-			"intelligenceCrimsonCouatlExpertT30" : {
-				"type" : "COMBAT_MANA_BONUS",
-				"val" : 5,
-				"propagator" : "HERO",
-				"limiters" : [
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "COMBAT_MANA_BONUS",
-						"bonusSourceType" : "SECONDARY_SKILL",
-						"bonusSourceID" : "secondarySkill.intelligence",
-						"bonusMinValue" : 15,
-						"bonusMaxValue" : 15
-					}
-				],
-				"updater" : {
-					"type" : "TIMES_ARMY_SIZE",
-					"filteredCreature" : "hota.factory:crimsonCouatl",
-					"minimum" : 0,
-					"maximum" : 1,
-					"stepSize" : 30
-				},
-				"stacking" : "intelligenceCrimsonCouatlExpertT30"
 			},
 			"intelligenceCrimsonCouatlBasicTailPlus" : {
 				"type" : "COMBAT_MANA_BONUS",
@@ -392,96 +346,6 @@
 					"stepSize" : 1
 				},
 				"stacking" : "intelligenceCrimsonCouatlBasicTailMinus"
-			},
-			"intelligenceCrimsonCouatlAdvancedTailPlus" : {
-				"type" : "COMBAT_MANA_BONUS",
-				"val" : 5,
-				"propagator" : "HERO",
-				"limiters" : [
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "COMBAT_MANA_BONUS",
-						"bonusSourceType" : "SECONDARY_SKILL",
-						"bonusSourceID" : "secondarySkill.intelligence",
-						"bonusMinValue" : 10,
-						"bonusMaxValue" : 15
-					}
-				],
-				"updater" : {
-					"type" : "TIMES_ARMY_SIZE",
-					"filteredCreature" : "hota.factory:crimsonCouatl",
-					"minimum" : 0,
-					"stepSize" : 1
-				},
-				"stacking" : "intelligenceCrimsonCouatlAdvancedTailPlus"
-			},
-			"intelligenceCrimsonCouatlAdvancedTailMinus" : {
-				"type" : "COMBAT_MANA_BONUS",
-				"val" : -5,
-				"propagator" : "HERO",
-				"limiters" : [
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "COMBAT_MANA_BONUS",
-						"bonusSourceType" : "SECONDARY_SKILL",
-						"bonusSourceID" : "secondarySkill.intelligence",
-						"bonusMinValue" : 10,
-						"bonusMaxValue" : 15
-					}
-				],
-				"updater" : {
-					"type" : "TIMES_ARMY_SIZE",
-					"filteredCreature" : "hota.factory:crimsonCouatl",
-					"minimum" : 0,
-					"maximum" : 39,
-					"stepSize" : 1
-				},
-				"stacking" : "intelligenceCrimsonCouatlAdvancedTailMinus"
-			},
-			"intelligenceCrimsonCouatlExpertTailPlus" : {
-				"type" : "COMBAT_MANA_BONUS",
-				"val" : 5,
-				"propagator" : "HERO",
-				"limiters" : [
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "COMBAT_MANA_BONUS",
-						"bonusSourceType" : "SECONDARY_SKILL",
-						"bonusSourceID" : "secondarySkill.intelligence",
-						"bonusMinValue" : 15,
-						"bonusMaxValue" : 15
-					}
-				],
-				"updater" : {
-					"type" : "TIMES_ARMY_SIZE",
-					"filteredCreature" : "hota.factory:crimsonCouatl",
-					"minimum" : 0,
-					"stepSize" : 1
-				},
-				"stacking" : "intelligenceCrimsonCouatlExpertTailPlus"
-			},
-			"intelligenceCrimsonCouatlExpertTailMinus" : {
-				"type" : "COMBAT_MANA_BONUS",
-				"val" : -5,
-				"propagator" : "HERO",
-				"limiters" : [
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "COMBAT_MANA_BONUS",
-						"bonusSourceType" : "SECONDARY_SKILL",
-						"bonusSourceID" : "secondarySkill.intelligence",
-						"bonusMinValue" : 15,
-						"bonusMaxValue" : 15
-					}
-				],
-				"updater" : {
-					"type" : "TIMES_ARMY_SIZE",
-					"filteredCreature" : "hota.factory:crimsonCouatl",
-					"minimum" : 0,
-					"maximum" : 39,
-					"stepSize" : 1
-				},
-				"stacking" : "intelligenceCrimsonCouatlExpertTailMinus"
 			}
 		}
 	}

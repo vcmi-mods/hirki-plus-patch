@@ -97,7 +97,7 @@
 			},
 			"intelligenceCouatlAdvancedArmyTotalT1" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 12,
+				"val" : 4,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -120,7 +120,7 @@
 			},
 			"intelligenceCouatlAdvancedArmyTotalT6" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 9,
+				"val" : 3,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -143,7 +143,7 @@
 			},
 			"intelligenceCouatlAdvancedArmyTotalT12" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 6,
+				"val" : 2,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -166,7 +166,7 @@
 			},
 			"intelligenceCouatlAdvancedArmyTotalT20" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 9,
+				"val" : 3,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -189,7 +189,7 @@
 			},
 			"intelligenceCouatlExpertArmyTotalT1" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 16,
+				"val" : 4,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -212,7 +212,7 @@
 			},
 			"intelligenceCouatlExpertArmyTotalT6" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 12,
+				"val" : 3,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -235,7 +235,7 @@
 			},
 			"intelligenceCouatlExpertArmyTotalT12" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 8,
+				"val" : 2,
 				"propagator" : "HERO",
 				"limiters" : [
 					{
@@ -258,7 +258,7 @@
 			},
 			"intelligenceCouatlExpertArmyTotalT20" : {
 				"type" : "COMBAT_MANA_BONUS",
-				"val" : 12,
+				"val" : 3,
 				"propagator" : "HERO",
 				"limiters" : [
 					{

@@ -10,8 +10,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -53,8 +51,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -96,8 +92,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -139,8 +133,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -182,8 +174,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -225,8 +215,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -268,8 +256,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -311,8 +297,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -354,8 +338,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -397,8 +379,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -440,8 +420,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -483,8 +461,6 @@
 							"weeks" : 1,
 							"visitors" : true
 						},
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {

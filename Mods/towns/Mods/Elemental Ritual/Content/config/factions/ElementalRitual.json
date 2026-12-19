@@ -6,8 +6,6 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"selectMode" : "selectPlayer",
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -218,8 +216,6 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"selectMode" : "selectPlayer",
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -300,8 +296,6 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"selectMode" : "selectPlayer",
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -382,8 +376,6 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"selectMode" : "selectPlayer",
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -464,8 +456,6 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"selectMode" : "selectPlayer",
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -611,8 +601,6 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"selectMode" : "selectPlayer",
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -693,8 +681,6 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"selectMode" : "selectPlayer",
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -775,8 +761,6 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"selectMode" : "selectPlayer",
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -857,8 +841,6 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"selectMode" : "selectPlayer",
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -939,8 +921,6 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"selectMode" : "selectPlayer",
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
@@ -1021,8 +1001,6 @@
 					"configuration" : {
 						"visitMode" : "once",
 						"selectMode" : "selectPlayer",
-						"onEmptyMessage" : "",
-						"onVisitedMessage" : "",
 						"rewards" : [
 							{
 								"limiter" : {
