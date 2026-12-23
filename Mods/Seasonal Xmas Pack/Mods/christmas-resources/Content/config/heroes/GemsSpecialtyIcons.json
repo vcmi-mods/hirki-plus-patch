@@ -1,6 +1,8 @@
 {
   "core:saurug": {
     "images": {
+      "large": "",
+      "small": "",
       "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHRISTMAS_BAUBLES_GEMS_44x44.png",
       "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHRISTMAS_BAUBLES_GEMS_32x32.png"
     },

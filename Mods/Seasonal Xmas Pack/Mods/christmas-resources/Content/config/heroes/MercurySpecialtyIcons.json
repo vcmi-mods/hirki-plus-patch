@@ -1,6 +1,8 @@
 {
   "core:rissa": {
     "images": {
+      "large": "",
+      "small": "",
       "specialtyLarge": "xmas/christmas-resources/specialtyBlank_ENAMEL_POT_MERCURY_44x44.png",
       "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_ENAMEL_POT_MERCURY_32x32.png"
     },

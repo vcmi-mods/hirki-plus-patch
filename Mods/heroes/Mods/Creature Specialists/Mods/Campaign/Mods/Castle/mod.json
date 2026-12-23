@@ -12,6 +12,7 @@
 	"author" : "bew_",
 	"modType" : "Heroes",
 	"depends" : [
+		"hirki-plus-patch.heroes.creature specialists",
 		"hota",
 		"hota.gamebalance.heroes",
 		"hota.gamebalance.startingsarmies",
