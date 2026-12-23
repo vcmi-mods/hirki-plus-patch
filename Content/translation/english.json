@@ -10,7 +10,6 @@
 	"artifact.hirki-plus-patch.new ranged.hirkyAmmoCartArtifact.name" : "Ammo Cart",
 	"building.hirki-plus-patch.seasonal xmas pack.inferno.inferno.xmasCastleCapitolVisual.description" : "Technical visual variant for Castle with Capitol. No extra building benefits.",
 	"building.hirki-plus-patch.seasonal xmas pack.inferno.inferno.xmasCastleCapitolVisual.name" : "Castle",
-	"christmasStockingScholar.visit" : "Inside the Christmas stocking, you find a magical gift — the gift of knowledge. Would you like to accept it?",
 	"creatureBanksResources.beholdersSanctuary.t1.base" : "{Beholders' Sanctuary}\n\nAfter defeating the guards, you receive {3000 gold} and a {Minor-class artifact}: %s.",
 	"creatureBanksResources.beholdersSanctuary.t1.success" : "{Beholders' Sanctuary}\n\nLuck favors your search. You receive {5000 gold} and a {Minor-class artifact}: %s.",
 	"creatureBanksResources.beholdersSanctuary.t2.base" : "{Beholders' Sanctuary}\n\nAfter defeating the guards, you receive {5000 gold} and a {Minor-class artifact}: %s.",
