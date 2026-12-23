@@ -1,0 +1,196 @@
+{
+	"core:vokial" : {
+		"army" : [
+			{
+				"creature" : "vampire",
+				"min" : 2,
+				"max" : 4
+			},
+			{
+				"creature" : "walkingDead",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "walkingDead",
+				"min" : 6,
+				"max" : 8
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppVampireFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:vampireLord",
+					"val" : 40,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:vampire",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						]
+					]
+				},
+				"hppVampireNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:vampireLord",
+					"val" : 80,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:vampire",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						]
+					]
+				},
+				"hppVampireProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:vampireLord",
+					"val" : 120,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:vampire",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_PURIFICATION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfDeath"
+						}
+					]
+				},
+				"hppVampireGrass" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:monk",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:vampire",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "grass"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				},
+				"hppVampireSnow" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:genie",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:vampire",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "snow"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				},
+				"hppVampireHighlands" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:airElemental",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:vampire",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "highlands"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Vampires and Vampire Lords by 1 and their Attack and Defense by 20% for every 4 full hero levels.\n\nCan upgrade Vampires in the field at an increased cost depending on terrain. Terrain native to opposing factions causes {purification}."
+			}
+		}
+	}
+}

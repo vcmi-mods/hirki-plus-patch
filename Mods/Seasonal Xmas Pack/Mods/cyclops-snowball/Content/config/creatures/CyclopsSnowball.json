@@ -1,0 +1,42 @@
+{
+  "core:cyclop": {
+    "graphics": {
+      "animation": "xmas/cyclops-snowball/CCYCLR.def",
+      "map": "xmas/cyclops-snowball/AVWcycl0.def",
+      "missile": {
+        "projectile": "xmas/cyclops-snowball/PCYCLBX.def"
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ],
+      "iconLarge": "xmas/cyclops-snowball/CPrL094S.pcx.bmp",
+      "iconSmall": "xmas/cyclops-snowball/CPrS094S.pcx.bmp"
+    }
+  },
+  "core:cyclopKing": {
+    "graphics": {
+      "animation": "xmas/cyclops-snowball/CCYCLLOR.def",
+      "missile": {
+        "projectile": "xmas/cyclops-snowball/PCYCLBX.def"
+      },
+      "map": "xmas/cyclops-snowball/AVWcycx0.def",
+      "mapMask": [
+        "VV",
+        "VA"
+      ],
+      "iconLarge": "xmas/cyclops-snowball/CPrL095S.pcx.bmp",
+      "iconSmall": "xmas/cyclops-snowball/CPrS095S.pcx.bmp"
+    }
+  },
+  "core:catapult": {
+    "graphics": {
+      "missile": {
+        "projectile": "xmas/cyclops-snowball/PCYCLBX.def"
+      },
+      "animation": "xmas/cyclops-snowball/SMCATA.DEF",
+      "iconLarge": "xmas/cyclops-snowball/CPrL145M.pcx.bmp",
+      "iconSmall": "xmas/cyclops-snowball/CPrS145M.pcx.bmp"
+    }
+  }
+}

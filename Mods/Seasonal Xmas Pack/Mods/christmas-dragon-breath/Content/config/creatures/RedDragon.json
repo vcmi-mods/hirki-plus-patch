@@ -1,0 +1,7 @@
+{
+  "core:redDragon": {
+    "graphics": {
+      "animation": "xmas/dragon-breath/CRDRGN.def"
+    }
+  }
+}

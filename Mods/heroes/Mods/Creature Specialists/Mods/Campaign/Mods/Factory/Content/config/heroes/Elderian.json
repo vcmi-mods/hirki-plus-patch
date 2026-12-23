@@ -1,0 +1,97 @@
+{
+	"hota.factory:elderian" : {
+		"army" : [
+			{
+				"creature" : "hota.factory:automaton",
+				"min" : 3,
+				"max" : 5
+			},
+			{
+				"creature" : "core:halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hota.factory:armadillo",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppAutomatonNative" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.factory:sentinelAutomaton",
+					"val" : 40,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.factory:automaton",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "wasteland"
+						}
+					]
+				},
+				"hppAutomatonOtherLand" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.factory:sentinelAutomaton",
+					"val" : 90,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.factory:automaton",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							}
+						]
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Automatons and Sentinel Automatons by 1 and their Attack and Defense by 20% for every 4 full hero levels.\n\nCan upgrade Automatons in the field at an increased cost. Upgrades cost less on wasteland. Units are immune to {corruption} and {purification}."
+			}
+		}
+	}
+}

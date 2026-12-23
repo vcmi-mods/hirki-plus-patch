@@ -1,0 +1,621 @@
+{
+	"core:ingham" : {
+		"army" : [
+			{
+				"creature" : "monk",
+				"min" : 2,
+				"max" : 2
+			},
+			{
+				"creature" : "pikeman",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "griffin",
+				"min" : 4,
+				"max" : 5
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppMonkFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:zealot",
+					"val" : 50,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:monk",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						]
+					]
+				},
+				"hppMonkNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:zealot",
+					"val" : 100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:monk",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						]
+					]
+				},
+				"hppMonkProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:zealot",
+					"val" : 150,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:monk",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_CORRUPTION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfHoliness"
+						}
+					]
+				},
+				"hppMonkLava" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:gog",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:monk",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "lava"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppMonkDirt" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:lich",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:monk",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "dirt"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppMonkSubterra" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:beholder",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:monk",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "subterra"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppMonkSwamp" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:sorceress",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:monk",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "swamp"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppEnchanterLevel" : {
+					"type" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+					"val" : 1,
+					"valueType" : "ADDITIVE_VALUE",
+					"updater" : "TIMES_HERO_LEVEL"
+				},
+				"hppEnchanterSpeed" : {
+					"type" : "STACKS_SPEED",
+					"val" : 1,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:enchanter",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppEnchanterAttack" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack",
+					"val" : 20,
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType" : "CREATURE_ABILITY",
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 6
+					},
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:enchanter",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppEnchanterDefence" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence",
+					"val" : 20,
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType" : "CREATURE_ABILITY",
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 6
+					},
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:enchanter",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppBaseToEnchanterFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:monk",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 30
+						}
+					]
+				},
+				"hppBaseToEnchanterNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"val" : 120,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:monk",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 30
+						}
+					]
+				},
+				"hppBaseToEnchanterProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"val" : 180,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:monk",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_CORRUPTION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfHoliness"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 30
+						}
+					]
+				},
+				"hppUpgradedToEnchanterFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zealot",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 30
+						}
+					]
+				},
+				"hppUpgradedToEnchanterNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"val" : 120,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zealot",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 30
+						}
+					]
+				},
+				"hppUpgradedToEnchanterProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:enchanter",
+					"val" : 180,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zealot",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_CORRUPTION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfHoliness"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 30
+						}
+					]
+				},
+				"hppUpgradedCorruptionLava" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:pitFiend",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zealot",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "lava"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 30
+						}
+					]
+				},
+				"hppUpgradedCorruptionDirt" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:lich",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zealot",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "dirt"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 30
+						}
+					]
+				},
+				"hppUpgradedCorruptionSubterra" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:medusa",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zealot",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "subterra"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 30
+						}
+					]
+				},
+				"hppUpgradedCorruptionSwamp" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:sorceress",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zealot",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "swamp"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_ENCHANTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 30
+						}
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Monks and Zealots by 1 and their Attack and Defense by 20% for every 5 full hero levels. From {level 15}, Enchanters gain +1 Speed and +20% Attack and Defense for every 6 full hero levels.\n\nCan upgrade Monks in the field. From {level 30}, both types can also become {Enchanters}. The extra cost depends on terrain. Terrain native to opposing factions causes {corruption}."
+			}
+		}
+	}
+}

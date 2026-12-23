@@ -1,0 +1,31 @@
+{
+	"name": "Gift Objects",
+	"description": "The **Treasure Chest** becomes a pile of Christmas Presents, and **Pandora’s Box** becomes a Christmas Pack. On water, the pack rocks with the waves.\n\nBoth objects have festive names and messages. Their contents and opening rules stay the same.",
+	"author": "bew_",
+	"version": "1.0.0",
+	"modType": "Objects",
+	"depends": [
+		"hota"
+	],
+	"polish": {
+		"name": "Prezentowe obiekty",
+		"description": "**Skrzynia skarbów** zmienia się w świąteczne prezenty, a **Puszka Pandory** w świąteczną paczkę. Na wodzie paczka kołysze się na falach.\n\nOba obiekty mają nowe nazwy i komunikaty. Zawartość i zasady otwierania pozostają bez zmian.",
+		"translations": [
+			"translation/polish.json"
+		]
+	},
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		]
+	},
+	"objects": [
+		"config/objects/PandoraChristmasVisual.json",
+		"config/objects/TreasureChestChristmasName.json"
+	],
+	"english": {
+		"translations": [
+			"translation/english.json"
+		]
+	}
+}

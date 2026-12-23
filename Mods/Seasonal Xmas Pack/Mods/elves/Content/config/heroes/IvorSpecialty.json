@@ -1,0 +1,8 @@
+{
+  "core:ivor": {
+    "images": {
+      "specialtyLarge": "xmas/elves/Elf_Rampart_44x44.png",
+      "specialtySmall": "xmas/elves/Elf_Rampart_32x32.png"
+    }
+  }
+}

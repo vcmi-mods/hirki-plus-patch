@@ -1,0 +1,17 @@
+{
+	"hero.core.calid.specialty.name": "+1 Saletra",
+	"hero.core.calid.specialty.description": "Zwiększa dzienną produkcję saletry o {+1}.\n\n{Dodatkowo}: każdy {Magazyn zasobów} {raz w tygodniu} automatycznie przyznaje bonus tylko {pierwszemu odwiedzającemu bohaterowi ze specjalizacją w generowaniu rzadkich zasobów}: {+5} każdego zasobu produkowanego przez odwiedzany {Magazyn zasobów}.",
+	"hero.core.calid.specialty.tooltip": "{+1} saletry dziennie. {Raz w tygodniu} {pierwszy specjalista od rzadkich zasobów} otrzymuje {+5} każdego zasobu z odwiedzanego {Magazynu zasobów}.",
+	"hero.core.rissa.specialty.name": "+1 Garnek",
+	"hero.core.rissa.specialty.description": "Zwiększa dzienną produkcję garnków o {+1}.\n\n{Dodatkowo}: każdy {Magazyn zasobów} {raz w tygodniu} automatycznie przyznaje bonus tylko {pierwszemu odwiedzającemu bohaterowi ze specjalizacją w generowaniu rzadkich zasobów}: {+5} każdego zasobu produkowanego przez odwiedzany {Magazyn zasobów}.",
+	"hero.core.rissa.specialty.tooltip": "{+1} garnek dziennie. {Raz w tygodniu} {pierwszy specjalista od rzadkich zasobów} otrzymuje {+5} każdego zasobu z odwiedzanego {Magazynu zasobów}.",
+	"hero.core.saurug.specialty.name": "+1 Bombka",
+	"hero.core.saurug.specialty.description": "Zwiększa dzienną produkcję bombek o {+1}.\n\n{Dodatkowo}: każdy {Magazyn zasobów} {raz w tygodniu} automatycznie przyznaje bonus tylko {pierwszemu odwiedzającemu bohaterowi ze specjalizacją w generowaniu rzadkich zasobów}: {+5} każdego zasobu produkowanego przez odwiedzany {Magazyn zasobów}.",
+	"hero.core.saurug.specialty.tooltip": "{+1} bombka dziennie. {Raz w tygodniu} {pierwszy specjalista od rzadkich zasobów} otrzymuje {+5} każdego zasobu z odwiedzanego {Magazynu zasobów}.",
+	"hero.core.sephinroth.specialty.name": "+1 Misa",
+	"hero.core.sephinroth.specialty.description": "Zwiększa dzienną produkcję mis o {+1}.\n\n{Dodatkowo}: każdy {Magazyn zasobów} {raz w tygodniu} automatycznie przyznaje bonus tylko {pierwszemu odwiedzającemu bohaterowi ze specjalizacją w generowaniu rzadkich zasobów}: {+5} każdego zasobu produkowanego przez odwiedzany {Magazyn zasobów}.",
+	"hero.core.sephinroth.specialty.tooltip": "{+1} misa dziennie. {Raz w tygodniu} {pierwszy specjalista od rzadkich zasobów} otrzymuje {+5} każdego zasobu z odwiedzanego {Magazynu zasobów}.",
+	"hero.hota.cove.15andal.specialty.name": "+1 Misa",
+	"hero.hota.cove.15andal.specialty.description": "Zwiększa dzienną produkcję mis o {+1}.\n\n{Dodatkowo}: każdy {Magazyn zasobów} {raz w tygodniu} automatycznie przyznaje bonus tylko {pierwszemu odwiedzającemu bohaterowi ze specjalizacją w generowaniu rzadkich zasobów}: {+5} każdego zasobu produkowanego przez odwiedzany {Magazyn zasobów}.",
+	"hero.hota.cove.15andal.specialty.tooltip": "{+1} misa dziennie. {Raz w tygodniu} {pierwszy specjalista od rzadkich zasobów} otrzymuje {+5} każdego zasobu z odwiedzanego {Magazynu zasobów}."
+}

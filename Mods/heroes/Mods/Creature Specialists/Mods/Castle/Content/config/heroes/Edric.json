@@ -1,0 +1,221 @@
+{
+	"core:edric" : {
+		"army" : [
+			{
+				"creature" : "griffin",
+				"min" : 4,
+				"max" : 5
+			},
+			{
+				"creature" : "griffin",
+				"min" : 4,
+				"max" : 5
+			},
+			{
+				"creature" : "pikeman",
+				"min" : 10,
+				"max" : 20
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppGriffinFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:royalGriffin",
+					"val" : 30,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:griffin",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						]
+					]
+				},
+				"hppGriffinNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:royalGriffin",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:griffin",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						]
+					]
+				},
+				"hppGriffinProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:royalGriffin",
+					"val" : 90,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:griffin",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_CORRUPTION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfHoliness"
+						}
+					]
+				},
+				"hppGriffinLava" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:imp",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:griffin",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "lava"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppGriffinDirt" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:skeleton",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:griffin",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "dirt"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppGriffinSubterra" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:harpy",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:griffin",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "subterra"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppGriffinSwamp" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:serpentFly",
+					"val" : 400,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:griffin",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "swamp"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Griffins and Royal Griffins by 1 and their Attack and Defense by 20% for every 3 full hero levels.\n\nCan upgrade Griffins in the field at an increased cost depending on terrain. Terrain native to opposing factions causes {corruption}."
+			}
+		}
+	}
+}

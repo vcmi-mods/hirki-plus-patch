@@ -1,0 +1,49 @@
+{
+	"name" : "Tower",
+	"description" : "**Tower** — native terrain — snow. Grass, snow and highlands are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Holiness** to prevent corruption.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Piquedram\n\n**Starting army** — 5–7 Stone Gargoyles, 5–7 Stone Gargoyles, 5–7 Stone Gargoyles.\n\n**Field upgrade** — Stone Gargoyle → Obsidian Gargoyle\n\n* Friendly terrain — **120%**\n* Neutral terrain — **140%**\n* Hostile terrain with protection — **160%**\n\n**Corruption without protection** — Stone Gargoyle\n\n* Lava — **Imp**\n* Dirt — **Wight**\n* Subterranean — **Harpy**\n* Swamp — **Serpent Fly**\n\n## Josephine\n\n**Starting army** — 4–5 Stone Golems, 4–5 Stone Golems, 30–40 Gremlins.\n\n**Field upgrade** — Stone Golem → Iron Golem\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**Corruption without protection** — Stone Golem\n\n* Lava — **Demon**\n* Dirt — **Walking Dead**\n* Subterranean — **Troglodyte**\n* Swamp — **Gnoll**\n\n**Additional training**\n\nFrom **level 1**, Steel Golems gain +1 Speed and +20% Attack and Defense for every 4 full hero levels.\n\n**Steel Golems** — Tower, native terrain — snow.\n\nFrom **level 20** — Stone Golem or Iron Golem → Steel Golem\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Iron Golem from level 20\n\n* Lava — **Pit Fiend**\n* Dirt — **Black Knight**\n* Subterranean — **Minotaur**\n* Swamp — **Basilisk**\n\n## Theodorus\n\n**Starting army** — 3–5 Magi, 5–7 Stone Gargoyles, 4–5 Stone Golems.\n\n**Field upgrade** — Mage → Arch Mage\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Mage\n\n* Lava — **Gog**\n* Dirt — **Lich**\n* Subterranean — **Beholder**\n* Swamp — **Sorceress**\n\n**Additional training**\n\nFrom **level 15**, Enchanters gain +1 Speed and +20% Attack and Defense for every 6 full hero levels.\n\nFrom **level 35** — Mage or Arch Mage → Enchanter\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Corruption without protection** — Arch Mage from level 35\n\n* Lava — **Efreet**\n* Dirt — **Lich**\n* Subterranean — **Medusa**\n* Swamp — **Sorceress**\n\n## Thane\n\n**Starting army** — 2 Genies, 30–40 Gremlins, 4–5 Stone Golems.\n\n**Field upgrade** — Genie → Master Genie\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**Corruption without protection** — Genie\n\n* Lava — **Efreet**\n* Dirt — **Wight**\n* Subterranean — **Medusa**\n* Swamp — **Serpent Fly**\n\n## Iona\n\n**Starting army** — 2 Genies, 30–40 Gremlins, 4–5 Stone Golems.\n\n**Field upgrade** — Genie → Master Genie\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**Corruption without protection** — Genie\n\n* Lava — **Efreet**\n* Dirt — **Wight**\n* Subterranean — **Medusa**\n* Swamp — **Serpent Fly**\n\n## Fafner\n\n**Starting army** — 1 Naga, 15–20 Gremlins, 15–20 Gremlins.\n\n**Field upgrade** — Naga → Naga Queen\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Corruption without protection** — Naga\n\n* Lava — **Pit Fiend**\n* Dirt — **Vampire**\n* Subterranean — **Medusa**\n* Swamp — **Basilisk**",
+	"polish" : {
+		"name" : "Forteca",
+		"description" : "**Forteca** — teren natywny — śnieg. Trawa, śnieg i wyżyny są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Świętości**, aby zapobiec korupcji.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Piquedram\n\n**Armia początkowa** — 5–7 Kamiennych gargulców, 5–7 Kamiennych gargulców, 5–7 Kamiennych gargulców.\n\n**Ulepszenie w polu** — Kamienny gargulec → Obsydianowy gargulec\n\n* Teren przyjazny — **120%**\n* Teren neutralny — **140%**\n* Teren wrogi z ochroną — **160%**\n\n**Korupcja bez ochrony** — Kamienny gargulec\n\n* Lawa — **Chochlik**\n* Ziemia — **Zjawa**\n* Podziemia — **Harpia**\n* Bagna — **Ważka**\n\n## Josephine\n\n**Armia początkowa** — 4–5 Kamiennych golemów, 4–5 Kamiennych golemów, 30–40 Gremlinów.\n\n**Ulepszenie w polu** — Kamienny golem → Żelazny golem\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Korupcja bez ochrony** — Kamienny golem\n\n* Lawa — **Demon**\n* Ziemia — **Ożywieniec**\n* Podziemia — **Troglodyta**\n* Bagna — **Gnoll**\n\n**Dodatkowe szkolenie**\n\nOd **1. poziomu** Stalowe golemy zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 4 pełne poziomy bohatera.\n\n**Stalowe golemy** — Forteca, teren natywny — śnieg.\n\nOd **20. poziomu** — Kamienny golem lub Żelazny golem → Stalowy golem\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Żelazny golem od 20. poziomu\n\n* Lawa — **Czart**\n* Ziemia — **Czarny rycerz**\n* Podziemia — **Minotaur**\n* Bagna — **Bazyliszek**\n\n## Theodorus\n\n**Armia początkowa** — 3–5 Magów, 5–7 Kamiennych gargulców, 4–5 Kamiennych golemów.\n\n**Ulepszenie w polu** — Mag → Arcymag\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Mag\n\n* Lawa — **Gog**\n* Ziemia — **Lisz**\n* Podziemia — **Obserwator**\n* Bagna — **Czarodziejka**\n\n**Dodatkowe szkolenie**\n\nOd **15. poziomu** Czarodzieje zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 6 pełnych poziomów bohatera.\n\nOd **35. poziomu** — Mag lub Arcymag → Czarodziej\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Korupcja bez ochrony** — Arcymag od 35. poziomu\n\n* Lawa — **Ifryt**\n* Ziemia — **Lisz**\n* Podziemia — **Meduza**\n* Bagna — **Czarodziejka**\n\n## Thane\n\n**Armia początkowa** — 2 Dżinny, 30–40 Gremlinów, 4–5 Kamiennych golemów.\n\n**Ulepszenie w polu** — Dżinn → Wielki dżinn\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Korupcja bez ochrony** — Dżinn\n\n* Lawa — **Ifryt**\n* Ziemia — **Zjawa**\n* Podziemia — **Meduza**\n* Bagna — **Ważka**\n\n## Iona\n\n**Armia początkowa** — 2 Dżinny, 30–40 Gremlinów, 4–5 Kamiennych golemów.\n\n**Ulepszenie w polu** — Dżinn → Wielki dżinn\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Korupcja bez ochrony** — Dżinn\n\n* Lawa — **Ifryt**\n* Ziemia — **Zjawa**\n* Podziemia — **Meduza**\n* Bagna — **Ważka**\n\n## Fafner\n\n**Armia początkowa** — 1 Naga, 15–20 Gremlinów, 15–20 Gremlinów.\n\n**Ulepszenie w polu** — Naga → Królewska naga\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Korupcja bez ochrony** — Naga\n\n* Lawa — **Czart**\n* Ziemia — **Wampir**\n* Podziemia — **Meduza**\n* Bagna — **Bazyliszek**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.neutralcreatures",
+		"hota.cove"
+	],
+	"heroes" : [
+		"config/heroes/Piquedram.json",
+		"config/heroes/Josephine.json",
+		"config/heroes/Theodorus.json",
+		"config/heroes/Thane.json",
+		"config/heroes/Iona.json",
+		"config/heroes/Fafner.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"creatures" : [
+		"config/creatures/SteelGolem.json"
+	],
+	"bonuses" : {
+		"HPP_JOSEPHINE_LEVEL" : {
+			"hidden" : true
+		}
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

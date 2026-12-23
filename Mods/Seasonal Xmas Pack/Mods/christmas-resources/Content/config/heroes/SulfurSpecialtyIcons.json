@@ -1,0 +1,15 @@
+{
+  "core:calid": {
+    "images": {
+      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_SALTPETER_SULFUR_44x44.png",
+      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_SALTPETER_SULFUR_32x32.png"
+    },
+    "texts": {
+      "specialty": {
+        "name": "+1 Saltpeter",
+        "description": "Increases the kingdom's saltpeter production by {+1} per day.",
+        "tooltip": "{+1} saltpeter per day."
+      }
+    }
+  }
+}

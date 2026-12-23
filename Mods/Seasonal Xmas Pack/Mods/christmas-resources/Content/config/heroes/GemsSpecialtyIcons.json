@@ -1,0 +1,15 @@
+{
+  "core:saurug": {
+    "images": {
+      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHRISTMAS_BAUBLES_GEMS_44x44.png",
+      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHRISTMAS_BAUBLES_GEMS_32x32.png"
+    },
+    "texts": {
+      "specialty": {
+        "name": "+1 Bauble",
+        "description": "Increases the kingdom's Christmas bauble production by {+1} per day.",
+        "tooltip": "{+1} Christmas bauble per day."
+      }
+    }
+  }
+}

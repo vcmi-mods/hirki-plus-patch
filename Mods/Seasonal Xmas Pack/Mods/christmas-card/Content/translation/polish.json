@@ -1,0 +1,6 @@
+{
+  "object.core.spellScroll.name": "Świąteczna kartka",
+  "artifact.core.spellScroll.name": "Świąteczna kartka",
+  "artifact.core.spellScroll.description": "{Świąteczna kartka}\n\nW świątecznej kartce zapisano zaklęcie. Pozostaje ono dostępne w księdze czarów bohatera, dopóki ma on kartkę przy sobie.",
+  "core.advevent.135": "Znajdujesz świąteczną kartkę. W środku jest zaklęcie: %s."
+}

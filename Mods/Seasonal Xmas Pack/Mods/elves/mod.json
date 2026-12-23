@@ -1,0 +1,31 @@
+{
+	"name": "Elves",
+	"description": "All elves wear pointed hats just like Santa’s helpers. This includes **Wood Elves and Grand Elves** from Rampart and **Snow Elves and Steel Elves** from Bulwark.\n\nThe hats appear in battle, on the adventure map, in creature portraits and on the specialty icons for Ivor and Dhuin.",
+	"author": "bew_",
+	"version": "1.0.0",
+	"modType": "Graphical",
+	"depends": [
+		"hota",
+		"hota.bulwark"
+	],
+	"polish": {
+		"name": "Elfy",
+		"description": "Wszystkie elfy noszą spiczaste czapki pomocników Świętego Mikołaja. Dotyczy to **Elfów i Wysokich Elfów** z Bastionu oraz **Śnieżnych Elfów i Stalowych Elfów** z Warowni.\n\nCzapki widać w bitwie, na mapie przygody, na portretach jednostek i na ikonach specjalizacji Ivora oraz Dhuina."
+	},
+	"creatures": [
+		"config/creatures/Elves.json"
+	],
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		]
+	},
+	"softDepends": [
+		"hota.heroes3datapatch",
+		"hota.gamebalance.heroes"
+	],
+	"heroes": [
+		"config/heroes/IvorSpecialty.json",
+		"config/heroes/DhuinSpecialty.json"
+	]
+}

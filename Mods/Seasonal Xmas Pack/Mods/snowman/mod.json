@@ -1,0 +1,30 @@
+{
+	"name": "Snowman",
+	"description": "A **Snowman** with a shimmering carrot nose replaces the Star Axis. Each hero still gains **+1 Spell Power** on their first visit.",
+	"author": "bew_",
+	"version": "1.0.0",
+	"modType": "Objects",
+	"depends": [
+		"hota"
+	],
+	"polish": {
+		"name": "Bałwan",
+		"description": "**Bałwan** z migoczącym marchewkowym nosem pojawia się na mapie przygody. Za pierwszą wizytę każdy bohater nadal otrzymuje **+1 do Mocy**.",
+		"translations": [
+			"translation/polish.json"
+		]
+	},
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		]
+	},
+	"english": {
+		"translations": [
+			"translation/english.json"
+		]
+	},
+	"objects": [
+		"config/objects/SnowmanName.json"
+	]
+}

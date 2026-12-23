@@ -1,0 +1,228 @@
+{
+	"hota.cove:07anabel" : {
+		"specialty" : {
+			"bonuses" : {
+				"hppPirateFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:corsair",
+					"val" : 30,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:pirate",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						]
+					]
+				},
+				"hppPirateNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:corsair",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:pirate",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						]
+					]
+				},
+				"hppPirateProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:corsair",
+					"val" : 90,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:pirate",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_PURIFICATION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfDeath"
+						}
+					]
+				},
+				"hppPirateGrass" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:woodElf",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:pirate",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "grass"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				},
+				"hppPirateSnow" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.bulwark:snowElf",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:pirate",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "snow"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				},
+				"hppPirateHighlands" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:waterElemental",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:pirate",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "highlands"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				},
+				"hppSea" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:corsair",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:pirate",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						}
+					]
+				},
+				"hppCorsairSea" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:seadog",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:corsair",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						}
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Pirates, Corsairs and Sea Dogs by 1 and their Attack and Defense by 20% for every 3 full hero levels.\n\nOn land, she can upgrade Pirates to Corsairs at an increased cost depending on terrain. At sea, she can also upgrade Corsairs to Sea Dogs, with both upgrades at town prices. Terrain native to opposing factions causes {purification}."
+			}
+		},
+		"army" : [
+			{
+				"creature" : "hota.cove:pirate",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "hota.cove:pirate",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "hota.cove:nymph",
+				"min" : 15,
+				"max" : 25
+			}
+		]
+	}
+}

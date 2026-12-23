@@ -7,10 +7,13 @@ These modules aim to give selected heroes clearer battlefield roles, stronger id
 * **Melodia** — reworks her into a Luck support hero with Basic Wisdom, Basic Luck, Fortune, and a **specialty that grants +1 Luck** while protecting her army from ordinary Luck penalties.
 * **Roland** — adds a **regular playable** version of Roland as a Morale support hero with Basic Leadership, Basic Armorer, and a **specialty that grants +1 Morale** while protecting his army from ordinary Morale penalties.
 
-## Specialist Starting Armies
+## Creature Specialists
 
-The specialist army modules make creature-specialist heroes begin with a creature from their specialty in the first army slot. After retreating from battle, affected heroes return to the Tavern with **1 creature from their specialty** instead of a level 1 creature from their faction.
+Specialists from all 12 factions can upgrade their troops in the field. Tier 1–6 specialists start with their specialty creature in the first army slot and return to the Tavern with one such creature after retreating.
 
-The changes apply only to standard heroes specializing in creatures of tiers **3–6**. Tier **1, 2 and 7** creature specialists and campaign heroes have been intentionally excluded.
+* **Terrain** determines the cost and outcome. The Pendant of Holiness prevents corruption and the Pendant of Death prevents purification.
+* **Additional training** unlocks new upgrade paths for selected heroes as they gain levels.
+* **Navigation specialists** can train troops from their own faction at sea.
+* **Campaign Heroes** is optional and disabled by default.
 
-The modules change only the composition and order of starting armies. They do not modify how hero specialties work.
+Open the faction modules to see each hero’s starting army, costs and transformations.

@@ -1,0 +1,15 @@
+{
+  "core:rissa": {
+    "images": {
+      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_ENAMEL_POT_MERCURY_44x44.png",
+      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_ENAMEL_POT_MERCURY_32x32.png"
+    },
+    "texts": {
+      "specialty": {
+        "name": "+1 Pot",
+        "description": "Increases the kingdom's pot production by {+1} per day.",
+        "tooltip": "{+1} pot per day."
+      }
+    }
+  }
+}

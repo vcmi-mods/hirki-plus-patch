@@ -1,0 +1,551 @@
+{
+	"core:straker" : {
+		"army" : [
+			{
+				"creature" : "walkingDead",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "walkingDead",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "walkingDead",
+				"min" : 6,
+				"max" : 8
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppWalkingDeadFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:zombieLord",
+					"val" : 20,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:walkingDead",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						]
+					]
+				},
+				"hppWalkingDeadNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:zombieLord",
+					"val" : 40,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:walkingDead",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						]
+					]
+				},
+				"hppWalkingDeadProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:zombieLord",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:walkingDead",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_PURIFICATION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfDeath"
+						}
+					]
+				},
+				"hppWalkingDeadGrass" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:dwarf",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:walkingDead",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "grass"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				},
+				"hppWalkingDeadSnow" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:ironGolem",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:walkingDead",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "snow"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				},
+				"hppWalkingDeadHighlands" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:pixie",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:walkingDead",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "highlands"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				},
+				"hppStrakerLevel" : {
+					"type" : "HPP_STRAKER_LEVEL",
+					"val" : 1,
+					"valueType" : "ADDITIVE_VALUE",
+					"updater" : "TIMES_HERO_LEVEL"
+				},
+				"hppMummySpeed" : {
+					"type" : "STACKS_SPEED",
+					"val" : 1,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:mummy",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"hppMummyAttack" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack",
+					"val" : 20,
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType" : "CREATURE_ABILITY",
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 3
+					},
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:mummy",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"hppMummyDefence" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence",
+					"val" : 20,
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType" : "CREATURE_ABILITY",
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 3
+					},
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:mummy",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"hppWalkingDeadToMummyFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:mummy",
+					"val" : 30,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:walkingDead",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_STRAKER_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppWalkingDeadToMummyNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:mummy",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:walkingDead",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_STRAKER_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppWalkingDeadToMummyProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:mummy",
+					"val" : 90,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:walkingDead",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_PURIFICATION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfDeath"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_STRAKER_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppZombieLordToMummyFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:mummy",
+					"val" : 30,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zombieLord",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_STRAKER_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppZombieLordToMummyNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:mummy",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zombieLord",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_STRAKER_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppZombieLordToMummyProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:mummy",
+					"val" : 90,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zombieLord",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_PURIFICATION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfDeath"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_STRAKER_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppZombieLordGrass" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:dwarf",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zombieLord",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "grass"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_STRAKER_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppZombieLordSnow" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:ironGolem",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zombieLord",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "snow"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_STRAKER_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppZombieLordHighlands" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:pixie",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:zombieLord",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "highlands"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_STRAKER_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Walking Dead, Zombies and Mummies gain +1 Speed. Walking Dead and Zombies gain +20% Attack and Defense for every 2 full hero levels, and Mummies for every 3 full levels.\n\nCan upgrade Walking Dead to Zombies in the field. From {level 15}, he can also upgrade both types to {Mummies}. Costs depend on terrain. Terrain native to opposing factions causes {purification}."
+			}
+		}
+	}
+}

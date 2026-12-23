@@ -1,0 +1,4 @@
+{
+	"artifact.core.pendantOfHoliness.description" : "{Pendant of Holiness}\n\nMakes the wearer’s troops immune to {Curse}.\n\nPrevents {corruption} when upgrading troops in the field on terrain native to opposing factions.",
+	"artifact.core.pendantOfDeath.description" : "{Pendant of Death}\n\nMakes the wearer’s undead troops immune to {Destroy Undead}.\n\nPrevents {purification} when upgrading troops in the field on terrain native to opposing factions."
+}

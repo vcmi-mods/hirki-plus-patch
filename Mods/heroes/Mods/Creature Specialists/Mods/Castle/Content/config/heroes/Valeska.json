@@ -1,0 +1,621 @@
+{
+	"core:valeska" : {
+		"army" : [
+			{
+				"creature" : "archer",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "archer",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "archer",
+				"min" : 4,
+				"max" : 7
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppArcherFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:marksman",
+					"val" : 20,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:archer",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						]
+					]
+				},
+				"hppArcherNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:marksman",
+					"val" : 40,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:archer",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						]
+					]
+				},
+				"hppArcherProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:marksman",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:archer",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_CORRUPTION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfHoliness"
+						}
+					]
+				},
+				"hppArcherLava" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:gog",
+					"val" : 300,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:archer",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "lava"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppArcherDirt" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:skeleton",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:archer",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "dirt"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppArcherSubterra" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:troglodyte",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:archer",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "subterra"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppArcherSwamp" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:lizardman",
+					"val" : 400,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:archer",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "swamp"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppSharpLevel" : {
+					"type" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+					"val" : 1,
+					"valueType" : "ADDITIVE_VALUE",
+					"updater" : "TIMES_HERO_LEVEL"
+				},
+				"hppSharpSpeed" : {
+					"type" : "STACKS_SPEED",
+					"val" : 1,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:sharpshooter",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppSharpAttack" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack",
+					"val" : 20,
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType" : "CREATURE_ABILITY",
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 4
+					},
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:sharpshooter",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppSharpDefence" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence",
+					"val" : 20,
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType" : "CREATURE_ABILITY",
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 4
+					},
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:sharpshooter",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 15
+						}
+					]
+				},
+				"hppBaseToSharpFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"val" : 40,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:archer",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 35
+						}
+					]
+				},
+				"hppBaseToSharpNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"val" : 80,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:archer",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 35
+						}
+					]
+				},
+				"hppBaseToSharpProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"val" : 120,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:archer",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_CORRUPTION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfHoliness"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 35
+						}
+					]
+				},
+				"hppUpgradedToSharpFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"val" : 40,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:marksman",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 35
+						}
+					]
+				},
+				"hppUpgradedToSharpNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"val" : 80,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:marksman",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 35
+						}
+					]
+				},
+				"hppUpgradedToSharpProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:sharpshooter",
+					"val" : 120,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:marksman",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_CORRUPTION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfHoliness"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 35
+						}
+					]
+				},
+				"hppUpgradedCorruptionLava" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:gog",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:marksman",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "lava"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 35
+						}
+					]
+				},
+				"hppUpgradedCorruptionDirt" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:skeleton",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:marksman",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "dirt"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 35
+						}
+					]
+				},
+				"hppUpgradedCorruptionSubterra" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:medusa",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:marksman",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "subterra"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 35
+						}
+					]
+				},
+				"hppUpgradedCorruptionSwamp" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:pirate",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:marksman",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "swamp"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_SHARPSHOOTER_SPECIALIST_LEVEL",
+							"bonusMinValue" : 35
+						}
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Archers and Marksmen by 1 and their Attack and Defense by 20% for every 2 full hero levels. From {level 15}, Sharpshooters gain +1 Speed and +20% Attack and Defense for every 4 full hero levels.\n\nCan upgrade Archers in the field. From {level 35}, both types can also become {Sharpshooters}. The extra cost depends on terrain. Terrain native to opposing factions causes {corruption}."
+			}
+		}
+	}
+}

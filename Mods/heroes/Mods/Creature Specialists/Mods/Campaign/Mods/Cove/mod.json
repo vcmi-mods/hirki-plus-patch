@@ -1,0 +1,36 @@
+{
+	"name" : "Cove (Campaign)",
+	"description" : "**Cove** — native terrain — swamp. Lava, dirt, subterranean terrain and swamp are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Death** to prevent purification.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Tark\n\n**Starting army** — 1 Nix, 1 Nix, 1 Nix.\n\n**Field upgrade** — Nix → Nix Warrior\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**At sea** — Nix → Nix Warrior (**100%**)\n\n**Purification without protection** — Nix\n\n* Grass — **Dendroid Guard**\n* Snow — **Stone Golem**\n* Highlands — **Earth Elemental**\n\n## Bidley\n\n**Starting army** — unchanged.\n\n**Direct upgrade** — Pirate or Corsair → Sea Dog\n\n* On land — **100%**\n* At sea — **75%**\n\nThis upgrade is available on all terrain without purification.",
+	"polish" : {
+		"name" : "Przystań (kampania)",
+		"description" : "**Przystań** — teren natywny — bagna. Lawa, ziemia, podziemia i bagna są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Śmierci**, aby zapobiec oczyszczeniu.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Tark\n\n**Armia początkowa** — 1 Nix, 1 Nix, 1 Nix.\n\n**Ulepszenie w polu** — Nix → Nix wojownik\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Na morzu** — Nix → Nix wojownik (**100%**)\n\n**Oczyszczenie bez ochrony** — Nix\n\n* Trawa — **Drzewiec**\n* Śnieg — **Kamienny golem**\n* Wyżyny — **Żywiołak Ziemi**\n\n## Bidley\n\n**Armia początkowa** — bez zmian.\n\n**Ulepszenie bezpośrednie** — Pirat lub Korsarz → Wilk morski\n\n* Na lądzie — **100%**\n* Na morzu — **75%**\n\nTo ulepszenie działa na każdym terenie bez oczyszczenia.",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.cove"
+	],
+	"heroes" : [
+		"config/heroes/Tark.json",
+		"config/heroes/Bidley.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

@@ -8,6 +8,15 @@ praktyczniejsze oraz ciekawsze, przy zachowaniu klasycznego ducha Heroes III.
 Zmiany są celowo modularne, dzięki czemu gracze mogą włączać wybrane części
 pakietu i zostawić resztę rozgrywki blisko oryginału.
 
+## Najważniejsze zmiany w wersji 1.5.0
+
+- Po założeniu **Ostrze Armagedonu** daje bohaterowi **Księgę czarów**, jeśli jeszcze jej nie ma.
+- **Finanse** poprawiają kursy wymiany na poziomie podstawowym dla właściciela bohatera, a od zaawansowanego dla całej drużyny. Na poziomie mistrzowskim bohater może sprzedać surowce, by opłacić kapitulację, jeśli gracz ma wybudowane Targowisko.
+- **Odkrywanie** na poziomie podstawowym zwiększa tylko pole widzenia bohatera. Na poziomie zaawansowanym Gildia Złodziei uwzględnia **1 dodatkową Karczmę** dla właściciela bohatera, a na mistrzowskim dla całej drużyny.
+- **Płaszcz Dyplomaty** zapewnia mistrzowskie **Ukrycie**. Tylko bohater z **mistrzowską Dyplomacją** i założonym Płaszczem może uciec lub poddać się mimo **Kajdan Wojny**.
+- **Specjaliści jednostek** ze wszystkich 12 frakcji mogą ulepszać oddziały w polu. Teren wpływa na koszt i decyduje o korupcji lub oczyszczeniu. Specjaliści Nawigacji mogą szkolić jednostki na morzu.
+- **Seasonal Xmas Pack** to 13 opcjonalnych dodatków ze świątecznymi grafikami jednostek, obiektów mapy, Inferna i zasobów. Pakiet jest domyślnie wyłączony.
+
 ## Modularna poprawka dla Heroes III
 
 _Hirki Plus Patch_ rozwija wybrane systemy gry zamiast zastępować całą
@@ -39,7 +48,7 @@ systemach rozgrywki zapewnianych przez HotA.
 
 * **Rozbudowano:** **Melodia**
 * **Dodano jako regularnie grywalnego bohatera:** **Roland**
-* **Zmieniono armie początkowe:** **specjaliści jednostek poziomów 3-6**
+* **Specjaliści jednostek** — armie początkowe poziomów 1–6, ulepszenia w polu zależne od terenu, dodatkowe szkolenie na wyższych poziomach bohatera i opcjonalni bohaterowie kampanijni.
 
 ### Nowa Inteligencja
 

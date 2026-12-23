@@ -1,0 +1,7 @@
+{
+  "object.core.pandoraBox.name": "Christmas Pack",
+  "object.core.treasureChest.name": "Christmas Presents",
+  "core.advevent.14": "Do you want to open the Christmas Pack?",
+  "core.advevent.145": "{Christmas Presents}\n\nAfter scouring the area, you find hidden Christmas presents containing the ancient artifact '%s'.",
+  "core.advevent.146": "{Christmas Presents}\n\nAfter scouring the area, you find hidden Christmas presents. You may take the gold or distribute it to the peasants for experience. Which do you choose?"
+}

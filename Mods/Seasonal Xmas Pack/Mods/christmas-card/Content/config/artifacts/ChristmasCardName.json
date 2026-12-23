@@ -1,0 +1,11 @@
+{
+  "core:spellScroll": {
+    "text": {
+      "name": "Christmas card",
+      "description": "{Christmas card}\n\nInside this Christmas card is a spell. The spell written on the card remains available in the hero's spell book for as long as the hero carries the card."
+    },
+    "graphics": {
+      "image": "xmas/christmas-card/AVA0001_CHRISTMAS_CARD_POPUP.png"
+    }
+  }
+}

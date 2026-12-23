@@ -10,6 +10,9 @@
 		],
 		"fusedComponents" : false,
 		"bonuses" : {
+			"grantsSpellbook": {
+				"type": "GRANTS_SPELLBOOK"
+			},
 			"attack" : {
 				"type" : "PRIMARY_SKILL",
 				"subtype" : "primarySkill.attack",
@@ -55,7 +58,7 @@
 			}
 		},
 		"text" : {
-			"description" : "{Armageddon's Blade}\n\nAdds {+10} to all primary skills.\n\nA hero with a {Spell Book} can cast {Armag. Blade}, a special Armageddon spell that costs {0} mana.\n\nIncreases damage dealt by {fire spells} by {50%}.\n\nAll allied creatures take {75%} less damage from {fire spells}.\n\nGenerates {+1} sulfur per day."
+			"description" : "{Armageddon's Blade}\n\nAdds {+10} to all primary skills.\n\nGrants a {Spell Book} when equipped if the hero has none. Allows the hero to cast {Armag. Blade}, a special version of Armageddon, for {0} mana.\n\nIncreases damage dealt by {fire spells} by {50%}.\n\nAll allied creatures take {75%} less damage from {fire spells}.\n\nGenerates {+1} sulfur per day."
 		}
 	}
 }

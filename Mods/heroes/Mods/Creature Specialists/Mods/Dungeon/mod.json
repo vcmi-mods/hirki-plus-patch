@@ -1,0 +1,39 @@
+{
+	"name" : "Dungeon",
+	"description" : "**Dungeon** — native terrain — subterranean. Lava, dirt, subterranean terrain and swamp are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Death** to prevent purification.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Shakti\n\n**Starting army** — 20–30 Troglodytes, 20–30 Troglodytes, 20–30 Troglodytes.\n\n**Field upgrade** — Troglodyte → Infernal Troglodyte\n\n* Friendly terrain — **110%**\n* Neutral terrain — **120%**\n* Hostile terrain with protection — **130%**\n\n**Purification without protection** — Troglodyte\n\n* Grass — **Pikeman**\n* Snow — **Gremlin**\n* Highlands — **Pixie**\n\n## Lorelei\n\n**Starting army** — 6–8 Harpies, 6–8 Harpies, 6–8 Harpies.\n\n**Field upgrade** — Harpy → Harpy Hag\n\n* Friendly terrain — **120%**\n* Neutral terrain — **140%**\n* Hostile terrain with protection — **160%**\n\n**Purification without protection** — Harpy\n\n* Grass — **Griffin**\n* Snow — **Stone Gargoyle**\n* Highlands — **Pixie**\n\n## Ajit\n\n**Starting army** — 3–4 Beholders, 3–4 Beholders, 20–30 Troglodytes.\n\n**Field upgrade** — Beholder → Evil Eye\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**Purification without protection** — Beholder\n\n* Grass — **Wood Elf**\n* Snow — **Mage**\n* Highlands — **Fire Elemental**\n\n## Dace\n\n**Starting army** — 2 Minotaurs, 20–30 Troglodytes, 3–4 Beholders.\n\n**Field upgrade** — Minotaur → Minotaur King\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**Purification without protection** — Minotaur\n\n* Grass — **Dendroid Guard**\n* Snow — **Yeti**\n* Highlands — **Earth Elemental**\n\n## Synca\n\n**Starting army** — 1 Manticore, 10–15 Troglodytes, 10–15 Troglodytes.\n\n**Field upgrade** — Manticore → Scorpicore\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Purification without protection** — Manticore\n\n* Grass — **Unicorn**\n* Snow — **Mammoth**\n* Highlands — **Psychic Elemental**",
+	"polish" : {
+		"name" : "Loch",
+		"description" : "**Loch** — teren natywny — podziemia. Lawa, ziemia, podziemia i bagna są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Śmierci**, aby zapobiec oczyszczeniu.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Shakti\n\n**Armia początkowa** — 20–30 Troglodytów, 20–30 Troglodytów, 20–30 Troglodytów.\n\n**Ulepszenie w polu** — Troglodyta → Piekielny troglodyta\n\n* Teren przyjazny — **110%**\n* Teren neutralny — **120%**\n* Teren wrogi z ochroną — **130%**\n\n**Oczyszczenie bez ochrony** — Troglodyta\n\n* Trawa — **Pikinier**\n* Śnieg — **Gremlin**\n* Wyżyny — **Rusałka**\n\n## Lorelei\n\n**Armia początkowa** — 6–8 Harpii, 6–8 Harpii, 6–8 Harpii.\n\n**Ulepszenie w polu** — Harpia → Harpia wiedźma\n\n* Teren przyjazny — **120%**\n* Teren neutralny — **140%**\n* Teren wrogi z ochroną — **160%**\n\n**Oczyszczenie bez ochrony** — Harpia\n\n* Trawa — **Gryf**\n* Śnieg — **Kamienny gargulec**\n* Wyżyny — **Rusałka**\n\n## Ajit\n\n**Armia początkowa** — 3–4 Obserwatorów, 3–4 Obserwatorów, 20–30 Troglodytów.\n\n**Ulepszenie w polu** — Obserwator → Złe oko\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Oczyszczenie bez ochrony** — Obserwator\n\n* Trawa — **Elf**\n* Śnieg — **Mag**\n* Wyżyny — **Żywiołak Ognia**\n\n## Dace\n\n**Armia początkowa** — 2 Minotaury, 20–30 Troglodytów, 3–4 Obserwatorów.\n\n**Ulepszenie w polu** — Minotaur → Minotaur królewski\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Oczyszczenie bez ochrony** — Minotaur\n\n* Trawa — **Drzewiec**\n* Śnieg — **Yeti**\n* Wyżyny — **Żywiołak Ziemi**\n\n## Synca\n\n**Armia początkowa** — 1 Mantikora, 10–15 Troglodytów, 10–15 Troglodytów.\n\n**Ulepszenie w polu** — Mantikora → Skorpikora\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Oczyszczenie bez ochrony** — Mantikora\n\n* Trawa — **Jednorożec**\n* Śnieg — **Mamut**\n* Wyżyny — **Żywiołak Umysłu**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.bulwark"
+	],
+	"heroes" : [
+		"config/heroes/Shakti.json",
+		"config/heroes/Lorelei.json",
+		"config/heroes/Ajit.json",
+		"config/heroes/Dace.json",
+		"config/heroes/Synca.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

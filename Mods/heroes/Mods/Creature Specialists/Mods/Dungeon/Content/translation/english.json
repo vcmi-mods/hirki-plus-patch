@@ -1,0 +1,7 @@
+{
+	"hero.core.shakti.specialty.description" : "Increases the Speed of Troglodytes and Infernal Troglodytes by 1 and their Attack and Defense by 10% for every hero level.\n\nCan upgrade Troglodytes in the field at an increased cost depending on terrain. Terrain native to opposing factions causes {purification}.",
+	"hero.core.lorelei.specialty.description" : "Increases the Speed of Harpies and Harpy Hags by 1 and their Attack and Defense by 20% for every 2 full hero levels.\n\nCan upgrade Harpies in the field at an increased cost depending on terrain. Terrain native to opposing factions causes {purification}.",
+	"hero.core.ajit.specialty.description" : "Increases the Speed of Beholders and Evil Eyes by 1 and their Attack and Defense by 20% for every 3 full hero levels.\n\nCan upgrade Beholders in the field at an increased cost depending on terrain. Terrain native to opposing factions causes {purification}.",
+	"hero.core.dace.specialty.description" : "Increases the Speed of Minotaurs and Minotaur Kings by 1 and their Attack and Defense by 20% for every 5 full hero levels.\n\nCan upgrade Minotaurs in the field at an increased cost depending on terrain. Terrain native to opposing factions causes {purification}.",
+	"hero.core.synca.specialty.description" : "Increases the Speed of Manticores and Scorpicores by 1 and their Attack and Defense by 20% for every 6 full hero levels.\n\nCan upgrade Manticores in the field at an increased cost depending on terrain. Terrain native to opposing factions causes {purification}."
+}

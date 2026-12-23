@@ -6,8 +6,8 @@ Detailed mechanics, requirements and compatibility notes are described in the in
 
 ## Current Artifact Modules
 
-- **Diplomatic Artifacts** — reworks Diplomat's Cloak, its components, Shackles of War and related Diplomacy interactions.
-- **Armageddon's Blade** — reworks Armageddon's Blade into a six-component combination artifact with a custom 0-mana Armageddon spell and strong protection from fire magic.
+- **Diplomatic Artifacts** — **Diplomat's Cloak** grants **Expert Disguise**. Only a hero wearing the cloak with **Expert Diplomacy** can retreat or surrender despite **Shackles of War**.
+- **Armageddon's Blade** — a six-component artifact that protects against fire magic and lets the hero cast **Armag. Blade** for **0 mana**. When equipped, it grants the hero a **Spell Book** if they do not already have one.
 - **Boots of Reinforcement** — a new four-component **Relic** artifact focused on army logistics and adventure-map mobility, together with its own **Reinforcements** spell.
 - **Golden Goose** — reworks Golden Goose and its gold-producing components, providing income to the bearer and a stacking per-hero synergy with allied heroes who have {Estates}.
 - **Cornucopia** — expands Cornucopia with a stacking per-hero synergy for allied {rare-resource production specialists}.

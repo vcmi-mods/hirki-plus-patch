@@ -1,0 +1,28 @@
+{
+  "core:sephinroth": {
+    "images": {
+      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CRYSTAL_BOWL_44x44.png",
+      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CRYSTAL_BOWL_32x32.png"
+    },
+    "texts": {
+      "specialty": {
+        "name": "+1 Crystal Bowl",
+        "description": "Increases the kingdom's crystal bowl production by {+1} per day.",
+        "tooltip": "{+1} crystal bowl per day."
+      }
+    }
+  },
+  "hota.cove:15andal": {
+    "images": {
+      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CRYSTAL_BOWL_44x44.png",
+      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CRYSTAL_BOWL_32x32.png"
+    },
+    "texts": {
+      "specialty": {
+        "name": "+1 Crystal Bowl",
+        "description": "Increases the kingdom's crystal bowl production by {+1} per day.",
+        "tooltip": "{+1} crystal bowl per day."
+      }
+    }
+  }
+}

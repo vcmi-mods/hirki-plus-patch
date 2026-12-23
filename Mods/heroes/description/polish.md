@@ -16,17 +16,13 @@ pierwotnego charakteru, gdy tylko jest to możliwe.
   Płatnerzem, a jego specjalność **Majestat Króla** daje +1 do morale i chroni
   armię przed zwykłymi karami do morale.
 
-## Armie początkowe specjalistów
+## Specjaliści jednostek
 
-Moduły armii specjalistów sprawiają, że bohaterowie specjalizujący się w
-jednostkach zaczynają z jednostką swojej specjalizacji na pierwszym slocie
-armii. Po ucieczce z bitwy objęci zmianą bohaterowie wracają do Karczmy z **1
-jednostką swojej specjalizacji** zamiast jednostki 1. poziomu z frakcji, do
-której należą.
+Specjaliści ze wszystkich 12 frakcji mogą ulepszać oddziały w polu. Bohaterowie specjalizujący się w jednostkach poziomów 1–6 zaczynają z oddziałem swojej specjalizacji na pierwszym miejscu w armii. Po ucieczce wracają do Karczmy z jedną taką jednostką.
 
-Zmiany obejmują wyłącznie standardowych bohaterów specjalizujących się w
-jednostkach poziomów **3–6**. Specjaliści jednostek poziomu **1, 2 i 7** oraz
-bohaterowie kampanijni zostali celowo pominięci.
+* **Teren** decyduje o cenie i wyniku ulepszenia. Naszyjnik Świętości chroni przed korupcją, a Naszyjnik Śmierci przed oczyszczeniem.
+* **Dodatkowe szkolenie** daje wybranym bohaterom nowe możliwości ulepszania jednostek wraz ze wzrostem poziomu.
+* **Specjaliści Nawigacji** mogą szkolić na morzu jednostki własnej frakcji.
+* **Bohaterowie kampanijni** to opcjonalny moduł, domyślnie wyłączony.
 
-Moduły zmieniają wyłącznie skład i kolejność armii początkowych. Nie zmieniają
-mechaniki specjalności bohaterów.
+W opisach frakcji znajdziesz armie początkowe, koszty i wyniki przemian dla każdego bohatera.

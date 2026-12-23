@@ -1,0 +1,47 @@
+{
+	"name" : "Creature Specialists",
+	"description" : "Specialists from **all 12 factions** can upgrade their troops in the field without returning to town or building an upgraded dwelling. Check the terrain under the hero before upgrading. It determines both the cost and the resulting creature.\n\n## Starting armies\n\nTier 1–6 specialists start with their specialty creature in the first army slot. After retreating, they return to the Tavern with one such creature. See each faction for starting armies and exceptions.\n\n## Terrain and factions\n\nThese groups apply to field upgrades. Terrain native to your group is friendly. Terrain native to the opposing group is hostile.\n\n* **Good** — Castle, Rampart, Tower, Conflux and Bulwark. Friendly terrain includes grass, snow and highlands.\n* **Evil** — Inferno, Necropolis, Dungeon, Fortress and Cove. Friendly terrain includes lava, dirt, subterranean terrain and swamp.\n* **Neutral factions** — Stronghold and Factory. Rough, wasteland and sand are neutral for both groups above.\n\n## Corruption and purification\n\nOn hostile terrain without protection, upgrading transforms the **entire stack** into a different creature. The result depends on the specialist, creature and terrain. A weaker creature may replace the original at no cost. Transforming into a more expensive creature can carry a steep surcharge.\n\n* Good heroes can equip the **Pendant of Holiness** to prevent **corruption**.\n* Evil heroes can equip the **Pendant of Death** to prevent **purification**.\n\nProtection preserves normal upgrade options at the hostile terrain rate. Stronghold and Factory are immune to both effects.\n\n## Field upgrade costs\n\nRates apply to the **difference in recruitment costs** between the two creatures. If a town upgrade costs 100 gold, a rate of 140% means you pay 140 gold per creature in the field.\n\n**Good and Evil** — friendly / neutral / protected hostile terrain\n\n* **T1** — 110% / 120% / 130%\n* **T2** — 120% / 140% / 160%\n* **T3** — 130% / 160% / 190%\n* **T4** — 140% / 180% / 220%\n* **T5** — 150% / 200% / 250%\n* **T6** — 160% / 220% / 280%\n\n**Stronghold and Factory** — native terrain / other land. Stronghold pays less on rough terrain and Factory on wasteland.\n\n* **T1** — 110% / 130%\n* **T2** — 120% / 150%\n* **T3** — 130% / 170%\n* **T4** — 140% / 190%\n* **T5** — 150% / 210%\n* **T6** — 160% / 230%\n\n## Additional upgrades\n\nSelected heroes unlock training for **Steel Golems, Mummies, Trolls, Sharpshooters and Enchanters** as they gain levels. Combat bonuses can apply before training becomes available. Enchanters belong to Tower and are native to snow.\n\n## At sea\n\nCove creature specialists pay town prices at sea. Individual exceptions are listed under each hero. The separate **Navigation Specialists** module allows heroes with that specialty to train their own faction's troops at sea. The Navigation skill alone does not grant this ability.\n\n## Campaign heroes\n\n**Campaign Heroes** is disabled by default. Enable it to include these heroes on maps where they are available.",
+	"author" : "bew_",
+	"version" : "1.0.0",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota"
+	],
+	"bonuses" : {
+		"HPP_CORRUPTION_PROTECTION" : {
+			"hidden" : true
+		},
+		"HPP_PURIFICATION_PROTECTION" : {
+			"hidden" : true
+		},
+		"HPP_SHARPSHOOTER_SPECIALIST_LEVEL" : {
+			"hidden" : true
+		},
+		"HPP_ENCHANTER_SPECIALIST_LEVEL" : {
+			"hidden" : true
+		}
+	},
+	"artifacts" : [
+		"config/artifacts/ProtectionArtifacts.json"
+	],
+	"polish" : {
+		"name" : "Specjaliści jednostek",
+		"description" : "Specjaliści z **12 frakcji** mogą ulepszać swoje jednostki w polu bez powrotu do miasta i bez budowy ulepszonego siedliska. Przed ulepszeniem sprawdź teren pod bohaterem. Od niego zależy zarówno cena, jak i to, w co zmieni się oddział.\n\n## Armie początkowe\n\nSpecjaliści jednostek poziomów 1–6 zaczynają z oddziałem swojej specjalizacji na pierwszym miejscu w armii. Po ucieczce z bitwy wracają do Karczmy z jedną taką jednostką. Składy armii i wyjątki znajdziesz w opisach frakcji.\n\n## Tereny i frakcje\n\nTen podział dotyczy ulepszeń w polu. Tereny własnej grupy są przyjazne, a tereny przeciwnej grupy są wrogie.\n\n* **Dobro** — Zamek, Bastion, Forteca, Wrota Żywiołów i Warownia. Tereny przyjazne to trawa, śnieg i wyżyny.\n* **Zło** — Inferno, Nekropolia, Loch, Cytadela i Przystań. Tereny przyjazne to lawa, ziemia, podziemia i bagna.\n* **Frakcje neutralne** — Twierdza i Fabryka. Ziemia skalista, pustkowia i piasek są neutralne dla obu powyższych grup.\n\n## Korupcja i oczyszczenie\n\nNa wrogim terenie bez ochrony ulepszenie zmienia **cały oddział** w inną jednostkę. Wynik zależy od specjalisty, jednostki i terenu. Słabsza jednostka może zastąpić dotychczasową bez opłaty. Przemiana w droższą może wymagać znacznej dopłaty.\n\n* Bohaterów dobra przed **korupcją** chroni założony **Naszyjnik Świętości**.\n* Bohaterów zła przed **oczyszczeniem** chroni założony **Naszyjnik Śmierci**.\n\nZ ochroną zachowujesz zwykłe ścieżki ulepszeń, ale płacisz stawkę za wrogi teren. Twierdza i Fabryka są odporne na oba efekty.\n\n## Koszty ulepszeń w polu\n\nProcent odnosi się do **różnicy cen rekrutacji** obu jednostek. Jeśli ulepszenie w mieście kosztuje 100 sztuk złota, przy stawce 140% zapłacisz w polu 140 sztuk złota za jednostkę.\n\n**Dobro i zło** — teren przyjazny / neutralny / wrogi z ochroną\n\n* **T1** — 110% / 120% / 130%\n* **T2** — 120% / 140% / 160%\n* **T3** — 130% / 160% / 190%\n* **T4** — 140% / 180% / 220%\n* **T5** — 150% / 200% / 250%\n* **T6** — 160% / 220% / 280%\n\n**Twierdza i Fabryka** — teren natywny / pozostałe tereny lądowe. Twierdza płaci mniej na ziemi skalistej, Fabryka na pustkowiach.\n\n* **T1** — 110% / 130%\n* **T2** — 120% / 150%\n* **T3** — 130% / 170%\n* **T4** — 140% / 190%\n* **T5** — 150% / 210%\n* **T6** — 160% / 230%\n\n## Dodatkowe ulepszenia\n\nWybrani specjaliści z czasem uczą się szkolić **Stalowe golemy, Mumie, Trolle, neutralnych Strzelców i Czarodziejów**. Premia bojowa może działać wcześniej niż możliwość szkolenia. Czarodzieje należą do Fortecy i mają śnieg jako teren natywny.\n\n## Na morzu\n\nSpecjaliści jednostek Przystani korzystają na morzu z cen miejskich. Wyjątki opisano przy bohaterach. Osobny moduł **Specjaliści Nawigacji** pozwala szkolić na morzu jednostki własnej frakcji. Sama umiejętność Nawigacji nie wystarcza.\n\n## Bohaterowie kampanijni\n\nModuł **Bohaterowie kampanijni** jest domyślnie wyłączony. Włącz go, jeśli chcesz objąć zmianami także tych bohaterów na mapach, na których są dostępni.",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"creatures" : [
+		"config/creatures/EnchanterTowerAlignment.json"
+	],
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

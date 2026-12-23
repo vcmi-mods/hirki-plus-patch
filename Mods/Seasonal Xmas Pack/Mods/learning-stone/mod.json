@@ -1,0 +1,20 @@
+{
+	"name": "Learning Stone",
+	"description": "Both the regular and snow-covered **Learning Stone** wear Santa hats. The crystal keeps its original pulse, and visiting heroes earn the same experience.",
+	"author": "bew_",
+	"version": "1.0.0",
+	"modType": "Objects",
+	"depends": [
+		"hota",
+		"hota.mapdecorations"
+	],
+	"polish": {
+		"name": "Kamień Wiedzy",
+		"description": "Zwykły i ośnieżony **Kamień Wiedzy** zyskują czapki Mikołaja. Kryształ nadal pulsuje w oryginalnym rytmie. Odwiedziny dają tyle samo doświadczenia."
+	},
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		]
+	}
+}

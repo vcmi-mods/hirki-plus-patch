@@ -1,0 +1,7 @@
+{
+  "core:goldDragon": {
+    "graphics": {
+      "animation": "xmas/dragon-breath/CDDRAG.def"
+    }
+  }
+}

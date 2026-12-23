@@ -6,45 +6,50 @@
 					"type" : "GENERATE_RESOURCE",
 					"subtype" : "gold"
 				},
-				"market" : {
-					"type" : "MARKETPLACE_ACCESS",
-					"propagator" : "TEAM"
-				},
 				"additional_market" : {
 					"type" : "MARKETPLACE_ACCESS"
 				}
 			}
 		},
 		"basic" : {
-			"description" : "{Basic Estates}\n\nThe hero generates {250} gold per day {for the owning player}. In addition, the hero improves {Marketplace exchange rates for the entire team} as if it had {1} additional Marketplace.",
+			"description" : "{Basic Estates}\n\nThe hero earns {250} gold per day for the owner. Only {the owning player} trades as if they had {1} extra Marketplace.",
 			"effects" : {
 				"main" : {
 					"val" : 250
 				},
 				"market" : {
+					"type" : "MARKETPLACE_ACCESS",
+					"propagator" : "PLAYER",
 					"val" : 1
 				}
 			}
 		},
 		"advanced" : {
-			"description" : "{Advanced Estates}\n\nThe hero generates {500} gold per day {for the owning player}. In addition, the hero improves {Marketplace exchange rates for the entire team} as if it had {2} additional Marketplaces.",
+			"description" : "{Advanced Estates}\n\nThe hero earns {500} gold per day for the owner. The {entire team} trades as if it had {1} extra Marketplace.",
 			"effects" : {
 				"main" : {
 					"val" : 500
 				},
 				"market" : {
-					"val" : 2
+					"type" : "MARKETPLACE_ACCESS",
+					"propagator" : "TEAM",
+					"val" : 1
 				}
 			}
 		},
 		"expert" : {
-			"description" : "{Expert Estates}\n\nThe hero generates {1000} gold per day {for the owning player}. In addition, the hero improves {Marketplace exchange rates for the entire team} as if it had {3} additional Marketplaces.",
+			"description" : "{Expert Estates}\n\nThe hero earns {1000} gold per day for the owner. The {entire team} trades as if it had {2} extra Marketplaces.\n\nIf short of gold for {surrender}, this hero can sell resources during battle at a {Marketplace} built in one of the owner’s towns.",
 			"effects" : {
 				"main" : {
 					"val" : 1000
 				},
 				"market" : {
-					"val" : 3
+					"type" : "MARKETPLACE_ACCESS",
+					"propagator" : "TEAM",
+					"val" : 2
+				},
+				"surrenderMarket" : {
+					"type" : "SURRENDER_MARKETPLACE_ACCESS"
 				}
 			}
 		}

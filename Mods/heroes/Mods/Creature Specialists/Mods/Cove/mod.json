@@ -1,0 +1,40 @@
+{
+	"name" : "Cove",
+	"description" : "**Cove** — native terrain — swamp. Lava, dirt, subterranean terrain and swamp are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Death** to prevent purification.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Cassiopeia\n\n**Starting army** — 15–25 Nymphs, 15–25 Nymphs, 15–25 Nymphs.\n\n**Field upgrade** — Nymph → Oceanid\n\n* Friendly terrain — **110%**\n* Neutral terrain — **120%**\n* Hostile terrain with protection — **130%**\n\n**At sea** — Nymph → Oceanid (**100%**)\n\n**Purification without protection** — Nymph\n\n* Grass — **Pikeman**\n* Snow — **Gremlin**\n* Highlands — **Pixie**\n\n## Derek\n\n**Starting army** — 6–9 Crew Mates, 6–9 Crew Mates, 6–9 Crew Mates.\n\n**Field upgrade** — Crew Mate → Seaman\n\n* Friendly terrain — **120%**\n* Neutral terrain — **140%**\n* Hostile terrain with protection — **160%**\n\n**At sea** — Crew Mate → Seaman (**100%**)\n\n**Purification without protection** — Crew Mate\n\n* Grass — **Pikeman**\n* Snow — **Gremlin**\n* Highlands — **Pixie**\n\n## Anabel\n\n**Starting army** — 4–7 Pirates, 4–7 Pirates, 15–25 Nymphs.\n\n**Field upgrade** — Pirate → Corsair\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**At sea** — Pirate → Corsair (**100%**), Corsair → Sea Dog (**100%**)\n\n**Purification without protection** — Pirate\n\n* Grass — **Wood Elf**\n* Snow — **Snow Elf**\n* Highlands — **Water Elemental**\n\n## Illor\n\n**Starting army** — 3–5 Stormbirds, 15–25 Nymphs, 4–7 Pirates.\n\n**Field upgrade** — Stormbird → Ayssid\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**At sea** — Stormbird → Ayssid (**100%**)\n\n**Purification without protection** — Stormbird\n\n* Grass — **Pegasus**\n* Snow — **Stone Gargoyle**\n* Highlands — **Air Elemental**\n\n## Casmetra\n\n**Starting army** — 2 Sea Witches, 15–25 Nymphs, 6–9 Crew Mates.\n\n**Field upgrade** — Sea Witch → Sorceress\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**At sea** — Sea Witch → Sorceress (**100%**)\n\n**Purification without protection** — Sea Witch\n\n* Grass — **Monk**\n* Snow — **Mage**\n* Highlands — **Air Elemental**",
+	"polish" : {
+		"name" : "Przystań",
+		"description" : "**Przystań** — teren natywny — bagna. Lawa, ziemia, podziemia i bagna są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Śmierci**, aby zapobiec oczyszczeniu.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Cassiopeia\n\n**Armia początkowa** — 15–25 Nereid, 15–25 Nereid, 15–25 Nereid.\n\n**Ulepszenie w polu** — Nereida → Okeanida\n\n* Teren przyjazny — **110%**\n* Teren neutralny — **120%**\n* Teren wrogi z ochroną — **130%**\n\n**Na morzu** — Nereida → Okeanida (**100%**)\n\n**Oczyszczenie bez ochrony** — Nereida\n\n* Trawa — **Pikinier**\n* Śnieg — **Gremlin**\n* Wyżyny — **Rusałka**\n\n## Derek\n\n**Armia początkowa** — 6–9 Marynarzy, 6–9 Marynarzy, 6–9 Marynarzy.\n\n**Ulepszenie w polu** — Marynarz → Żeglarz\n\n* Teren przyjazny — **120%**\n* Teren neutralny — **140%**\n* Teren wrogi z ochroną — **160%**\n\n**Na morzu** — Marynarz → Żeglarz (**100%**)\n\n**Oczyszczenie bez ochrony** — Marynarz\n\n* Trawa — **Pikinier**\n* Śnieg — **Gremlin**\n* Wyżyny — **Rusałka**\n\n## Anabel\n\n**Armia początkowa** — 4–7 Piratów, 4–7 Piratów, 15–25 Nereid.\n\n**Ulepszenie w polu** — Pirat → Korsarz\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Na morzu** — Pirat → Korsarz (**100%**), Korsarz → Wilk morski (**100%**)\n\n**Oczyszczenie bez ochrony** — Pirat\n\n* Trawa — **Elf**\n* Śnieg — **Śnieżny elf**\n* Wyżyny — **Żywiołak Wody**\n\n## Illor\n\n**Armia początkowa** — 3–5 Bestii sztormów, 15–25 Nereid, 4–7 Piratów.\n\n**Ulepszenie w polu** — Bestia sztormów → Ajssid\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Na morzu** — Bestia sztormów → Ajssid (**100%**)\n\n**Oczyszczenie bez ochrony** — Bestia sztormów\n\n* Trawa — **Pegaz**\n* Śnieg — **Kamienny gargulec**\n* Wyżyny — **Żywiołak Powietrza**\n\n## Casmetra\n\n**Armia początkowa** — 2 Zaklinaczki, 15–25 Nereid, 6–9 Marynarzy.\n\n**Ulepszenie w polu** — Zaklinaczka → Czarodziejka\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Na morzu** — Zaklinaczka → Czarodziejka (**100%**)\n\n**Oczyszczenie bez ochrony** — Zaklinaczka\n\n* Trawa — **Mnich**\n* Śnieg — **Mag**\n* Wyżyny — **Żywiołak Powietrza**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.cove",
+		"hota.bulwark"
+	],
+	"heroes" : [
+		"config/heroes/Cassiopeia.json",
+		"config/heroes/Derek.json",
+		"config/heroes/Anabel.json",
+		"config/heroes/Illor.json",
+		"config/heroes/Casmetra.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

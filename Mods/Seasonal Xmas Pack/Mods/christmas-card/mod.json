@@ -1,0 +1,33 @@
+{
+	"name": "Christmas Card",
+	"description": "A **Christmas Card** replaces the Spell Scroll on the adventure map and in the information window. The spell inside works just like a spell on a scroll.",
+	"version": "1.0.0",
+	"author": "bew_",
+	"modType": "Objects",
+	"depends": [
+		"hota"
+	],
+	"polish": {
+		"name": "Świąteczna kartka",
+		"description": "**Świąteczna kartka** zastępuje Zwój z zaklęciem na mapie i w oknie informacji. W środku znajdziesz zaklęcie, z którego bohater może korzystać tak samo jak ze zwoju.",
+		"translations": [
+			"translation/polish.json"
+		]
+	},
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		]
+	},
+	"objects": [
+		"config/objects/ChristmasCardName.json"
+	],
+	"artifacts": [
+		"config/artifacts/ChristmasCardName.json"
+	],
+	"english": {
+		"translations": [
+			"translation/english.json"
+		]
+	}
+}

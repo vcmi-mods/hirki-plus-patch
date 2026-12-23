@@ -1,0 +1,31 @@
+{
+	"name": "Christmas Tree",
+	"description": "The **Tree of Knowledge** becomes a Christmas tree with twinkling lights and a golden star. On snowy terrain, snow rests on its branches.\n\nThe tree greets visiting heroes with festive messages. The cost and reward stay the same.",
+	"author": "bew_",
+	"version": "1.0.0",
+	"modType": "Objects",
+	"depends": [
+		"hota",
+		"hota.mapdecorations"
+	],
+	"polish": {
+		"name": "Choinka",
+		"description": "**Drzewo Wiedzy** zmienia się w choinkę z migoczącymi lampkami i złotą gwiazdą. W zimowym wariancie śnieg pokrywa gałęzie.\n\nChoinka wita bohatera nowymi komunikatami. Koszt nauki i nagroda pozostają bez zmian.",
+		"translations": [
+			"translation/polish.json"
+		]
+	},
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		]
+	},
+	"objects": [
+		"config/objects/TreeOfKnowledgeChristmasName.json"
+	],
+	"english": {
+		"translations": [
+			"translation/english.json"
+		]
+	}
+}

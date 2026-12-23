@@ -1,0 +1,7 @@
+{
+  "core:blackDragon": {
+    "graphics": {
+      "animation": "xmas/dragon-breath/CBDRGN.def"
+    }
+  }
+}

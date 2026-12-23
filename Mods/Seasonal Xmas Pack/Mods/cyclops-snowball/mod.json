@@ -1,0 +1,25 @@
+{
+	"name": "Snowball",
+	"description": "**Cyclopes and Cyclops Kings** throw snowballs. Even the Catapult fires snowballs during sieges.\n\nThe new artwork also appears on the adventure map, in creature portraits and on the icons for the Catapult and Yog’s specialty. Range and damage stay the same.",
+	"author": "bew_",
+	"version": "1.0.0",
+	"modType": "Graphical",
+	"polish": {
+		"name": "Snowball",
+		"description": "**Cyklopy i Cyklopy Królewskie** rzucają śnieżkami. Nawet Katapulta strzela kulami śniegu.\n\nŚwiąteczne grafiki widać też na mapie przygody, na portretach jednostek oraz na ikonach Katapulty i specjalizacji Yoga. Zasięg i obrażenia pozostają bez zmian."
+	},
+	"creatures": [
+		"config/creatures/CyclopsSnowball.json"
+	],
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		]
+	},
+	"artifacts": [
+		"config/artifacts/CatapultSnowball.json"
+	],
+	"heroes": [
+		"config/heroes/YogSpecialty.json"
+	]
+}

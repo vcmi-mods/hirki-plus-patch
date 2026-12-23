@@ -1,0 +1,37 @@
+{
+	"name" : "Necropolis (Campaign)",
+	"description" : "**Necropolis** — native terrain — dirt. Lava, dirt, subterranean terrain and swamp are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Death** to prevent purification.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Boyd\n\n**Starting army** — 20–30 Skeletons, 20–30 Skeletons, 20–30 Skeletons.\n\n**Field upgrade** — Skeleton → Skeleton Warrior\n\n* Friendly terrain — **110%**\n* Neutral terrain — **120%**\n* Hostile terrain with protection — **130%**\n\n**Purification without protection** — Skeleton\n\n* Grass — **Pikeman**\n* Snow — **Gremlin**\n* Highlands — **Pixie**\n\n## Maximus\n\n**Starting army** — 1 Black Knight, 4–6 Walking Dead, 4–6 Walking Dead.\n\n**Field upgrade** — Black Knight → Dread Knight\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Purification without protection** — Black Knight\n\n* Grass — **Cavalier**\n* Snow — **Mammoth**\n* Highlands — **Earth Elemental**",
+	"polish" : {
+		"name" : "Nekropolia (kampania)",
+		"description" : "**Nekropolia** — teren natywny — ziemia. Lawa, ziemia, podziemia i bagna są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Śmierci**, aby zapobiec oczyszczeniu.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Boyd\n\n**Armia początkowa** — 20–30 Szkieletów, 20–30 Szkieletów, 20–30 Szkieletów.\n\n**Ulepszenie w polu** — Szkielet → Kościej\n\n* Teren przyjazny — **110%**\n* Teren neutralny — **120%**\n* Teren wrogi z ochroną — **130%**\n\n**Oczyszczenie bez ochrony** — Szkielet\n\n* Trawa — **Pikinier**\n* Śnieg — **Gremlin**\n* Wyżyny — **Rusałka**\n\n## Maximus\n\n**Armia początkowa** — 1 Czarny rycerz, 4–6 Ożywieńców, 4–6 Ożywieńców.\n\n**Ulepszenie w polu** — Czarny rycerz → Upiorny rycerz\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Oczyszczenie bez ochrony** — Czarny rycerz\n\n* Trawa — **Kawalerzysta**\n* Śnieg — **Mamut**\n* Wyżyny — **Żywiołak Ziemi**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.heroes",
+		"hota.bulwark"
+	],
+	"heroes" : [
+		"config/heroes/Boyd.json",
+		"config/heroes/Maximus.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

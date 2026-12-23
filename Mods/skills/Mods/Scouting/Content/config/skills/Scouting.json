@@ -5,46 +5,40 @@
 				"main" : {
 					"type" : "SIGHT_RADIUS",
 					"valueType" : "BASE_NUMBER"
-				},
-				"thieves_guild" : {
-					"type" : "THIEVES_GUILD_ACCESS",
-					"propagator" : "TEAM"
-				},
-				"additional_thieves_guild" : {
-					"type" : "THIEVES_GUILD_ACCESS"
 				}
 			}
 		},
 		"basic" : {
-			"description" : "{Basic Scouting}\n\nBasic Scouting increases the hero's {scouting radius by 1 tile}.\n\nIt reveals {additional information about the foes in the tavern} for {the hero's owner and allies}, as if the team had {1 additional Tavern}.",
+			"description" : "{Basic Scouting}\n\nIncreases the hero's {scouting radius by 1 tile}.",
 			"effects" : {
 				"main" : {
-					"val" : 1
-				},
-				"thieves_guild" : {
 					"val" : 1
 				}
 			}
 		},
 		"advanced" : {
-			"description" : "{Advanced Scouting}\n\nAdvanced Scouting increases the hero's {scouting radius by 2 tiles}.\n\nIt reveals {additional information about the foes in the tavern} for {the hero's owner and allies}, as if the team had {2 additional Taverns}.",
+			"description" : "{Advanced Scouting}\n\nIncreases the hero's {scouting radius by 3 tiles}.\n\nThe Thieves' Guild counts {1 extra Tavern} only for {the hero's owner}.",
 			"effects" : {
 				"main" : {
 					"val" : 3
 				},
 				"thieves_guild" : {
-					"val" : 2
+					"type" : "THIEVES_GUILD_ACCESS",
+					"propagator" : "PLAYER",
+					"val" : 1
 				}
 			}
 		},
 		"expert" : {
-			"description" : "{Expert Scouting}\n\nExpert Scouting increases the hero's {scouting radius by 3 tiles}.\n\nIt reveals {additional information about the foes in the tavern} for {the hero's owner and allies}, as if the team had {3 additional Taverns}.",
+			"description" : "{Expert Scouting}\n\nIncreases the hero's {scouting radius by 5 tiles}.\n\nThe Thieves' Guild counts {1 extra Tavern} for {the entire team}.",
 			"effects" : {
 				"main" : {
 					"val" : 5
 				},
 				"thieves_guild" : {
-					"val" : 3
+					"type" : "THIEVES_GUILD_ACCESS",
+					"propagator" : "TEAM",
+					"val" : 1
 				}
 			}
 		}

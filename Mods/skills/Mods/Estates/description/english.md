@@ -1,15 +1,15 @@
-Improves **Estates** into a stronger economic support skill.
+**Estates** provides daily gold for the hero's owner and improves Marketplace exchange rates. Income and exchange rate bonuses from multiple heroes stack.
 
-Estates preserves the daily gold income from Horn of the Abyss for the hero's owner and additionally improves Marketplace exchange rates for the entire team.
+## Skill effects
 
-Gold income from multiple Estates heroes stacks for their respective owners, while their Marketplace bonuses support the whole team.
+* **Basic** grants **250 gold** per day. Only the owner trades as if they had **1 extra Marketplace**.
+* **Advanced** grants **500 gold** per day. The whole team trades as if it had **1 extra Marketplace**.
+* **Expert** grants **1000 gold** per day. The whole team trades as if it had **2 extra Marketplaces**.
 
-## Skill Effects
+## Surrender
 
-* **Basic Estates:** +250 gold per day for the owning player; team exchange rates as if it had 1 additional Marketplace
-* **Advanced Estates:** +500 gold per day for the owning player; team exchange rates as if it had 2 additional Marketplaces
-* **Expert Estates:** +1000 gold per day for the owning player; team exchange rates as if it had 3 additional Marketplaces
+If the player lacks the gold to surrender, the hero with **Expert Estates** can sell resources during battle. The player must have a **Marketplace** built in at least one town. This ability applies only to that hero.
 
-## Specialist Interaction
+## Lord Haart
 
-Lord Haart's Estates specialty increases the gold income generated for his owner, but does not further improve Marketplace exchange rates.
+Lord Haart's specialty increases only the gold income from Estates.

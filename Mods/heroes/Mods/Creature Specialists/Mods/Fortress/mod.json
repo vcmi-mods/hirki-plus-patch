@@ -1,0 +1,40 @@
+{
+	"name" : "Fortress",
+	"description" : "**Fortress** — native terrain — swamp. Lava, dirt, subterranean terrain and swamp are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Death** to prevent purification.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Drakon\n\n**Starting army** — 15–25 Gnolls, 15–25 Gnolls, 15–25 Gnolls.\n\n**Field upgrade** — Gnoll → Gnoll Marauder\n\n* Friendly terrain — **110%**\n* Neutral terrain — **120%**\n* Hostile terrain with protection — **130%**\n\n**Purification without protection** — Gnoll\n\n* Grass — **Pikeman**\n* Snow — **Gremlin**\n* Highlands — **Pixie**\n\n## Wystan\n\n**Starting army** — 4–7 Lizardmen, 4–7 Lizardmen, 4–7 Lizardmen.\n\n**Field upgrade** — Lizardman → Lizard Warrior\n\n* Friendly terrain — **120%**\n* Neutral terrain — **140%**\n* Hostile terrain with protection — **160%**\n\n**Purification without protection** — Lizardman\n\n* Grass — **Archer**\n* Snow — **Snow Elf**\n* Highlands — **Water Elemental**\n\n## Korbac\n\n**Starting army** — 3–4 Serpent Flies, 3–4 Serpent Flies, 15–25 Gnolls.\n\n**Field upgrade** — Serpent Fly → Dragon Fly\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**Purification without protection** — Serpent Fly\n\n* Grass — **Griffin**\n* Snow — **Stone Gargoyle**\n* Highlands — **Air Elemental**\n\n## Bron\n\n**Starting army** — 3–5 Basilisks, 15–25 Gnolls, 3–4 Serpent Flies.\n\n**Field upgrade** — Basilisk → Greater Basilisk\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Purification without protection** — Basilisk\n\n* Grass — **Dendroid Guard**\n* Snow — **Yeti**\n* Highlands — **Water Elemental**\n\n## Alkin\n\n**Starting army** — 2 Gorgons, 15–25 Gnolls, 3–4 Serpent Flies.\n\n**Field upgrade** — Gorgon → Mighty Gorgon\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**Purification without protection** — Gorgon\n\n* Grass — **Unicorn**\n* Snow — **Mammoth**\n* Highlands — **Earth Elemental**\n\n## Broghild\n\n**Starting army** — 1 Wyvern, 8–13 Gnolls, 8–13 Gnolls.\n\n**Field upgrade** — Wyvern → Wyvern Monarch\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Purification without protection** — Wyvern\n\n* Grass — **Griffin**\n* Snow — **Stone Gargoyle**\n* Highlands — **Air Elemental**",
+	"polish" : {
+		"name" : "Cytadela",
+		"description" : "**Cytadela** — teren natywny — bagna. Lawa, ziemia, podziemia i bagna są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Śmierci**, aby zapobiec oczyszczeniu.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Drakon\n\n**Armia początkowa** — 15–25 Gnolli, 15–25 Gnolli, 15–25 Gnolli.\n\n**Ulepszenie w polu** — Gnoll → Gnoll maruder\n\n* Teren przyjazny — **110%**\n* Teren neutralny — **120%**\n* Teren wrogi z ochroną — **130%**\n\n**Oczyszczenie bez ochrony** — Gnoll\n\n* Trawa — **Pikinier**\n* Śnieg — **Gremlin**\n* Wyżyny — **Rusałka**\n\n## Wystan\n\n**Armia początkowa** — 4–7 Jaszczuroludzi, 4–7 Jaszczuroludzi, 4–7 Jaszczuroludzi.\n\n**Ulepszenie w polu** — Jaszczuroludź → Jaszczurzy wojownik\n\n* Teren przyjazny — **120%**\n* Teren neutralny — **140%**\n* Teren wrogi z ochroną — **160%**\n\n**Oczyszczenie bez ochrony** — Jaszczuroludź\n\n* Trawa — **Łucznik**\n* Śnieg — **Śnieżny elf**\n* Wyżyny — **Żywiołak Wody**\n\n## Korbac\n\n**Armia początkowa** — 3–4 Ważki, 3–4 Ważki, 15–25 Gnolli.\n\n**Ulepszenie w polu** — Ważka → Smocza ważka\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Oczyszczenie bez ochrony** — Ważka\n\n* Trawa — **Gryf**\n* Śnieg — **Kamienny gargulec**\n* Wyżyny — **Żywiołak Powietrza**\n\n## Bron\n\n**Armia początkowa** — 3–5 Bazyliszków, 15–25 Gnolli, 3–4 Ważki.\n\n**Ulepszenie w polu** — Bazyliszek → Bazyliszek większy\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Oczyszczenie bez ochrony** — Bazyliszek\n\n* Trawa — **Drzewiec**\n* Śnieg — **Yeti**\n* Wyżyny — **Żywiołak Wody**\n\n## Alkin\n\n**Armia początkowa** — 2 Gorgony, 15–25 Gnolli, 3–4 Ważki.\n\n**Ulepszenie w polu** — Gorgona → Wielka gorgona\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Oczyszczenie bez ochrony** — Gorgona\n\n* Trawa — **Jednorożec**\n* Śnieg — **Mamut**\n* Wyżyny — **Żywiołak Ziemi**\n\n## Broghild\n\n**Armia początkowa** — 1 Wiwerna, 8–13 Gnolli, 8–13 Gnolli.\n\n**Ulepszenie w polu** — Wiwerna → Wiwerna królewska\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Oczyszczenie bez ochrony** — Wiwerna\n\n* Trawa — **Gryf**\n* Śnieg — **Kamienny gargulec**\n* Wyżyny — **Żywiołak Powietrza**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.bulwark"
+	],
+	"heroes" : [
+		"config/heroes/Drakon.json",
+		"config/heroes/Wystan.json",
+		"config/heroes/Korbac.json",
+		"config/heroes/Bron.json",
+		"config/heroes/Alkin.json",
+		"config/heroes/Broghild.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

@@ -1,0 +1,97 @@
+{
+	"core:yog" : {
+		"army" : [
+			{
+				"creature" : "cyclop",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "goblinWolfRider",
+				"min" : 3,
+				"max" : 4
+			},
+			{
+				"creature" : "goblinWolfRider",
+				"min" : 3,
+				"max" : 4
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppCyclopNative" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:cyclopKing",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:cyclop",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "rough"
+						}
+					]
+				},
+				"hppCyclopOtherLand" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:cyclopKing",
+					"val" : 130,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:cyclop",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							}
+						]
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Cyclopes and Cyclops Kings by 1 and their Attack and Defense by 20% for every 6 full hero levels.\n\nCan upgrade Cyclopes in the field at an increased cost. Upgrades cost less on rough terrain. Units are immune to {corruption} and {purification}."
+			}
+		}
+	}
+}

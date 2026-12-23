@@ -1,0 +1,35 @@
+{
+	"name" : "Castle (Campaign)",
+	"description" : "**Castle** — native terrain — grass. Grass, snow and highlands are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Holiness** to prevent corruption.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Roland\n\n**Starting army** — 3–5 Swordsmen, 10–20 Pikemen, 4–5 Griffins.\n\n**Field upgrade** — Swordsman → Crusader\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Swordsman\n\n* Lava — **Pit Fiend**\n* Dirt — **Skeleton**\n* Subterranean — **Troglodyte**\n* Swamp — **Gnoll**\n\n## Catherine\n\n**Starting army** — 3–5 Swordsmen, 10–20 Pikemen, 4–5 Griffins.\n\n**Field upgrade** — Swordsman → Crusader\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Swordsman\n\n* Lava — **Pit Fiend**\n* Dirt — **Skeleton**\n* Subterranean — **Troglodyte**\n* Swamp — **Gnoll**",
+	"polish" : {
+		"name" : "Zamek (kampania)",
+		"description" : "**Zamek** — teren natywny — trawa. Trawa, śnieg i wyżyny są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Świętości**, aby zapobiec korupcji.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Roland\n\n**Armia początkowa** — 3–5 Mieczników, 10–20 Pikinierów, 4–5 Gryfów.\n\n**Ulepszenie w polu** — Miecznik → Krzyżowiec\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Miecznik\n\n* Lawa — **Czart**\n* Ziemia — **Szkielet**\n* Podziemia — **Troglodyta**\n* Bagna — **Gnoll**\n\n## Katarzyna\n\n**Armia początkowa** — 3–5 Mieczników, 10–20 Pikinierów, 4–5 Gryfów.\n\n**Ulepszenie w polu** — Miecznik → Krzyżowiec\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Miecznik\n\n* Lawa — **Czart**\n* Ziemia — **Szkielet**\n* Podziemia — **Troglodyta**\n* Bagna — **Gnoll**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain"
+	],
+	"heroes" : [
+		"config/heroes/Roland.json",
+		"config/heroes/Catherine.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

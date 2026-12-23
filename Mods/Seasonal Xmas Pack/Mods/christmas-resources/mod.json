@@ -1,0 +1,42 @@
+{
+	"name": "Christmas Resources",
+	"description": "Seasonal names and artwork appear on the adventure map, on both resource bars and in the specialty descriptions and icons of 17 heroes.\n\n- Wood → **Candy Canes**\n- Mercury → **Pot**\n- Ore → **Gingerbread Cookies**\n- Sulfur → **Saltpeter**\n- Crystal → **Crystal Bowl**\n- Gems → **Christmas Baubles**\n- Gold → **Chocolate Coins**\n\n**Town bonuses**\n\nYou can use Christmas Resources without the town modules. If you enable City Hall or Resource Silo bonuses, specialty descriptions and reward messages automatically use the seasonal names. Reward amounts stay the same.",
+	"version": "1.0.0",
+	"author": "bew_",
+	"modType": "Objects",
+	"polish": {
+		"name": "Świąteczne zasoby",
+		"description": "Świąteczne nazwy i grafiki pojawiają się na mapie, na obu paskach zasobów oraz w opisach i ikonach specjalizacji 17 bohaterów.\n\n- Drewno → **Lizaki**\n- Rtęć → **Garnek**\n- Ruda → **Pierniki**\n- Siarka → **Saletra**\n- Kryształy → **Misa**\n- Klejnoty → **Bombki**\n- Złoto → **Czekoladowe monety**\n\n**Premie miejskie**\n\nMożesz używać świątecznych zasobów bez modułów miejskich. Jeśli włączysz premie z Ratusza lub Magazynu zasobów, opisy specjalizacji i komunikaty o nagrodach automatycznie uwzględnią świąteczne nazwy. Wysokość premii pozostaje bez zmian.",
+		"translations": [
+			"translation/polish.json"
+		]
+	},
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		]
+	},
+	"softDepends": [
+		"hota.heroes3datapatch",
+		"hirki-plus-patch.towns.gold specialist halls",
+		"hirki-plus-patch.towns.resource specialist silos"
+	],
+	"english": {
+		"translations": [
+			"translation/english.json"
+		]
+	},
+	"heroes": [
+		"config/heroes/GoldSpecialtyIcons.json",
+		"config/heroes/GemsSpecialtyIcons.json",
+		"config/heroes/MercurySpecialtyIcons.json",
+		"config/heroes/SulfurSpecialtyIcons.json",
+		"config/heroes/CrystalSpecialtyIcons.json"
+	],
+	"depends": [
+		"hota",
+		"hota.bulwark",
+		"hota.cove",
+		"hota.factory"
+	]
+}

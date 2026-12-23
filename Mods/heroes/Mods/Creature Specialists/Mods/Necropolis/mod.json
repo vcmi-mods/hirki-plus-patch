@@ -1,0 +1,50 @@
+{
+	"name" : "Necropolis",
+	"description" : "**Necropolis** — native terrain — dirt. Lava, dirt, subterranean terrain and swamp are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Death** to prevent purification.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Galthran\n\n**Starting army** — 20–30 Skeletons, 20–30 Skeletons, 20–30 Skeletons.\n\n**Field upgrade** — Skeleton → Skeleton Warrior\n\n* Friendly terrain — **110%**\n* Neutral terrain — **120%**\n* Hostile terrain with protection — **130%**\n\n**Purification without protection** — Skeleton\n\n* Grass — **Pikeman**\n* Snow — **Gremlin**\n* Highlands — **Pixie**\n\n## Straker\n\n**Starting army** — 6–8 Walking Dead, 6–8 Walking Dead, 6–8 Walking Dead.\n\n**Field upgrade** — Walking Dead → Zombie\n\n* Friendly terrain — **120%**\n* Neutral terrain — **140%**\n* Hostile terrain with protection — **160%**\n\n**Purification without protection** — Walking Dead\n\n* Grass — **Dwarf**\n* Snow — **Stone Golem**\n* Highlands — **Pixie**\n\n**Additional training**\n\nFrom **level 1**, Mummies gain +1 Speed and +20% Attack and Defense for every 3 full hero levels.\n\n**Mummies** — Necropolis, native terrain — dirt.\n\nFrom **level 15** — Walking Dead or Zombie → Mummy\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**Purification without protection** — Zombie from level 15\n\n* Grass — **Dwarf**\n* Snow — **Stone Golem**\n* Highlands — **Pixie**\n\n## Charna\n\n**Starting army** — 4–6 Wights, 4–6 Wights, 20–30 Skeletons.\n\n**Field upgrade** — Wight → Wraith\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**Purification without protection** — Wight\n\n* Grass — **Pegasus**\n* Snow — **Stone Gargoyle**\n* Highlands — **Air Elemental**\n\n## Vokial\n\n**Starting army** — 2–4 Vampires, 6–8 Walking Dead, 6–8 Walking Dead.\n\n**Field upgrade** — Vampire → Vampire Lord\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Purification without protection** — Vampire\n\n* Grass — **Monk**\n* Snow — **Genie**\n* Highlands — **Air Elemental**\n\n## Moandor\n\n**Starting army** — 2 Liches, 6–8 Walking Dead, 6–8 Walking Dead.\n\n**Field upgrade** — Lich → Power Lich\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**Purification without protection** — Lich\n\n* Grass — **Monk**\n* Snow — **Mage**\n* Highlands — **Psychic Elemental**\n\n## Tamika\n\n**Starting army** — 1 Black Knight, 4–6 Walking Dead, 4–6 Walking Dead.\n\n**Field upgrade** — Black Knight → Dread Knight\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Purification without protection** — Black Knight\n\n* Grass — **Cavalier**\n* Snow — **Mammoth**\n* Highlands — **Earth Elemental**\n\n## Undead Lord Haart\n\n**Starting army** — 1 Black Knight, 4–6 Walking Dead, 4–6 Walking Dead.\n\n**Field upgrade** — Black Knight → Dread Knight\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Purification without protection** — Black Knight\n\n* Grass — **Cavalier**\n* Snow — **Mammoth**\n* Highlands — **Earth Elemental**",
+	"polish" : {
+		"name" : "Nekropolia",
+		"description" : "**Nekropolia** — teren natywny — ziemia. Lawa, ziemia, podziemia i bagna są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Śmierci**, aby zapobiec oczyszczeniu.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Galthran\n\n**Armia początkowa** — 20–30 Szkieletów, 20–30 Szkieletów, 20–30 Szkieletów.\n\n**Ulepszenie w polu** — Szkielet → Kościej\n\n* Teren przyjazny — **110%**\n* Teren neutralny — **120%**\n* Teren wrogi z ochroną — **130%**\n\n**Oczyszczenie bez ochrony** — Szkielet\n\n* Trawa — **Pikinier**\n* Śnieg — **Gremlin**\n* Wyżyny — **Rusałka**\n\n## Straker\n\n**Armia początkowa** — 6–8 Ożywieńców, 6–8 Ożywieńców, 6–8 Ożywieńców.\n\n**Ulepszenie w polu** — Ożywieniec → Zombie\n\n* Teren przyjazny — **120%**\n* Teren neutralny — **140%**\n* Teren wrogi z ochroną — **160%**\n\n**Oczyszczenie bez ochrony** — Ożywieniec\n\n* Trawa — **Krasnolud**\n* Śnieg — **Kamienny golem**\n* Wyżyny — **Rusałka**\n\n**Dodatkowe szkolenie**\n\nOd **1. poziomu** Mumie zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 3 pełne poziomy bohatera.\n\n**Mumie** — Nekropolia, teren natywny — ziemia.\n\nOd **15. poziomu** — Ożywieniec lub Zombie → Mumia\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Oczyszczenie bez ochrony** — Zombie od 15. poziomu\n\n* Trawa — **Krasnolud**\n* Śnieg — **Kamienny golem**\n* Wyżyny — **Rusałka**\n\n## Charna\n\n**Armia początkowa** — 4–6 Zjaw, 4–6 Zjaw, 20–30 Szkieletów.\n\n**Ulepszenie w polu** — Zjawa → Upiór\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Oczyszczenie bez ochrony** — Zjawa\n\n* Trawa — **Pegaz**\n* Śnieg — **Kamienny gargulec**\n* Wyżyny — **Żywiołak Powietrza**\n\n## Vokial\n\n**Armia początkowa** — 2–4 Wampiry, 6–8 Ożywieńców, 6–8 Ożywieńców.\n\n**Ulepszenie w polu** — Wampir → Władca wampirów\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Oczyszczenie bez ochrony** — Wampir\n\n* Trawa — **Mnich**\n* Śnieg — **Dżinn**\n* Wyżyny — **Żywiołak Powietrza**\n\n## Moandor\n\n**Armia początkowa** — 2 Lisze, 6–8 Ożywieńców, 6–8 Ożywieńców.\n\n**Ulepszenie w polu** — Lisz → Arcylisz\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Oczyszczenie bez ochrony** — Lisz\n\n* Trawa — **Mnich**\n* Śnieg — **Mag**\n* Wyżyny — **Żywiołak Umysłu**\n\n## Tamika\n\n**Armia początkowa** — 1 Czarny rycerz, 4–6 Ożywieńców, 4–6 Ożywieńców.\n\n**Ulepszenie w polu** — Czarny rycerz → Upiorny rycerz\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Oczyszczenie bez ochrony** — Czarny rycerz\n\n* Trawa — **Kawalerzysta**\n* Śnieg — **Mamut**\n* Wyżyny — **Żywiołak Ziemi**\n\n## Nieumarły Lord Haart\n\n**Armia początkowa** — 1 Czarny rycerz, 4–6 Ożywieńców, 4–6 Ożywieńców.\n\n**Ulepszenie w polu** — Czarny rycerz → Upiorny rycerz\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Oczyszczenie bez ochrony** — Czarny rycerz\n\n* Trawa — **Kawalerzysta**\n* Śnieg — **Mamut**\n* Wyżyny — **Żywiołak Ziemi**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.heroes",
+		"hota.bulwark"
+	],
+	"heroes" : [
+		"config/heroes/Galthran.json",
+		"config/heroes/Straker.json",
+		"config/heroes/Charna.json",
+		"config/heroes/Vokial.json",
+		"config/heroes/Moandor.json",
+		"config/heroes/Tamika.json",
+		"config/heroes/HaartLich.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"creatures" : [
+		"config/creatures/Mummy.json"
+	],
+	"bonuses" : {
+		"HPP_STRAKER_LEVEL" : {
+			"hidden" : true
+		}
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

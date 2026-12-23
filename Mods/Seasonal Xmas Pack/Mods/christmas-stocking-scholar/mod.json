@@ -1,0 +1,33 @@
+{
+	"name": "Christmas Stocking Scholar",
+	"description": "A **Christmas stocking** takes the Scholar’s place on the adventure map. Visiting heroes can accept the gift of knowledge. The stocking has a new name, appearance and greeting.",
+	"version": "1.0.0",
+	"author": "bew_",
+	"modType": "Objects",
+	"depends": [
+		"hota"
+	],
+	"polish": {
+		"name": "Świąteczna skarpeta — Uczony",
+		"description": "Na mapie w miejscu **Uczonego** pojawia się świąteczna skarpeta. Po jej odwiedzeniu bohater może przyjąć dar wiedzy. Zmieniają się nazwa, wygląd i treść powitania.",
+		"translations": [
+			"translation/polish.json"
+		]
+	},
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		]
+	},
+	"objects": [
+		"config/objects/ChristmasStockingScholarName.json"
+	],
+	"english": {
+		"translations": [
+			"translation/english.json"
+		]
+	},
+	"softDepends": [
+		"hota.gamebalance.objects"
+	]
+}

@@ -1,0 +1,8 @@
+{
+  "core:yog": {
+    "images": {
+      "specialtyLarge": "xmas/cyclops-snowball/Yog_Cyclops_44x44.png",
+      "specialtySmall": "xmas/cyclops-snowball/Yog_Cyclops_32x32.png"
+    }
+  }
+}
