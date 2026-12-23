@@ -1,20 +1,20 @@
 {
-  "core:scholar": {
-    "name": "Christmas stocking",
-    "types": {
-      "scholar": {
-        "rewards": {
-          "modify@1": {
-            "message": "@christmasStockingScholar.visit"
-          },
-          "modify@2": {
-            "message": "@christmasStockingScholar.visit"
-          },
-          "modify@3": {
-            "message": "@christmasStockingScholar.visit"
-          }
-        }
-      }
-    }
-  }
+	"core:scholar" : {
+		"name" : "Christmas stocking",
+		"types" : {
+			"scholar" : {
+				"rewards" : {
+					"modify@1" : {
+						"message" : "@christmasStockingScholar.visit"
+					},
+					"modify@2" : {
+						"message" : "@christmasStockingScholar.visit"
+					},
+					"modify@3" : {
+						"message" : "@christmasStockingScholar.visit"
+					}
+				}
+			}
+		}
+	}
 }

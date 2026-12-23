@@ -1,10 +1,10 @@
 {
-  "sequences": [
-    {
-      "group": 0,
-      "frames": [
-        "xmas/treasure-chest/AVTCHST0.png"
-      ]
-    }
-  ]
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"xmas/treasure-chest/AVTCHST0.png"
+			]
+		}
+	]
 }

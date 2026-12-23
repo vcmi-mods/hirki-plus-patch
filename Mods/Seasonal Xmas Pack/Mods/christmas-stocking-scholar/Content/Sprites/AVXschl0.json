@@ -1,10 +1,10 @@
 {
-  "sequences": [
-    {
-      "group": 0,
-      "frames": [
-        "xmas/christmas-stocking-scholar/AVXschl0_CHRISTMAS_STOCKING_STATIC.def:0:0"
-      ]
-    }
-  ]
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"xmas/christmas-stocking-scholar/AVXschl0_CHRISTMAS_STOCKING_STATIC.def:0:0"
+			]
+		}
+	]
 }

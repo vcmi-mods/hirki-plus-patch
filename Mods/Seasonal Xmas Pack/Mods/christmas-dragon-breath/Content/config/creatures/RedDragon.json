@@ -1,7 +1,7 @@
 {
-  "core:redDragon": {
-    "graphics": {
-      "animation": "xmas/dragon-breath/CRDRGN.def"
-    }
-  }
+	"core:redDragon" : {
+		"graphics" : {
+			"animation" : "xmas/dragon-breath/CRDRGN.def"
+		}
+	}
 }

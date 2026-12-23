@@ -10,8 +10,8 @@
 		],
 		"fusedComponents" : false,
 		"bonuses" : {
-			"grantsSpellbook": {
-				"type": "GRANTS_SPELLBOOK"
+			"grantsSpellbook" : {
+				"type" : "GRANTS_SPELLBOOK"
 			},
 			"attack" : {
 				"type" : "PRIMARY_SKILL",

@@ -1,122 +1,122 @@
 {
-  "core:octavia": {
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  },
-  "core:nagash": {
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  },
-  "core:jenova": {
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  },
-  "core:grindan": {
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  },
-  "core:gelare": {
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  },
-  "core:damacon": {
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  },
-  "core:clavius": {
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  },
-  "core:caitlin": {
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  },
-  "core:aine": {
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  },
-  "hota.cove:06leena": {
-    "images": {
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  },
-  "hota.factory:14bertram": {
-    "images": {
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  },
-  "hota.bulwark:15vehr": {
-    "images": {
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
-    "texts": {
-      "specialty": {
-        "name": "+350 Coins",
-        "description": "Increases the kingdom's income by {+350} chocolate coins per day.",
-        "tooltip": "{+350} chocolate coins per day."
-      }
-    }
-  }
+	"core:octavia" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	},
+	"core:nagash" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	},
+	"core:jenova" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	},
+	"core:grindan" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	},
+	"core:gelare" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	},
+	"core:damacon" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	},
+	"core:clavius" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	},
+	"core:caitlin" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	},
+	"core:aine" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	},
+	"hota.cove:06leena" : {
+		"images" : {
+			"specialtyLarge" : "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
+			"specialtySmall" : "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
+		},
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	},
+	"hota.factory:14bertram" : {
+		"images" : {
+			"specialtyLarge" : "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
+			"specialtySmall" : "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
+		},
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	},
+	"hota.bulwark:15vehr" : {
+		"images" : {
+			"specialtyLarge" : "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
+			"specialtySmall" : "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
+		},
+		"texts" : {
+			"specialty" : {
+				"name" : "+350 Coins",
+				"description" : "Increases the kingdom's income by {+350} chocolate coins per day.",
+				"tooltip" : "{+350} chocolate coins per day."
+			}
+		}
+	}
 }

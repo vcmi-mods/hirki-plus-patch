@@ -1,5 +1,5 @@
 {
-  "core:treasureChest": {
-    "name": "Christmas Presents"
-  }
+	"core:treasureChest" : {
+		"name" : "Christmas Presents"
+	}
 }

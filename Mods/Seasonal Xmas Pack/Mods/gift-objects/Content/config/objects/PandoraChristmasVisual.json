@@ -1,19 +1,19 @@
 {
-  "core:pandoraBox": {
-    "name": "Christmas Pack",
-    "types": {
-      "object": {
-        "templates": {
-          "normal": {
-            "animation": "xmas/pandora/AVA0128.def",
-            "editorAnimation": "xmas/pandora/AVA0128.def"
-          },
-          "ava0128w": {
-            "animation": "xmas/pandora/ava0128w.def",
-            "editorAnimation": "xmas/pandora/ava0128w.def"
-          }
-        }
-      }
-    }
-  }
+	"core:pandoraBox" : {
+		"name" : "Christmas Pack",
+		"types" : {
+			"object" : {
+				"templates" : {
+					"normal" : {
+						"animation" : "xmas/pandora/AVA0128.def",
+						"editorAnimation" : "xmas/pandora/AVA0128.def"
+					},
+					"ava0128w" : {
+						"animation" : "xmas/pandora/ava0128w.def",
+						"editorAnimation" : "xmas/pandora/ava0128w.def"
+					}
+				}
+			}
+		}
+	}
 }

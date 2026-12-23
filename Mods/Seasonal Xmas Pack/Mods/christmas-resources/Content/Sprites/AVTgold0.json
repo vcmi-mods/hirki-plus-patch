@@ -1,17 +1,17 @@
 {
-  "sequences": [
-    {
-      "group": 0,
-      "frames": [
-        "xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:0",
-        "xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:1",
-        "xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:2",
-        "xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:3",
-        "xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:4",
-        "xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:5",
-        "xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:6",
-        "xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:7"
-      ]
-    }
-  ]
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:0",
+				"xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:1",
+				"xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:2",
+				"xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:3",
+				"xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:4",
+				"xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:5",
+				"xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:6",
+				"xmas/christmas-resources/AVTgold0_CHOCOLATE_COINS_ANIMATED.def:0:7"
+			]
+		}
+	]
 }

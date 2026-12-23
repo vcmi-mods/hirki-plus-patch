@@ -1,23 +1,23 @@
 {
-	"name": "Inferno OPEN",
-	"description": "Inferno’s decorations change as the town grows.\n\n- The **Citadel** gains an OPEN sign.\n- The **Castle** lights up with an animated sign that changes colour.\n- A **Castle with a Capitol** features two fountains of gold and white fireworks on the town screen.\n\nThe town also gets new artwork on the adventure map.",
-	"author": "bew_",
-	"version": "1.0.0",
-	"modType": "Graphical",
-	"depends": [
+	"name" : "Inferno OPEN",
+	"description" : "Inferno’s decorations change as the town grows.\n\n- The **Citadel** gains an OPEN sign.\n- The **Castle** lights up with an animated sign that changes colour.\n- A **Castle with a Capitol** features two fountains of gold and white fireworks on the town screen.\n\nThe town also gets new artwork on the adventure map.",
+	"author" : "bew_",
+	"version" : "1.0.0",
+	"modType" : "Graphical",
+	"depends" : [
 		"hota",
 		"hota.newgraphics"
 	],
-	"polish": {
-		"name": "Inferno OPEN",
-		"description": "W Infernie świąteczna oprawa zmienia się wraz z rozbudową miasta.\n\n- **Cytadela** zyskuje szyld OPEN.\n- **Zamek** rozświetla kolorowy, animowany szyld.\n- **Zamek z Kapitolem** zdobią dwie fontanny złotych i białych fajerwerków na ekranie miasta.\n\nZmiany widać również na mapie przygody."
+	"polish" : {
+		"name" : "Inferno OPEN",
+		"description" : "W Infernie świąteczna oprawa zmienia się wraz z rozbudową miasta.\n\n- **Cytadela** zyskuje szyld OPEN.\n- **Zamek** rozświetla kolorowy, animowany szyld.\n- **Zamek z Kapitolem** zdobią dwie fontanny złotych i białych fajerwerków na ekranie miasta.\n\nZmiany widać również na mapie przygody."
 	},
-	"changelog": {
-		"1.0.0": [
+	"changelog" : {
+		"1.0.0" : [
 			"Initial release"
 		]
 	},
-	"factions": [
+	"factions" : [
 		"config/factions/InfernoAdventureMapFiltersProbe.json"
 	]
 }

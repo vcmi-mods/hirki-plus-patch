@@ -1,10 +1,10 @@
 {
-  "sequences": [
-    {
-      "group": 0,
-      "frames": [
-        "xmas/christmas-card/AVA0001_CHRISTMAS_CARD.def:0:0"
-      ]
-    }
-  ]
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"xmas/christmas-card/AVA0001_CHRISTMAS_CARD.def:0:0"
+			]
+		}
+	]
 }

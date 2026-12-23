@@ -1,31 +1,31 @@
 {
-	"name": "Gold Specialist Halls Compatibility",
-	"description": "When Christmas Resources and Gold Specialist Halls are active, specialty descriptions and weekly reward messages use the seasonal resource names.",
-	"author": "bew_",
-	"modType": "Compatibility",
-	"polish": {
-		"name": "Ratusze — świąteczne opisy",
-		"description": "Gdy oba moduły są aktywne, opisy specjalizacji i komunikaty o tygodniowej premii z Ratusza używają świątecznych nazw zasobów.",
-		"translations": [
+	"name" : "Gold Specialist Halls Compatibility",
+	"description" : "When Christmas Resources and Gold Specialist Halls are active, specialty descriptions and weekly reward messages use the seasonal resource names.",
+	"author" : "bew_",
+	"modType" : "Compatibility",
+	"polish" : {
+		"name" : "Ratusze — świąteczne opisy",
+		"description" : "Gdy oba moduły są aktywne, opisy specjalizacji i komunikaty o tygodniowej premii z Ratusza używają świątecznych nazw zasobów.",
+		"translations" : [
 			"translation/polish.json",
 			"config/translation/hpp/polish/game.json"
 		]
 	},
-	"version": "1.0.0",
-	"changelog": {
-		"1.0.0": [
+	"version" : "1.0.0",
+	"changelog" : {
+		"1.0.0" : [
 			"Initial release"
 		]
 	},
-	"depends": [
+	"depends" : [
 		"hirki-plus-patch.seasonal xmas pack.christmas-resources",
 		"hirki-plus-patch.towns.gold specialist halls"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/heroes/SeasonalSpecialties.json"
 	],
-	"english": {
-		"translations": [
+	"english" : {
+		"translations" : [
 			"translation/english.json",
 			"config/translation/hpp/english/game.json"
 		]

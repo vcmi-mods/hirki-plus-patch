@@ -1,30 +1,30 @@
 {
-	"name": "Christmas Fireplace",
-	"description": "**Santa’s Gate** replaces the HotA Town Gate on the adventure map with a brick fireplace and flickering flames. Teleportation works as usual.",
-	"author": "bew_",
-	"version": "1.0.0",
-	"modType": "Graphical",
-	"depends": [
+	"name" : "Christmas Fireplace",
+	"description" : "**Santa’s Gate** replaces the HotA Town Gate on the adventure map with a brick fireplace and flickering flames. Teleportation works as usual.",
+	"author" : "bew_",
+	"version" : "1.0.0",
+	"modType" : "Graphical",
+	"depends" : [
 		"hota",
 		"hota.mapobjects"
 	],
-	"polish": {
-		"name": "Świąteczny kominek",
-		"description": "**Brama Mikołaja** to ceglany kominek z tańczącymi płomieniami. Zastępuje bramę miejską z HotA na mapie przygody. Zasady teleportacji pozostają bez zmian.",
-		"translations": [
+	"polish" : {
+		"name" : "Świąteczny kominek",
+		"description" : "**Brama Mikołaja** to ceglany kominek z tańczącymi płomieniami. Zastępuje bramę miejską z HotA na mapie przygody. Zasady teleportacji pozostają bez zmian.",
+		"translations" : [
 			"translation/polish.json"
 		]
 	},
-	"changelog": {
-		"1.0.0": [
+	"changelog" : {
+		"1.0.0" : [
 			"Initial release"
 		]
 	},
-	"objects": [
+	"objects" : [
 		"config/objects/TownGateChristmasName.json"
 	],
-	"english": {
-		"translations": [
+	"english" : {
+		"translations" : [
 			"translation/english.json"
 		]
 	}

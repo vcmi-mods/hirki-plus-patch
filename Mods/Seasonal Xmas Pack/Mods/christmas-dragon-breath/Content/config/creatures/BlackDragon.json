@@ -1,7 +1,7 @@
 {
-  "core:blackDragon": {
-    "graphics": {
-      "animation": "xmas/dragon-breath/CBDRGN.def"
-    }
-  }
+	"core:blackDragon" : {
+		"graphics" : {
+			"animation" : "xmas/dragon-breath/CBDRGN.def"
+		}
+	}
 }

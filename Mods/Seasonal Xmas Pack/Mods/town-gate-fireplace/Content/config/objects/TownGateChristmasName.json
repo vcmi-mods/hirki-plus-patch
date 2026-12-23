@@ -1,10 +1,10 @@
 {
-  "hota.mapobjects:townGate": {
-    "name": "Santa's Gate",
-    "types": {
-      "townGate": {
-        "name": "Santa's Gate"
-      }
-    }
-  }
+	"hota.mapobjects:townGate" : {
+		"name" : "Santa's Gate",
+		"types" : {
+			"townGate" : {
+				"name" : "Santa's Gate"
+			}
+		}
+	}
 }

@@ -1,17 +1,17 @@
 {
-	"name": "Seasonal Xmas Pack",
-	"description": "This pack is **off by default**. Enable it and choose any of the 13 seasonal options. Gameplay rules stay the same.\n\n### Adventure map\n\n- **Christmas Tree and Learning Stone** dress up two familiar landmarks.\n- **Christmas Card and Christmas Stocking Scholar** replace the Spell Scroll and the Scholar.\n- **Gift Objects** wraps Treasure Chests and Pandora’s Boxes as presents.\n- The **Snowman** grants Spell Power, and the **Christmas Fireplace** lets heroes teleport.\n- **Champagne** changes the School of Magic on land only.\n\n### Creatures and battles\n\n- All **Elves** wear the pointed hats of Santa’s helpers.\n- **Snowball** gives Cyclopes and the Catapult snowballs to throw.\n- **Christmas Dragon Breath** gives five kinds of dragons an icy breath effect.\n\n### Towns and resources\n\n- **Inferno OPEN** adds illuminated signs and fireworks.\n- **Christmas Resources** gives all seven resources new names and artwork. It works with or without town bonuses.",
-	"author": "bew_",
-	"modType": "Graphical",
-	"polish": {
-		"name": "Seasonal Xmas Pack",
-		"description": "Pakiet jest **domyślnie wyłączony**. Po jego włączeniu możesz wybrać dowolne z 13 świątecznych dodatków. Zachowujesz dotychczasowe zasady rozgrywki.\n\n### Mapa przygody\n\n- **Choinka i Kamień Wiedzy** zyskują świąteczne ozdoby.\n- **Świąteczna kartka i skarpeta** zastępują zwój i Uczonego.\n- **Prezentowe obiekty** zmieniają wygląd skrzyń i Puszek Pandory.\n- **Bałwan** daje premię do Mocy, a **Świąteczny kominek** służy do teleportacji.\n- **Szampan** zmienia wygląd Szkoły Magii tylko na lądzie.\n\n### Jednostki i bitwy\n\n- Wszystkie **Elfy** noszą spiczaste czapki pomocników Świętego Mikołaja.\n- **Snowball** zamienia pociski Cyklopów i Katapulty w śnieżki.\n- **Świąteczny oddech smoków** nadaje pięciu gatunkom smoków lodowy oddech.\n\n### Miasta i zasoby\n\n- **Inferno OPEN** dodaje świecące szyldy i fajerwerki.\n- **Świąteczne zasoby** zmieniają wygląd i nazwy wszystkich siedmiu zasobów. Działają również bez premii miejskich."
+	"name" : "Seasonal Xmas Pack",
+	"description" : "This pack is **off by default**. Enable it and choose any of the 13 seasonal options. Gameplay rules stay the same.\n\n### Adventure map\n\n- **Christmas Tree and Learning Stone** dress up two familiar landmarks.\n- **Christmas Card and Christmas Stocking Scholar** replace the Spell Scroll and the Scholar.\n- **Gift Objects** wraps Treasure Chests and Pandora’s Boxes as presents.\n- The **Snowman** grants Spell Power, and the **Christmas Fireplace** lets heroes teleport.\n- **Champagne** changes the School of Magic on land only.\n\n### Creatures and battles\n\n- All **Elves** wear the pointed hats of Santa’s helpers.\n- **Snowball** gives Cyclopes and the Catapult snowballs to throw.\n- **Christmas Dragon Breath** gives five kinds of dragons an icy breath effect.\n\n### Towns and resources\n\n- **Inferno OPEN** adds illuminated signs and fireworks.\n- **Christmas Resources** gives all seven resources new names and artwork. It works with or without town bonuses.",
+	"author" : "bew_",
+	"modType" : "Graphical",
+	"polish" : {
+		"name" : "Seasonal Xmas Pack",
+		"description" : "Pakiet jest **domyślnie wyłączony**. Po jego włączeniu możesz wybrać dowolne z 13 świątecznych dodatków. Zachowujesz dotychczasowe zasady rozgrywki.\n\n### Mapa przygody\n\n- **Choinka i Kamień Wiedzy** zyskują świąteczne ozdoby.\n- **Świąteczna kartka i skarpeta** zastępują zwój i Uczonego.\n- **Prezentowe obiekty** zmieniają wygląd skrzyń i Puszek Pandory.\n- **Bałwan** daje premię do Mocy, a **Świąteczny kominek** służy do teleportacji.\n- **Szampan** zmienia wygląd Szkoły Magii tylko na lądzie.\n\n### Jednostki i bitwy\n\n- Wszystkie **Elfy** noszą spiczaste czapki pomocników Świętego Mikołaja.\n- **Snowball** zamienia pociski Cyklopów i Katapulty w śnieżki.\n- **Świąteczny oddech smoków** nadaje pięciu gatunkom smoków lodowy oddech.\n\n### Miasta i zasoby\n\n- **Inferno OPEN** dodaje świecące szyldy i fajerwerki.\n- **Świąteczne zasoby** zmieniają wygląd i nazwy wszystkich siedmiu zasobów. Działają również bez premii miejskich."
 	},
-	"version": "1.0.0",
-	"changelog": {
-		"1.0.0": [
+	"version" : "1.0.0",
+	"changelog" : {
+		"1.0.0" : [
 			"Initial release"
 		]
 	},
-	"keepDisabled": true
+	"keepDisabled" : true
 }

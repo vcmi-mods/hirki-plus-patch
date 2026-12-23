@@ -1,6 +1,5 @@
 {
-  "object.core.spellScroll.name": "Christmas card",
-  "artifact.core.spellScroll.name": "Christmas card",
-  "artifact.core.spellScroll.description": "{Christmas card}\n\nInside this Christmas card is a spell. The spell written on the card remains available in the hero's spell book for as long as the hero carries the card.",
-  "core.advevent.135": "You find a Christmas card. Inside is a spell: %s."
+	"artifact.core.spellScroll.description" : "{Christmas card}\n\nInside this Christmas card is a spell. The spell written on the card remains available in the hero's spell book for as long as the hero carries the card.",
+	"artifact.core.spellScroll.name" : "Christmas card",
+	"object.core.spellScroll.name" : "Christmas card"
 }

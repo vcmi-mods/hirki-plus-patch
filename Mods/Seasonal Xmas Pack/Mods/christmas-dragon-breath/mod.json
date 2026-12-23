@@ -1,22 +1,22 @@
 {
-	"name": "Christmas Dragon Breath",
-	"description": "**Green, Gold, Red, Black and Rust Dragons** breathe icy blue mist. Azure Dragons keep their original animation.\n\nThe effect is purely visual. Damage type and amount stay the same.",
-	"author": "bew_",
-	"version": "1.0.0",
-	"modType": "Graphical",
-	"creatures": [
+	"name" : "Christmas Dragon Breath",
+	"description" : "**Green, Gold, Red, Black and Rust Dragons** breathe icy blue mist. Azure Dragons keep their original animation.\n\nThe effect is purely visual. Damage type and amount stay the same.",
+	"author" : "bew_",
+	"version" : "1.0.0",
+	"modType" : "Graphical",
+	"creatures" : [
 		"config/creatures/GreenDragon.json",
 		"config/creatures/GoldDragon.json",
 		"config/creatures/RedDragon.json",
 		"config/creatures/BlackDragon.json",
 		"config/creatures/RustDragon.json"
 	],
-	"polish": {
-		"name": "Świąteczny oddech smoków",
-		"description": "**Zielone, Złote, Czerwone, Czarne i Rdzawe Smoki** zieją błękitnym mrozem. Błękitny Smok zachowuje własną animację.\n\nZmienia się wyłącznie wygląd oddechu. Rodzaj i siła obrażeń pozostają bez zmian."
+	"polish" : {
+		"name" : "Świąteczny oddech smoków",
+		"description" : "**Zielone, Złote, Czerwone, Czarne i Rdzawe Smoki** zieją błękitnym mrozem. Błękitny Smok zachowuje własną animację.\n\nZmienia się wyłącznie wygląd oddechu. Rodzaj i siła obrażeń pozostają bez zmian."
 	},
-	"changelog": {
-		"1.0.0": [
+	"changelog" : {
+		"1.0.0" : [
 			"Initial release"
 		]
 	}

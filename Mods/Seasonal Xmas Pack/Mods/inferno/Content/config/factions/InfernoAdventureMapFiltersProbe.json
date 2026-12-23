@@ -1,135 +1,135 @@
 {
-  "core:inferno": {
-    "town": {
-      "mapObject": {
-        "filters": {
-          "village": [
-            "allOf",
-            [
-              "noneOf",
-              [
-                "fort"
-              ],
-              [
-                "citadel"
-              ],
-              [
-                "castle"
-              ]
-            ],
-            [
-              "noneOf",
-              [
-                "capitol"
-              ]
-            ]
-          ],
-          "fort": [
-            "allOf",
-            [
-              "fort"
-            ],
-            [
-              "noneOf",
-              [
-                "citadel"
-              ],
-              [
-                "castle"
-              ],
-              [
-                "capitol"
-              ]
-            ]
-          ],
-          "citadel": [
-            "allOf",
-            [
-              "citadel"
-            ],
-            [
-              "noneOf",
-              [
-                "castle"
-              ],
-              [
-                "capitol"
-              ]
-            ]
-          ],
-          "castle": [
-            "allOf",
-            [
-              "castle"
-            ],
-            [
-              "noneOf",
-              [
-                "capitol"
-              ]
-            ]
-          ],
-          "capitol": [
-            "allOf",
-            [
-              "capitol"
-            ],
-            [
-              "noneOf",
-              [
-                "castle"
-              ]
-            ]
-          ],
-          "capitolOpenFireworks": [
-            "allOf",
-            [
-              "capitol"
-            ],
-            [
-              "castle"
-            ]
-          ]
-        },
-        "templates": {
-          "capitol": {
-            "animation": "hota/inferno/adventureMap/town/AVCinfz0.def"
-          },
-          "capitolOpenFireworks": {
-            "animation": "xmas/inferno/AVCinfz0_OPEN.def"
-          }
-        }
-      },
-      "buildings": {
-        "xmasCastleCapitolVisual": {
-          "id": 200,
-          "name": "Castle",
-          "description": "Technical visual variant for Castle with Capitol. No extra building benefits.",
-          "mode": "auto",
-          "upgrades": "castle",
-          "requires": [
-            "allOf",
-            [
-              "castle"
-            ],
-            [
-              "capitol"
-            ]
-          ]
-        }
-      },
-      "structures": {
-        "xmasCastleCapitolVisual": {
-          "animation": "xmas/inferno/town/TBINCAS3_CAPITOL.def",
-          "x": 222,
-          "y": 18,
-          "z": -2,
-          "campaignBonus": "BoICas3.pcx",
-          "border": "TOICAS3A.bmp",
-          "area": "TZICAS3A.bmp",
-          "hidden": true
-        }
-      }
-    }
-  }
+	"core:inferno" : {
+		"town" : {
+			"mapObject" : {
+				"filters" : {
+					"village" : [
+						"allOf",
+						[
+							"noneOf",
+							[
+								"fort"
+							],
+							[
+								"citadel"
+							],
+							[
+								"castle"
+							]
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"fort" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							],
+							[
+								"castle"
+							],
+							[
+								"capitol"
+							]
+						]
+					],
+					"citadel" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							],
+							[
+								"capitol"
+							]
+						]
+					],
+					"castle" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"capitol" : [
+						"allOf",
+						[
+							"capitol"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"capitolOpenFireworks" : [
+						"allOf",
+						[
+							"capitol"
+						],
+						[
+							"castle"
+						]
+					]
+				},
+				"templates" : {
+					"capitol" : {
+						"animation" : "hota/inferno/adventureMap/town/AVCinfz0.def"
+					},
+					"capitolOpenFireworks" : {
+						"animation" : "xmas/inferno/AVCinfz0_OPEN.def"
+					}
+				}
+			},
+			"buildings" : {
+				"xmasCastleCapitolVisual" : {
+					"id" : 200,
+					"name" : "Castle",
+					"description" : "Technical visual variant for Castle with Capitol. No extra building benefits.",
+					"mode" : "auto",
+					"upgrades" : "castle",
+					"requires" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"capitol"
+						]
+					]
+				}
+			},
+			"structures" : {
+				"xmasCastleCapitolVisual" : {
+					"animation" : "xmas/inferno/town/TBINCAS3_CAPITOL.def",
+					"x" : 222,
+					"y" : 18,
+					"z" : -2,
+					"campaignBonus" : "BoICas3.pcx",
+					"border" : "TOICAS3A.bmp",
+					"area" : "TZICAS3A.bmp",
+					"hidden" : true
+				}
+			}
+		}
+	}
 }

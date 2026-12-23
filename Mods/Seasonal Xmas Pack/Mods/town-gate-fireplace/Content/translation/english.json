@@ -1,4 +1,4 @@
 {
-  "object.hota.mapobjects.townGate.name": "Santa's Gate",
-  "mapObject.hota.mapobjects.townGate.townGate.name": "Santa's Gate"
+	"mapObject.hota.mapobjects.townGate.townGate.name" : "Santa's Gate",
+	"object.hota.mapobjects.townGate.name" : "Santa's Gate"
 }
