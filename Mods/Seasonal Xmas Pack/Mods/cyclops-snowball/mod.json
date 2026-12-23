@@ -8,6 +8,9 @@
 		"name" : "Snowball",
 		"description" : "**Cyklopy i Cyklopy Królewskie** rzucają śnieżkami. Nawet Katapulta strzela kulami śniegu.\n\nŚwiąteczne grafiki widać też na mapie przygody, na portretach jednostek oraz na ikonach Katapulty i specjalizacji Yoga. Zasięg i obrażenia pozostają bez zmian."
 	},
+	"softDepends" : [
+		"hota.heroes3datapatch"
+	],
 	"creatures" : [
 		"config/creatures/CyclopsSnowball.json"
 	],
