@@ -1,11 +1,5 @@
 {
   "core:octavia": {
-    "images": {
-      "large": "",
-      "small": "",
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
     "texts": {
       "specialty": {
         "name": "+350 Coins",
@@ -15,12 +9,6 @@
     }
   },
   "core:nagash": {
-    "images": {
-      "large": "",
-      "small": "",
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
     "texts": {
       "specialty": {
         "name": "+350 Coins",
@@ -30,12 +18,6 @@
     }
   },
   "core:jenova": {
-    "images": {
-      "large": "",
-      "small": "",
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
     "texts": {
       "specialty": {
         "name": "+350 Coins",
@@ -45,12 +27,6 @@
     }
   },
   "core:grindan": {
-    "images": {
-      "large": "",
-      "small": "",
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
     "texts": {
       "specialty": {
         "name": "+350 Coins",
@@ -60,12 +36,6 @@
     }
   },
   "core:gelare": {
-    "images": {
-      "large": "",
-      "small": "",
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
     "texts": {
       "specialty": {
         "name": "+350 Coins",
@@ -75,12 +45,6 @@
     }
   },
   "core:damacon": {
-    "images": {
-      "large": "",
-      "small": "",
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
     "texts": {
       "specialty": {
         "name": "+350 Coins",
@@ -90,12 +54,6 @@
     }
   },
   "core:clavius": {
-    "images": {
-      "large": "",
-      "small": "",
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
     "texts": {
       "specialty": {
         "name": "+350 Coins",
@@ -105,12 +63,6 @@
     }
   },
   "core:caitlin": {
-    "images": {
-      "large": "",
-      "small": "",
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
     "texts": {
       "specialty": {
         "name": "+350 Coins",
@@ -120,12 +72,6 @@
     }
   },
   "core:aine": {
-    "images": {
-      "large": "",
-      "small": "",
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CHOCOLATE_COINS_GOLD_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CHOCOLATE_COINS_GOLD_32x32.png"
-    },
     "texts": {
       "specialty": {
         "name": "+350 Coins",

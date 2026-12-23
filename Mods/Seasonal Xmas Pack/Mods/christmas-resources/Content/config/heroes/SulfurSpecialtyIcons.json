@@ -1,11 +1,5 @@
 {
   "core:calid": {
-    "images": {
-      "large": "",
-      "small": "",
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_SALTPETER_SULFUR_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_SALTPETER_SULFUR_32x32.png"
-    },
     "texts": {
       "specialty": {
         "name": "+1 Saltpeter",

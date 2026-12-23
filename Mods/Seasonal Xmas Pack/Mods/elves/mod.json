@@ -25,7 +25,6 @@
 		"hota.gamebalance.heroes"
 	],
 	"heroes": [
-		"config/heroes/IvorSpecialty.json",
 		"config/heroes/DhuinSpecialty.json"
 	]
 }

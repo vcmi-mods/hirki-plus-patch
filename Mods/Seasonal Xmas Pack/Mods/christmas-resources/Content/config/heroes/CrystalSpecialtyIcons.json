@@ -1,11 +1,5 @@
 {
   "core:sephinroth": {
-    "images": {
-      "large": "",
-      "small": "",
-      "specialtyLarge": "xmas/christmas-resources/specialtyBlank_CRYSTAL_BOWL_44x44.png",
-      "specialtySmall": "xmas/christmas-resources/specialtySmallBlank_CRYSTAL_BOWL_32x32.png"
-    },
     "texts": {
       "specialty": {
         "name": "+1 Crystal Bowl",

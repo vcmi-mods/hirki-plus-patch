@@ -15,11 +15,5 @@
 		"1.0.0": [
 			"Initial release"
 		]
-	},
-	"artifacts": [
-		"config/artifacts/CatapultSnowball.json"
-	],
-	"heroes": [
-		"config/heroes/YogSpecialty.json"
-	]
+	}
 }
