@@ -18,7 +18,7 @@
 	],
 	"english" : {
 		"translations" : [
-			"translation/english.json",
+			"config/translation/hpp/english/overrides.json",
 			"config/translation/hpp/english/game.json"
 		]
 	},

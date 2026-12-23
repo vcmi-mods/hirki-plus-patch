@@ -23,7 +23,7 @@
 	],
 	"english" : {
 		"translations" : [
-			"translation/english.json"
+			"config/translation/hpp/english/overrides.json"
 		]
 	},
 	"heroes" : [

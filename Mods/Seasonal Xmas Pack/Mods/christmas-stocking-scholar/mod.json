@@ -24,7 +24,8 @@
 	],
 	"english" : {
 		"translations" : [
-			"translation/english.json"
+			"translation/english.json",
+			"config/translation/hpp/english/overrides.json"
 		]
 	},
 	"softDepends" : [
