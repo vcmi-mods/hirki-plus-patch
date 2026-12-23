@@ -1,0 +1,212 @@
+{
+	"hota.cove:11tark" : {
+		"specialty" : {
+			"bonuses" : {
+				"hppNixFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:nixWarrior",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:nix",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						]
+					]
+				},
+				"hppNixNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:nixWarrior",
+					"val" : 120,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:nix",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						]
+					]
+				},
+				"hppNixProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:nixWarrior",
+					"val" : 180,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:nix",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_PURIFICATION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfDeath"
+						}
+					]
+				},
+				"hppNixGrass" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:dendroidGuard",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:nix",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "grass"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				},
+				"hppNixSnow" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:ironGolem",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:nix",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "snow"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				},
+				"hppNixHighlands" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:earthElemental",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:nix",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "highlands"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_PURIFICATION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfDeath"
+							}
+						]
+					]
+				},
+				"hppSea" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:nixWarrior",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:nix",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						}
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Nix and Nix Warriors by 1 and their Attack and Defense by 20% for every 6 full hero levels.\n\nCan upgrade Nix in the field at an increased cost depending on terrain. At sea, town prices apply. Terrain native to opposing factions causes {purification}."
+			}
+		},
+		"army" : [
+			{
+				"creature" : "hota.cove:nix",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "hota.cove:nix",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "hota.cove:nix",
+				"min" : 1,
+				"max" : 1
+			}
+		]
+	}
+}

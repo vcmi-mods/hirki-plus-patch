@@ -1,0 +1,6 @@
+{
+	"hero.core.sylvia.specialty.description" : "With Navigation, Sylvia gains 5% extra movement at sea per hero level.\n\nCan upgrade {Pikemen} at sea, then also {Archers} with Advanced Navigation and {Griffins} with Expert Navigation.\n\nCost at sea relative to the town price\nBasic – {130%}\nAdvanced – {115%}\nExpert – {100%}",
+	"hero.core.voy.specialty.description" : "With Navigation, Voy gains 5% extra movement at sea per hero level.\n\nCan upgrade {Gnolls} at sea, then also {Lizardmen} with Advanced Navigation and {Serpent Flies} with Expert Navigation.\n\nCost at sea relative to the town price\nBasic – {130%}\nAdvanced – {115%}\nExpert – {100%}",
+	"hero.hota.bulwark.17haugir.specialty.description" : "With Navigation, Haugir gains 5% extra movement at sea per hero level.\n\nCan upgrade {Kobolds} at sea, then also {Mountain Rams} with Advanced Navigation and {Snow Elves} with Expert Navigation.\n\nCost at sea relative to the town price\nBasic – {130%}\nAdvanced – {115%}\nExpert – {100%}",
+	"hero.hota.cove.04elmore.specialty.description" : "With Navigation, Elmore gains 5% extra movement at sea per hero level.\n\nCan upgrade {Nymphs and Crew Mates} at sea, then also {Pirates into Corsairs} with Advanced Navigation and {Stormbirds} with Expert Navigation.\n\nCost at sea relative to the town price\nBasic – {130%}\nAdvanced – {115%}\nExpert – {100%}"
+}

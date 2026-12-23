@@ -1,0 +1,229 @@
+{
+	"hota.cove:04elmore" : {
+		"specialty" : {
+			"bonuses" : {
+				"hppSeaNymphBasic" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:oceanid",
+					"val" : 30,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:nymph",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 200,
+							"bonusMaxValue" : 200
+						}
+					]
+				},
+				"hppSeaCrewmateBasic" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:seaman",
+					"val" : 30,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:crewmate",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 200,
+							"bonusMaxValue" : 200
+						}
+					]
+				},
+				"hppSeaNymphAdvanced" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:oceanid",
+					"val" : 15,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:nymph",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 500,
+							"bonusMaxValue" : 500
+						}
+					]
+				},
+				"hppSeaCrewmateAdvanced" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:seaman",
+					"val" : 15,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:crewmate",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 500,
+							"bonusMaxValue" : 500
+						}
+					]
+				},
+				"hppSeaPirateAdvanced" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:corsair",
+					"val" : 15,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:pirate",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 500,
+							"bonusMaxValue" : 500
+						}
+					]
+				},
+				"hppSeaNymphExpert" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:oceanid",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:nymph",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 700,
+							"bonusMaxValue" : 700
+						}
+					]
+				},
+				"hppSeaCrewmateExpert" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:seaman",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:crewmate",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 700,
+							"bonusMaxValue" : 700
+						}
+					]
+				},
+				"hppSeaPirateExpert" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:corsair",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:pirate",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 700,
+							"bonusMaxValue" : 700
+						}
+					]
+				},
+				"hppSeaStormbirdExpert" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:ayssid",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:stormbird",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 700,
+							"bonusMaxValue" : 700
+						}
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "With Navigation, Elmore gains 5% extra movement at sea per hero level.\n\nCan upgrade {Nymphs and Crew Mates} at sea, then also {Pirates into Corsairs} with Advanced Navigation and {Stormbirds} with Expert Navigation.\n\nCost at sea relative to the town price\nBasic – {130%}\nAdvanced – {115%}\nExpert – {100%}"
+			}
+		}
+	}
+}

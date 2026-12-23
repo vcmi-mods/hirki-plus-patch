@@ -1,0 +1,119 @@
+{
+	"core:octavia": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"core:nagash": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"core:jenova": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"core:grindan": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"core:gelare": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"core:damacon": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"core:clavius": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"core:caitlin": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"core:aine": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"hota.cove:06leena": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"hota.factory:14bertram": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"hota.bulwark:15vehr": {
+		"texts": {
+			"specialty": {
+				"name": "+350 Coins",
+				"description": "Increases the kingdom's income by {+350} chocolate coins per day.\n\n{Additionally}, {once per week}, each {City Hall} grants {4000} chocolate coins to the first qualifying visitor, either a chocolate coin specialist or {Lord Haart}.",
+				"tooltip": "{+350} chocolate coins per day. {Once per week}, the first chocolate coin specialist or {Lord Haart} receives {4000} coins from the {City Hall}."
+			}
+		}
+	},
+	"core:lordHaart": {
+		"texts": {
+			"specialty": {
+				"name": "Estates",
+				"description": "Increases the effect of {Estates} by {+5%} for each level gained.\n\n{Additionally}: {once per week}, each {City Hall} automatically grants a bonus of {+4000} chocolate coins to {the first visiting hero} with a {+350} chocolate coins per day specialty or to {Lord Haart} as {the only exception}.",
+				"tooltip": "Improves {Estates}; {once per week}, as {the only exception}, receives {+4000} chocolate coins from the visited {City Hall}."
+			}
+		}
+	}
+}

@@ -1,0 +1,11 @@
+{
+  "core:rissa": {
+    "texts": {
+      "specialty": {
+        "name": "+1 Pot",
+        "description": "Increases the kingdom's pot production by {+1} per day.",
+        "tooltip": "{+1} pot per day."
+      }
+    }
+  }
+}

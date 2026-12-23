@@ -1,0 +1,19 @@
+{
+	"name": "Champagne",
+	"description": "On land, the **School of Magic** appears as an animated bottle of sparkling wine. On water, it keeps its original artwork.\n\nBoth versions retain their original name, messages and learning options.",
+	"version": "1.0.0",
+	"author": "bew_",
+	"modType": "Objects",
+	"depends": [
+		"hota"
+	],
+	"polish": {
+		"name": "Szampan",
+		"description": "Na lądzie **Szkoła Magii** wygląda jak animowana butelka wina musującego. Na wodzie zachowuje oryginalną grafikę.\n\nW obu wariantach nazwa, komunikaty i zasady nauki pozostają bez zmian."
+	},
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		]
+	}
+}

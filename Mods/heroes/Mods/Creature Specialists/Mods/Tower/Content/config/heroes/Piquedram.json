@@ -1,0 +1,221 @@
+{
+	"core:piquedram" : {
+		"army" : [
+			{
+				"creature" : "stoneGargoyle",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "stoneGargoyle",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "stoneGargoyle",
+				"min" : 5,
+				"max" : 7
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppStoneGargoyleFriendly" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:obsidianGargoyle",
+					"val" : 20,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:stoneGargoyle",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							}
+						]
+					]
+				},
+				"hppStoneGargoyleNeutral" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:obsidianGargoyle",
+					"val" : 40,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:stoneGargoyle",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							}
+						]
+					]
+				},
+				"hppStoneGargoyleProtected" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:obsidianGargoyle",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:stoneGargoyle",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_CORRUPTION_PROTECTION",
+							"bonusSourceType" : "ARTIFACT",
+							"bonusSourceID" : "core:pendantOfHoliness"
+						}
+					]
+				},
+				"hppStoneGargoyleLava" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:imp",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:stoneGargoyle",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "lava"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppStoneGargoyleDirt" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:wight",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:stoneGargoyle",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "dirt"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppStoneGargoyleSubterra" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:harpy",
+					"val" : -100,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:stoneGargoyle",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "subterra"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				},
+				"hppStoneGargoyleSwamp" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:serpentFly",
+					"val" : 200,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:stoneGargoyle",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "swamp"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType" : "HPP_CORRUPTION_PROTECTION",
+								"bonusSourceType" : "ARTIFACT",
+								"bonusSourceID" : "core:pendantOfHoliness"
+							}
+						]
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Stone Gargoyles and Obsidian Gargoyles by 1 and their Attack and Defense by 20% for every 2 full hero levels.\n\nCan upgrade Stone Gargoyles in the field at an increased cost depending on terrain. Terrain native to opposing factions causes {corruption}."
+			}
+		}
+	}
+}

@@ -1,0 +1,39 @@
+{
+	"name" : "Inferno",
+	"description" : "**Inferno** — native terrain — lava. Lava, dirt, subterranean terrain and swamp are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Death** to prevent purification.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Ignatius\n\n**Starting army** — 20–30 Imps, 20–30 Imps, 20–30 Imps.\n\n**Field upgrade** — Imp → Familiar\n\n* Friendly terrain — **110%**\n* Neutral terrain — **120%**\n* Hostile terrain with protection — **130%**\n\n**Purification without protection** — Imp\n\n* Grass — **Pikeman**\n* Snow — **Gremlin**\n* Highlands — **Pixie**\n\n## Calh\n\n**Starting army** — 5–7 Gogs, 5–7 Gogs, 5–7 Gogs.\n\n**Field upgrade** — Gog → Magog\n\n* Friendly terrain — **120%**\n* Neutral terrain — **140%**\n* Hostile terrain with protection — **160%**\n\n**Purification without protection** — Gog\n\n* Grass — **Archer**\n* Snow — **Gremlin**\n* Highlands — **Fire Elemental**\n\n## Fiona\n\n**Starting army** — 4–5 Hell Hounds, 4–5 Hell Hounds, 20–30 Imps.\n\n**Field upgrade** — Hell Hound → Cerberus\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**Purification without protection** — Hell Hound\n\n* Grass — **Griffin**\n* Snow — **Stone Golem**\n* Highlands — **Fire Elemental**\n\n## Marius\n\n**Starting army** — 3–5 Demons, 20–30 Imps, 4–5 Hell Hounds.\n\n**Field upgrade** — Demon → Horned Demon\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Purification without protection** — Demon\n\n* Grass — **Swordsman**\n* Snow — **Stone Golem**\n* Highlands — **Fire Elemental**\n\n## Nymus\n\n**Starting army** — 2 Pit Fiends, 20–30 Imps, 4–5 Hell Hounds.\n\n**Field upgrade** — Pit Fiend → Pit Lord\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**Purification without protection** — Pit Fiend\n\n* Grass — **Swordsman**\n* Snow — **Stone Golem**\n* Highlands — **Fire Elemental**\n\n## Rashka\n\n**Starting army** — 1 Efreet, 10–15 Imps, 10–15 Imps.\n\n**Field upgrade** — Efreet → Efreet Sultan\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Purification without protection** — Efreet\n\n* Grass — **Dendroid Guard**\n* Snow — **Genie**\n* Highlands — **Fire Elemental**",
+	"polish" : {
+		"name" : "Inferno",
+		"description" : "**Inferno** — teren natywny — lawa. Lawa, ziemia, podziemia i bagna są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Śmierci**, aby zapobiec oczyszczeniu.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Ignatius\n\n**Armia początkowa** — 20–30 Chochlików, 20–30 Chochlików, 20–30 Chochlików.\n\n**Ulepszenie w polu** — Chochlik → Chowaniec\n\n* Teren przyjazny — **110%**\n* Teren neutralny — **120%**\n* Teren wrogi z ochroną — **130%**\n\n**Oczyszczenie bez ochrony** — Chochlik\n\n* Trawa — **Pikinier**\n* Śnieg — **Gremlin**\n* Wyżyny — **Rusałka**\n\n## Calh\n\n**Armia początkowa** — 5–7 Gogów, 5–7 Gogów, 5–7 Gogów.\n\n**Ulepszenie w polu** — Gog → Magog\n\n* Teren przyjazny — **120%**\n* Teren neutralny — **140%**\n* Teren wrogi z ochroną — **160%**\n\n**Oczyszczenie bez ochrony** — Gog\n\n* Trawa — **Łucznik**\n* Śnieg — **Gremlin**\n* Wyżyny — **Żywiołak Ognia**\n\n## Fiona\n\n**Armia początkowa** — 4–5 Piekielnych ogarów, 4–5 Piekielnych ogarów, 20–30 Chochlików.\n\n**Ulepszenie w polu** — Piekielny ogar → Cerber\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Oczyszczenie bez ochrony** — Piekielny ogar\n\n* Trawa — **Gryf**\n* Śnieg — **Kamienny golem**\n* Wyżyny — **Żywiołak Ognia**\n\n## Marius\n\n**Armia początkowa** — 3–5 Demonów, 20–30 Chochlików, 4–5 Piekielnych ogarów.\n\n**Ulepszenie w polu** — Demon → Rogaty demon\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Oczyszczenie bez ochrony** — Demon\n\n* Trawa — **Miecznik**\n* Śnieg — **Kamienny golem**\n* Wyżyny — **Żywiołak Ognia**\n\n## Nymus\n\n**Armia początkowa** — 2 Czarty, 20–30 Chochlików, 4–5 Piekielnych ogarów.\n\n**Ulepszenie w polu** — Czart → Czarci lord\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Oczyszczenie bez ochrony** — Czart\n\n* Trawa — **Miecznik**\n* Śnieg — **Kamienny golem**\n* Wyżyny — **Żywiołak Ognia**\n\n## Rashka\n\n**Armia początkowa** — 1 Ifryt, 10–15 Chochlików, 10–15 Chochlików.\n\n**Ulepszenie w polu** — Ifryt → Sułtan ifrytów\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Oczyszczenie bez ochrony** — Ifryt\n\n* Trawa — **Drzewiec**\n* Śnieg — **Dżinn**\n* Wyżyny — **Żywiołak Ognia**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain"
+	],
+	"heroes" : [
+		"config/heroes/Ignatius.json",
+		"config/heroes/Calh.json",
+		"config/heroes/Fiona.json",
+		"config/heroes/Marius.json",
+		"config/heroes/Nymus.json",
+		"config/heroes/Rashka.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

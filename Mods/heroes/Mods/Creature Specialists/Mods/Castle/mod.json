@@ -1,0 +1,39 @@
+{
+	"name" : "Castle",
+	"description" : "**Castle** belongs to the Good group. Its native terrain is grass. Grass, snow and highlands are friendly. Rough, sand and wasteland are neutral.\n\nOn hostile terrain, equip the **Pendant of Holiness** to prevent corruption. Rates below apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Valeska\n\n**Starting army** — 4–7 Archers, 4–7 Archers, 4–7 Archers.\n\n**Field upgrade** — Archer → Marksman\n\n* Friendly terrain — **120%**\n* Neutral terrain — **140%**\n* Hostile terrain with protection — **160%**\n\n**Corruption without protection** — Archer\n\n* Lava — **Gog**\n* Dirt — **Skeleton**\n* Subterranean — **Troglodyte**\n* Swamp — **Lizardman**\n\n**Additional training**\n\nFrom **level 15**, Sharpshooters gain +1 Speed and +20% Attack and Defense for every 4 full hero levels.\n\nFrom **level 35** — Archer or Marksman → Sharpshooter\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Marksman from level 35\n\n* Lava — **Gog**\n* Dirt — **Skeleton**\n* Subterranean — **Medusa**\n* Swamp — **Pirate**\n\n## Edric\n\n**Starting army** — 4–5 Griffins, 4–5 Griffins, 10–20 Pikemen.\n\n**Field upgrade** — Griffin → Royal Griffin\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**Corruption without protection** — Griffin\n\n* Lava — **Imp**\n* Dirt — **Skeleton**\n* Subterranean — **Harpy**\n* Swamp — **Serpent Fly**\n\n## Sorsha\n\n**Starting army** — 3–5 Swordsmen, 10–20 Pikemen, 4–5 Griffins.\n\n**Field upgrade** — Swordsman → Crusader\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Swordsman\n\n* Lava — **Pit Fiend**\n* Dirt — **Skeleton**\n* Subterranean — **Troglodyte**\n* Swamp — **Gnoll**\n\n## Ingham\n\n**Starting army** — 2 Monks, 10–20 Pikemen, 4–5 Griffins.\n\n**Field upgrade** — Monk → Zealot\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**Corruption without protection** — Monk\n\n* Lava — **Gog**\n* Dirt — **Lich**\n* Subterranean — **Beholder**\n* Swamp — **Sorceress**\n\n**Additional training**\n\nFrom **level 15**, Enchanters gain +1 Speed and +20% Attack and Defense for every 6 full hero levels.\n\nFrom **level 30** — Monk or Zealot → Enchanter\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Corruption without protection** — Zealot from level 30\n\n* Lava — **Pit Fiend**\n* Dirt — **Lich**\n* Subterranean — **Medusa**\n* Swamp — **Sorceress**\n\n## Tyris\n\n**Starting army** — 1 Cavalier, 5–10 Pikemen, 5–10 Pikemen.\n\n**Field upgrade** — Cavalier → Champion\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Corruption without protection** — Cavalier\n\n* Lava — **Hell Hound**\n* Dirt — **Black Knight**\n* Subterranean — **Medusa**\n* Swamp — **Basilisk**",
+	"polish" : {
+		"name" : "Zamek",
+		"description" : "**Zamek** należy do grupy dobra. Jego terenem natywnym jest trawa. Trawa, śnieg i wyżyny są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne.\n\nNa wrogim terenie załóż artefakt **Naszyjnik Świętości**, aby zapobiec korupcji. Podane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Valeska\n\n**Armia początkowa** — 4–7 Łuczników, 4–7 Łuczników, 4–7 Łuczników.\n\n**Ulepszenie w polu** — Łucznik → Kusznik\n\n* Teren przyjazny — **120%**\n* Teren neutralny — **140%**\n* Teren wrogi z ochroną — **160%**\n\n**Korupcja bez ochrony** — Łucznik\n\n* Lawa — **Gog**\n* Ziemia — **Szkielet**\n* Podziemia — **Troglodyta**\n* Bagna — **Jaszczuroludzie**\n\n**Dodatkowe szkolenie**\n\nOd **15. poziomu** neutralni Strzelcy zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 4 pełne poziomy bohatera.\n\nOd **35. poziomu** — Łucznik lub Kusznik → neutralny Strzelec\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Kusznik od 35. poziomu\n\n* Lawa — **Gog**\n* Ziemia — **Szkielet**\n* Podziemia — **Meduza**\n* Bagna — **Pirat**\n\n## Edric\n\n**Armia początkowa** — 4–5 Gryfów, 4–5 Gryfów, 10–20 Pikinierów.\n\n**Ulepszenie w polu** — Gryf → Gryf królewski\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Korupcja bez ochrony** — Gryf\n\n* Lawa — **Chochlik**\n* Ziemia — **Szkielet**\n* Podziemia — **Harpia**\n* Bagna — **Ważka**\n\n## Sorsha\n\n**Armia początkowa** — 3–5 Mieczników, 10–20 Pikinierów, 4–5 Gryfów.\n\n**Ulepszenie w polu** — Miecznik → Krzyżowiec\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Miecznik\n\n* Lawa — **Czart**\n* Ziemia — **Szkielet**\n* Podziemia — **Troglodyta**\n* Bagna — **Gnoll**\n\n## Ingham\n\n**Armia początkowa** — 2 Mnichów, 10–20 Pikinierów, 4–5 Gryfów.\n\n**Ulepszenie w polu** — Mnich → Kapłan\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Korupcja bez ochrony** — Mnich\n\n* Lawa — **Gog**\n* Ziemia — **Lisz**\n* Podziemia — **Obserwator**\n* Bagna — **Czarodziejka**\n\n**Dodatkowe szkolenie**\n\nOd **15. poziomu** Czarodzieje zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 6 pełnych poziomów bohatera.\n\nOd **30. poziomu** — Mnich lub Kapłan → Czarodziej\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Korupcja bez ochrony** — Kapłan od 30. poziomu\n\n* Lawa — **Czart**\n* Ziemia — **Lisz**\n* Podziemia — **Meduza**\n* Bagna — **Czarodziejka**\n\n## Tyris\n\n**Armia początkowa** — 1 Kawalerzysta, 5–10 Pikinierów, 5–10 Pikinierów.\n\n**Ulepszenie w polu** — Kawalerzysta → Czempion\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Korupcja bez ochrony** — Kawalerzysta\n\n* Lawa — **Piekielny ogar**\n* Ziemia — **Czarny rycerz**\n* Podziemia — **Meduza**\n* Bagna — **Bazyliszek**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.cove"
+	],
+	"heroes" : [
+		"config/heroes/Valeska.json",
+		"config/heroes/Edric.json",
+		"config/heroes/Sorsha.json",
+		"config/heroes/Ingham.json",
+		"config/heroes/Tyris.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

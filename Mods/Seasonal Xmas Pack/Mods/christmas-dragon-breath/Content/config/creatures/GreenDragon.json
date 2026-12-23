@@ -1,0 +1,7 @@
+{
+  "core:greenDragon": {
+    "graphics": {
+      "animation": "xmas/dragon-breath/CGDRAG.def"
+    }
+  }
+}

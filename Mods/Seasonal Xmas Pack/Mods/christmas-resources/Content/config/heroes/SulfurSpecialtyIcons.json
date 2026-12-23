@@ -1,0 +1,11 @@
+{
+  "core:calid": {
+    "texts": {
+      "specialty": {
+        "name": "+1 Saltpeter",
+        "description": "Increases the kingdom's saltpeter production by {+1} per day.",
+        "tooltip": "{+1} saltpeter per day."
+      }
+    }
+  }
+}

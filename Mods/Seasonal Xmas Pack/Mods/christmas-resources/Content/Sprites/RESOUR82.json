@@ -1,0 +1,39 @@
+{
+  "images": [
+    {
+      "group": 0,
+      "frame": 0,
+      "file": "xmas/christmas-resources/RESOUR82_CANDY_CANES_WOOD_82x93.png"
+    },
+    {
+      "group": 0,
+      "frame": 1,
+      "file": "xmas/christmas-resources/RESOUR82_ENAMEL_POT_MERCURY_82x93.png"
+    },
+    {
+      "group": 0,
+      "frame": 2,
+      "file": "xmas/christmas-resources/RESOUR82_GINGERBREAD_STARS_ORE_82x93.png"
+    },
+    {
+      "group": 0,
+      "frame": 3,
+      "file": "xmas/christmas-resources/RESOUR82_SALTPETER_SULFUR_82x93.png"
+    },
+    {
+      "group": 0,
+      "frame": 4,
+      "file": "xmas/christmas-resources/RESOUR82_CRYSTAL_BOWL_82x93.png"
+    },
+    {
+      "group": 0,
+      "frame": 5,
+      "file": "xmas/christmas-resources/RESOUR82_REFLECTOR_BAUBLES_GEMS_82x93.png"
+    },
+    {
+      "group": 0,
+      "frame": 6,
+      "file": "xmas/christmas-resources/RESOUR82_CHOCOLATE_COINS_GOLD_82x93.png"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+	"name" : "Navigation Specialists",
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hirki-plus-patch.skills.navigation",
+		"hota.cove",
+		"hota.bulwark"
+	],
+	"heroes" : [
+		"config/heroes/Sylvia.json",
+		"config/heroes/Voy.json",
+		"config/heroes/Haugir.json",
+		"config/heroes/Elmore.json"
+	],
+	"description" : "Navigation specialists can upgrade troops of their own faction at sea. Basic Navigation costs 130% of the town upgrade price, Advanced 115% and Expert 100%. The current rate applies to every unlocked upgrade.\n\nEach step adds troops in the order shown below.\n\n* **Sylvia** — Pikemen, Archers, Griffins\n* **Voy** — Gnolls, Lizardmen, Serpent Flies\n* **Haugir** — Kobolds, Mountain Rams, Snow Elves\n* **Elmore** — Nymphs and Crew Mates together, then Pirates, then Stormbirds. Elmore starts with Advanced Navigation and can train Pirates only as Corsairs.",
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"polish" : {
+		"name" : "Specjaliści Nawigacji",
+		"translations" : [
+			"translation/polish.json"
+		],
+		"description" : "Specjaliści Nawigacji mogą na morzu ulepszać jednostki własnej frakcji. Koszt wszystkich dostępnych ulepszeń wynosi 130% ceny w mieście na poziomie podstawowym, 115% na zaawansowanym i 100% na mistrzowskim.\n\nKolejne poziomy Nawigacji odblokowują szkolenie jednostek w podanej kolejności.\n\n* **Sylvia** — Pikinierzy, Łucznicy, Gryfy\n* **Voy** — Gnolle, Jaszczuroludzie, Ważki\n* **Haugir** — Koboldy, Koziorożce, Śnieżne elfy\n* **Elmore** — Nereidy i Marynarze razem, potem Piraci, a na końcu Bestie sztormów. Elmore zaczyna z zaawansowaną Nawigacją i może ulepszać Piratów wyłącznie w Korsarzy."
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

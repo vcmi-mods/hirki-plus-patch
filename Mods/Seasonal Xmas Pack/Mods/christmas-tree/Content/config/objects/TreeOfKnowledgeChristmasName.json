@@ -1,0 +1,14 @@
+{
+    "core:treeOfKnowledge": {
+        "name": "Christmas Tree",
+        "types": {
+            "treeOfKnowledge": {
+                "templates": {
+                    "AVXtrkS0": {
+                        "zIndex": -1
+                    }
+                }
+            }
+        }
+    }
+}

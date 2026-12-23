@@ -1,0 +1,50 @@
+{
+  "core:woodElf": {
+    "graphics": {
+      "animation": "xmas/elves/CELF.def",
+      "map": "xmas/elves/AVWelfw0.def",
+      "mapMask": [
+        "VV",
+        "VA"
+      ],
+      "iconSmall": "xmas/elves/CPrS018R.pcx.bmp",
+      "iconLarge": "xmas/elves/CPrL018R.pcx.bmp"
+    }
+  },
+  "core:grandElf": {
+    "graphics": {
+      "animation": "xmas/elves/CGRELF.def",
+      "map": "xmas/elves/AVWelfx0.def",
+      "mapMask": [
+        "VV",
+        "VA"
+      ],
+      "iconLarge": "xmas/elves/CPrL019R.pcx.bmp",
+      "iconSmall": "xmas/elves/CPrS019R.pcx.bmp"
+    }
+  },
+  "hota.bulwark:snowElf": {
+    "graphics": {
+      "animation": "xmas/elves/CSELF.def",
+      "map": "xmas/elves/AVWSNELF.def",
+      "mapMask": [
+        "VVV",
+        "VAV"
+      ],
+      "iconLarge": "xmas/elves/snowElfLarge.png",
+      "iconSmall": "xmas/elves/snowElfSmall.png"
+    }
+  },
+  "hota.bulwark:steelElf": {
+    "graphics": {
+      "animation": "xmas/elves/CSTLF.def",
+      "map": "xmas/elves/AVWSTELF.def",
+      "mapMask": [
+        "VVV",
+        "VAV"
+      ],
+      "iconLarge": "xmas/elves/steelElfLarge.png",
+      "iconSmall": "xmas/elves/steelElfSmall.png"
+    }
+  }
+}

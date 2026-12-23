@@ -1,0 +1,97 @@
+{
+	"core:tyraxor" : {
+		"army" : [
+			{
+				"creature" : "goblinWolfRider",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "goblinWolfRider",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "goblinWolfRider",
+				"min" : 5,
+				"max" : 7
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppGoblinWolfRiderNative" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:hobgoblinWolfRider",
+					"val" : 20,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:goblinWolfRider",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "rough"
+						}
+					]
+				},
+				"hppGoblinWolfRiderOtherLand" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:hobgoblinWolfRider",
+					"val" : 50,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:goblinWolfRider",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							}
+						]
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Wolf Riders and Wolf Raiders by 1 and their Attack and Defense by 20% for every 2 full hero levels.\n\nCan upgrade Wolf Riders in the field at an increased cost. Upgrades cost less on rough terrain. Units are immune to {corruption} and {purification}."
+			}
+		}
+	}
+}

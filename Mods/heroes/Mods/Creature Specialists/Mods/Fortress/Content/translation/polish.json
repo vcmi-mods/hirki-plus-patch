@@ -1,0 +1,8 @@
+{
+	"hero.core.drakon.specialty.description" : "Zwiększa szybkość Gnolli i Gnolli maruderów o 1 oraz ich atak i obronę o 10% za każdy poziom bohatera.\n\nMoże ulepszać Gnolle w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}.",
+	"hero.core.wystan.specialty.description" : "Zwiększa szybkość Jaszczuroludzi i Jaszczurzych wojowników o 1 oraz ich atak i obronę o 20% za każde 2 pełne poziomy bohatera.\n\nMoże ulepszać Jaszczuroludzi w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}.",
+	"hero.core.korbac.specialty.description" : "Zwiększa szybkość Ważek i Smoczych ważek o 1 oraz ich atak i obronę o 20% za każde 3 pełne poziomy bohatera.\n\nMoże ulepszać Ważki w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}.",
+	"hero.core.bron.specialty.description" : "Zwiększa szybkość Bazyliszków i Bazyliszków większych o 1 oraz ich atak i obronę o 20% za każde 4 pełne poziomy bohatera.\n\nMoże ulepszać Bazyliszki w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}.",
+	"hero.core.alkin.specialty.description" : "Zwiększa szybkość Gorgon i Wielkich gorgon o 1 oraz ich atak i obronę o 20% za każde 5 pełnych poziomów bohatera.\n\nMoże ulepszać Gorgony w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}.",
+	"hero.core.broghild.specialty.description" : "Zwiększa szybkość Wiwern i Wiwern królewskich o 1 oraz ich atak i obronę o 20% za każde 6 pełnych poziomów bohatera.\n\nMoże ulepszać Wiwerny w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}."
+}

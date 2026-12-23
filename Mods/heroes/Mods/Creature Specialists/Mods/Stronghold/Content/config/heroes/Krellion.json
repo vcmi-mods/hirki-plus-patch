@@ -1,0 +1,304 @@
+{
+	"core:krellion" : {
+		"army" : [
+			{
+				"creature" : "ogre",
+				"min" : 3,
+				"max" : 5
+			},
+			{
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 30
+			},
+			{
+				"creature" : "orc",
+				"min" : 5,
+				"max" : 6
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppOgreNative" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:ogreMage",
+					"val" : 40,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ogre",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "rough"
+						}
+					]
+				},
+				"hppOgreOtherLand" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:ogreMage",
+					"val" : 90,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ogre",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							}
+						]
+					]
+				},
+				"hppOgreSpecialistLevel" : {
+					"type" : "HPP_OGRE_SPECIALIST_LEVEL",
+					"val" : 1,
+					"valueType" : "ADDITIVE_VALUE",
+					"updater" : "TIMES_HERO_LEVEL"
+				},
+				"hppTrollSpeed" : {
+					"type" : "STACKS_SPEED",
+					"val" : 1,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:troll",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"hppTrollAttack" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack",
+					"val" : 20,
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType" : "CREATURE_ABILITY",
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 5
+					},
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:troll",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"hppTrollDefence" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence",
+					"val" : 20,
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType" : "CREATURE_ABILITY",
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 5
+					},
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:troll",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"hppOgreToTrollNative" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:troll",
+					"val" : 50,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ogre",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "rough"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_OGRE_SPECIALIST_LEVEL",
+							"bonusMinValue" : 25
+						}
+					]
+				},
+				"hppOgreToTrollOtherLand" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:troll",
+					"val" : 110,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ogre",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_OGRE_SPECIALIST_LEVEL",
+							"bonusMinValue" : 25
+						}
+					]
+				},
+				"hppOgreMageToTrollNative" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:troll",
+					"val" : 50,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ogreMage",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "rough"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_OGRE_SPECIALIST_LEVEL",
+							"bonusMinValue" : 25
+						}
+					]
+				},
+				"hppOgreMageToTrollOtherLand" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "core:troll",
+					"val" : 110,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ogreMage",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "wasteland"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							}
+						],
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "HPP_OGRE_SPECIALIST_LEVEL",
+							"bonusMinValue" : 25
+						}
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Ogres, Ogre Magi and Trolls gain +1 Speed. Ogres and Ogre Magi gain +20% Attack and Defense for every 4 full hero levels, and Trolls for every 5 full levels.\n\nCan upgrade Ogres to Ogre Magi in the field. From {level 25}, both types can also become {Trolls}. Upgrades cost less on rough terrain. Units are immune to {corruption} and {purification}."
+			}
+		}
+	}
+}

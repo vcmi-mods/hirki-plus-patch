@@ -1,0 +1,41 @@
+{
+	"name" : "Conflux",
+	"description" : "**Conflux** — native terrain — highlands. Grass, snow and highlands are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Holiness** to prevent corruption.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Kalt\n\n**Starting army** — 3–5 Water Elementals, 2–3 Water Elementals, 15–25 Pixies.\n\n**Field upgrade** — Water Elemental → Ice Elemental\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**Corruption without protection** — Water Elemental\n\n* Lava — **Imp**\n* Dirt — **Wight**\n* Subterranean — **Medusa**\n* Swamp — **Basilisk**\n\n## Lacus\n\n**Starting army** — 3–5 Water Elementals, 2–3 Water Elementals, 15–25 Pixies.\n\n**Field upgrade** — Water Elemental → Ice Elemental\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**Corruption without protection** — Water Elemental\n\n* Lava — **Imp**\n* Dirt — **Wight**\n* Subterranean — **Medusa**\n* Swamp — **Basilisk**\n\n## Ignissa\n\n**Starting army** — 3–5 Fire Elementals, 15–25 Pixies, 3–5 Water Elementals.\n\n**Field upgrade** — Fire Elemental → Energy Elemental\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Fire Elemental\n\n* Lava — **Efreet**\n* Dirt — **Wight**\n* Subterranean — **Beholder**\n* Swamp — **Serpent Fly**\n\n## Fiur\n\n**Starting army** — 3–5 Fire Elementals, 15–25 Pixies, 3–5 Water Elementals.\n\n**Field upgrade** — Fire Elemental → Energy Elemental\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Fire Elemental\n\n* Lava — **Efreet**\n* Dirt — **Wight**\n* Subterranean — **Beholder**\n* Swamp — **Serpent Fly**\n\n## Thunar\n\n**Starting army** — 2 Earth Elementals, 15–25 Pixies, 3–5 Water Elementals.\n\n**Field upgrade** — Earth Elemental → Magma Elemental\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**Corruption without protection** — Earth Elemental\n\n* Lava — **Pit Fiend**\n* Dirt — **Walking Dead**\n* Subterranean — **Minotaur**\n* Swamp — **Gorgon**\n\n## Erdamon\n\n**Starting army** — 2 Earth Elementals, 15–25 Pixies, 3–5 Water Elementals.\n\n**Field upgrade** — Earth Elemental → Magma Elemental\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**Corruption without protection** — Earth Elemental\n\n* Lava — **Pit Fiend**\n* Dirt — **Walking Dead**\n* Subterranean — **Minotaur**\n* Swamp — **Gorgon**\n\n## Pasis\n\n**Starting army** — 1 Psychic Elemental, 7–12 Pixies, 7–12 Pixies.\n\n**Field upgrade** — Psychic Elemental → Magic Elemental\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Corruption without protection** — Psychic Elemental\n\n* Lava — **Pit Fiend**\n* Dirt — **Vampire**\n* Subterranean — **Beholder**\n* Swamp — **Basilisk**\n\n## Monere\n\n**Starting army** — 1 Psychic Elemental, 7–12 Pixies, 7–12 Pixies.\n\n**Field upgrade** — Psychic Elemental → Magic Elemental\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Corruption without protection** — Psychic Elemental\n\n* Lava — **Pit Fiend**\n* Dirt — **Vampire**\n* Subterranean — **Beholder**\n* Swamp — **Basilisk**",
+	"polish" : {
+		"name" : "Wrota Żywiołów",
+		"description" : "**Wrota Żywiołów** — teren natywny — wyżyny. Trawa, śnieg i wyżyny są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Świętości**, aby zapobiec korupcji.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Kalt\n\n**Armia początkowa** — 3–5 Żywiołaki Wody, 2–3 Żywiołaki Wody, 15–25 Rusałek.\n\n**Ulepszenie w polu** — Żywiołak Wody → Żywiołak Lodu\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Korupcja bez ochrony** — Żywiołak Wody\n\n* Lawa — **Chochlik**\n* Ziemia — **Zjawa**\n* Podziemia — **Meduza**\n* Bagna — **Bazyliszek**\n\n## Lacus\n\n**Armia początkowa** — 3–5 Żywiołaki Wody, 2–3 Żywiołaki Wody, 15–25 Rusałek.\n\n**Ulepszenie w polu** — Żywiołak Wody → Żywiołak Lodu\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Korupcja bez ochrony** — Żywiołak Wody\n\n* Lawa — **Chochlik**\n* Ziemia — **Zjawa**\n* Podziemia — **Meduza**\n* Bagna — **Bazyliszek**\n\n## Ignissa\n\n**Armia początkowa** — 3–5 Żywiołaków Ognia, 15–25 Rusałek, 3–5 Żywiołaki Wody.\n\n**Ulepszenie w polu** — Żywiołak Ognia → Żywiołak Energii\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Żywiołak Ognia\n\n* Lawa — **Ifryt**\n* Ziemia — **Zjawa**\n* Podziemia — **Obserwator**\n* Bagna — **Ważka**\n\n## Fiur\n\n**Armia początkowa** — 3–5 Żywiołaków Ognia, 15–25 Rusałek, 3–5 Żywiołaki Wody.\n\n**Ulepszenie w polu** — Żywiołak Ognia → Żywiołak Energii\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Żywiołak Ognia\n\n* Lawa — **Ifryt**\n* Ziemia — **Zjawa**\n* Podziemia — **Obserwator**\n* Bagna — **Ważka**\n\n## Thunar\n\n**Armia początkowa** — 2 Żywiołaki Ziemi, 15–25 Rusałek, 3–5 Żywiołaki Wody.\n\n**Ulepszenie w polu** — Żywiołak Ziemi → Żywiołak Magmy\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Korupcja bez ochrony** — Żywiołak Ziemi\n\n* Lawa — **Czart**\n* Ziemia — **Ożywieniec**\n* Podziemia — **Minotaur**\n* Bagna — **Gorgona**\n\n## Erdamon\n\n**Armia początkowa** — 2 Żywiołaki Ziemi, 15–25 Rusałek, 3–5 Żywiołaki Wody.\n\n**Ulepszenie w polu** — Żywiołak Ziemi → Żywiołak Magmy\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Korupcja bez ochrony** — Żywiołak Ziemi\n\n* Lawa — **Czart**\n* Ziemia — **Ożywieniec**\n* Podziemia — **Minotaur**\n* Bagna — **Gorgona**\n\n## Pasis\n\n**Armia początkowa** — 1 Żywiołak Umysłu, 7–12 Rusałek, 7–12 Rusałek.\n\n**Ulepszenie w polu** — Żywiołak Umysłu → Żywiołak Magii\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Korupcja bez ochrony** — Żywiołak Umysłu\n\n* Lawa — **Czart**\n* Ziemia — **Wampir**\n* Podziemia — **Obserwator**\n* Bagna — **Bazyliszek**\n\n## Monere\n\n**Armia początkowa** — 1 Żywiołak Umysłu, 7–12 Rusałek, 7–12 Rusałek.\n\n**Ulepszenie w polu** — Żywiołak Umysłu → Żywiołak Magii\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Korupcja bez ochrony** — Żywiołak Umysłu\n\n* Lawa — **Czart**\n* Ziemia — **Wampir**\n* Podziemia — **Obserwator**\n* Bagna — **Bazyliszek**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain"
+	],
+	"heroes" : [
+		"config/heroes/Kalt.json",
+		"config/heroes/Lacus.json",
+		"config/heroes/Ignissa.json",
+		"config/heroes/Fiur.json",
+		"config/heroes/Thunar.json",
+		"config/heroes/Erdamon.json",
+		"config/heroes/Pasis.json",
+		"config/heroes/Monere.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

@@ -1,0 +1,97 @@
+{
+	"hota.factory:13agar" : {
+		"army" : [
+			{
+				"creature" : "hota.factory:sandworm",
+				"min" : 2,
+				"max" : 2
+			},
+			{
+				"creature" : "hota.factory:hotaMechanic",
+				"min" : 7,
+				"max" : 9
+			},
+			{
+				"creature" : "hota.factory:armadillo",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppSandwormNative" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.factory:olgoiKhorkhoi",
+					"val" : 50,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.factory:sandworm",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "wasteland"
+						}
+					]
+				},
+				"hppSandwormOtherLand" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.factory:olgoiKhorkhoi",
+					"val" : 110,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.factory:sandworm",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							}
+						]
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Sandworms and Olgoi-Khorkhoi by 1 and their Attack and Defense by 20% for every 5 full hero levels.\n\nCan upgrade Sandworms in the field at an increased cost. Upgrades cost less on wasteland. Units are immune to {corruption} and {purification}."
+			}
+		}
+	}
+}

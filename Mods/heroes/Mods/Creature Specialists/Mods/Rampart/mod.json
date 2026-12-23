@@ -1,0 +1,39 @@
+{
+	"name" : "Rampart",
+	"description" : "**Rampart** — native terrain — grass. Grass, snow and highlands are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Holiness** to prevent corruption.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Ufretin\n\n**Starting army** — 5–7 Dwarves, 5–7 Dwarves, 5–7 Dwarves.\n\n**Field upgrade** — Dwarf → Battle Dwarf\n\n* Friendly terrain — **120%**\n* Neutral terrain — **140%**\n* Hostile terrain with protection — **160%**\n\n**Corruption without protection** — Dwarf\n\n* Lava — **Imp**\n* Dirt — **Walking Dead**\n* Subterranean — **Troglodyte**\n* Swamp — **Gnoll**\n\n## Ivor\n\n**Starting army** — 2–4 Wood Elves, 2–4 Wood Elves, 12–24 Centaurs.\n\n**Field upgrade** — Wood Elf → Grand Elf\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**Corruption without protection** — Wood Elf\n\n* Lava — **Gog**\n* Dirt — **Skeleton**\n* Subterranean — **Beholder**\n* Swamp — **Lizardman**\n\n**Additional training**\n\nFrom **level 15**, Sharpshooters gain +1 Speed and +20% Attack and Defense for every 4 full hero levels.\n\nFrom **level 30** — Wood Elf or Grand Elf → Sharpshooter\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Grand Elf from level 30\n\n* Lava — **Gog**\n* Dirt — **Skeleton**\n* Subterranean — **Medusa**\n* Swamp — **Pirate**\n\n## Aeris\n\n**Starting army** — 3–5 Pegasi, 12–24 Centaurs, 5–7 Dwarves.\n\n**Field upgrade** — Pegasus → Silver Pegasus\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Pegasus\n\n* Lava — **Hell Hound**\n* Dirt — **Wight**\n* Subterranean — **Harpy**\n* Swamp — **Serpent Fly**\n\n## Ryland\n\n**Starting army** — 2 Dendroid Guards, 12–24 Centaurs, 5–7 Dwarves.\n\n**Field upgrade** — Dendroid Guard → Dendroid Soldier\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**Corruption without protection** — Dendroid Guard\n\n* Lava — **Efreet**\n* Dirt — **Walking Dead**\n* Subterranean — **Minotaur**\n* Swamp — **Basilisk**\n\n## Clancy\n\n**Starting army** — 1 Unicorn, 6–12 Centaurs, 6–12 Centaurs.\n\n**Field upgrade** — Unicorn → War Unicorn\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Corruption without protection** — Unicorn\n\n* Lava — **Hell Hound**\n* Dirt — **Black Knight**\n* Subterranean — **Medusa**\n* Swamp — **Basilisk**",
+	"polish" : {
+		"name" : "Bastion",
+		"description" : "**Bastion** — teren natywny — trawa. Trawa, śnieg i wyżyny są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Świętości**, aby zapobiec korupcji.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Ufretin\n\n**Armia początkowa** — 5–7 Krasnoludów, 5–7 Krasnoludów, 5–7 Krasnoludów.\n\n**Ulepszenie w polu** — Krasnolud → Krasnolud bojowy\n\n* Teren przyjazny — **120%**\n* Teren neutralny — **140%**\n* Teren wrogi z ochroną — **160%**\n\n**Korupcja bez ochrony** — Krasnolud\n\n* Lawa — **Chochlik**\n* Ziemia — **Ożywieniec**\n* Podziemia — **Troglodyta**\n* Bagna — **Gnoll**\n\n## Ivor\n\n**Armia początkowa** — 2–4 Elfy, 2–4 Elfy, 12–24 Centaurów.\n\n**Ulepszenie w polu** — Elf → Wysoki elf\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Korupcja bez ochrony** — Elf\n\n* Lawa — **Gog**\n* Ziemia — **Szkielet**\n* Podziemia — **Obserwator**\n* Bagna — **Jaszczuroludzie**\n\n**Dodatkowe szkolenie**\n\nOd **15. poziomu** neutralni Strzelcy zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 4 pełne poziomy bohatera.\n\nOd **30. poziomu** — Elf lub Wysoki elf → neutralny Strzelec\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Wysoki elf od 30. poziomu\n\n* Lawa — **Gog**\n* Ziemia — **Szkielet**\n* Podziemia — **Meduza**\n* Bagna — **Pirat**\n\n## Aeris\n\n**Armia początkowa** — 3–5 Pegazów, 12–24 Centaurów, 5–7 Krasnoludów.\n\n**Ulepszenie w polu** — Pegaz → Srebrny pegaz\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Pegaz\n\n* Lawa — **Piekielny ogar**\n* Ziemia — **Zjawa**\n* Podziemia — **Harpia**\n* Bagna — **Ważka**\n\n## Ryland\n\n**Armia początkowa** — 2 Drzewce, 12–24 Centaurów, 5–7 Krasnoludów.\n\n**Ulepszenie w polu** — Drzewiec → Ent\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Korupcja bez ochrony** — Drzewiec\n\n* Lawa — **Ifryt**\n* Ziemia — **Ożywieniec**\n* Podziemia — **Minotaur**\n* Bagna — **Bazyliszek**\n\n## Clancy\n\n**Armia początkowa** — 1 Jednorożec, 6–12 Centaurów, 6–12 Centaurów.\n\n**Ulepszenie w polu** — Jednorożec → Jednorożec bojowy\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Korupcja bez ochrony** — Jednorożec\n\n* Lawa — **Piekielny ogar**\n* Ziemia — **Czarny rycerz**\n* Podziemia — **Meduza**\n* Bagna — **Bazyliszek**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.cove"
+	],
+	"heroes" : [
+		"config/heroes/Ufretin.json",
+		"config/heroes/Ivor.json",
+		"config/heroes/Aeris.json",
+		"config/heroes/Ryland.json",
+		"config/heroes/Clancy.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

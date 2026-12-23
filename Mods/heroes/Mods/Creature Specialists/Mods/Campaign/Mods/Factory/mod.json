@@ -1,0 +1,39 @@
+{
+	"name" : "Factory (Campaign)",
+	"description" : "**Factory** — native terrain — wasteland. Field upgrades cost less on native terrain. Units are immune to **corruption and purification**.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Stina\n\n**Starting army** — 7–9 Mechanics, 7–9 Mechanics, 7–9 Mechanics.\n\n**Field upgrade** — Mechanic → Engineer\n\n* Native terrain — **120%**\n* Other land — **150%**\n\n## Elderian\n\n**Starting army** — 3–5 Automatons, 15–25 Halflings, 4–6 Armadillos.\n\n**Field upgrade** — Automaton → Sentinel Automaton\n\n* Native terrain — **140%**\n* Other land — **190%**\n\n## Jangaard\n\n**Starting army** — 1 Gunslinger, 4–5 Mechanics, 4–5 Mechanics.\n\n**Field upgrade** — Gunslinger → Bounty Hunter\n\n* Native terrain — **160%**\n* Other land — **230%**\n\n## Frederick\n\n**Starting army** — 3–5 Automatons, 3–5 Automatons, 3–5 Automatons.\n\n**Field upgrade** — Automaton → Sentinel Automaton\n\n* Native terrain — **140%**\n* Other land — **190%**\n\nExplosion damage for Automatons and Sentinel Automatons increases by **5% per hero level**.\n\n## Umender\n\n**Starting army** — 3–5 Automatons, 3–5 Automatons, 3–5 Automatons.\n\n**Field upgrade** — Automaton → Sentinel Automaton\n\n* Native terrain — **140%**\n* Other land — **190%**\n\nExplosion damage for Automatons and Sentinel Automatons increases by **5% per hero level**.",
+	"polish" : {
+		"name" : "Fabryka (kampania)",
+		"description" : "**Fabryka** — teren natywny — pustkowia. Na terenie natywnym ulepszenia w polu kosztują mniej. Jednostki są odporne na **korupcję i oczyszczenie**.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Stina\n\n**Armia początkowa** — 7–9 Mechaników, 7–9 Mechaników, 7–9 Mechaników.\n\n**Ulepszenie w polu** — Mechanik → Inżynier\n\n* Teren natywny — **120%**\n* Pozostałe tereny lądowe — **150%**\n\n## Elderian\n\n**Armia początkowa** — 3–5 Automatonów, 15–25 Niziołków, 4–6 Pancerników.\n\n**Ulepszenie w polu** — Automaton → Automaton strażniczy\n\n* Teren natywny — **140%**\n* Pozostałe tereny lądowe — **190%**\n\n## Jangaard\n\n**Armia początkowa** — 1 Najemnik, 4–5 Mechaników, 4–5 Mechaników.\n\n**Ulepszenie w polu** — Najemnik → Łowca nagród\n\n* Teren natywny — **160%**\n* Pozostałe tereny lądowe — **230%**\n\n## Frederick\n\n**Armia początkowa** — 3–5 Automatonów, 3–5 Automatonów, 3–5 Automatonów.\n\n**Ulepszenie w polu** — Automaton → Automaton strażniczy\n\n* Teren natywny — **140%**\n* Pozostałe tereny lądowe — **190%**\n\nObrażenia od eksplozji Automatonów i Automatonów strażniczych rosną o **5% za każdy poziom bohatera**.\n\n## Umender\n\n**Armia początkowa** — 3–5 Automatonów, 3–5 Automatonów, 3–5 Automatonów.\n\n**Ulepszenie w polu** — Automaton → Automaton strażniczy\n\n* Teren natywny — **140%**\n* Pozostałe tereny lądowe — **190%**\n\nObrażenia od eksplozji Automatonów i Automatonów strażniczych rosną o **5% za każdy poziom bohatera**.",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.factory"
+	],
+	"heroes" : [
+		"config/heroes/Stina.json",
+		"config/heroes/Elderian.json",
+		"config/heroes/Jangaard.json",
+		"config/heroes/Frederick.json",
+		"config/heroes/Umender.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

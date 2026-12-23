@@ -1,0 +1,41 @@
+{
+	"name" : "Bulwark",
+	"description" : "**Bulwark** — native terrain — snow. Grass, snow and highlands are friendly. Rough, sand and wasteland are neutral. On hostile terrain, equip the **Pendant of Holiness** to prevent corruption.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Kynr\n\n**Starting army** — 20–30 Kobolds, 20–30 Kobolds, 20–30 Kobolds.\n\n**Field upgrade** — Kobold → Kobold Foreman\n\n* Friendly terrain — **110%**\n* Neutral terrain — **120%**\n* Hostile terrain with protection — **130%**\n\n**Corruption without protection** — Kobold\n\n* Lava — **Imp**\n* Dirt — **Skeleton**\n* Subterranean — **Troglodyte**\n* Swamp — **Gnoll**\n\n## Eikthurn\n\n**Starting army** — 6–8 Mountain Rams, 6–8 Mountain Rams, 6–8 Mountain Rams.\n\n**Field upgrade** — Mountain Ram → Argali\n\n* Friendly terrain — **120%**\n* Neutral terrain — **140%**\n* Hostile terrain with protection — **160%**\n\n**Corruption without protection** — Mountain Ram\n\n* Lava — **Hell Hound**\n* Dirt — **Skeleton**\n* Subterranean — **Troglodyte**\n* Swamp — **Gnoll**\n\n## Dhuin\n\n**Starting army** — 3–5 Snow Elves, 3–5 Snow Elves, 20–30 Kobolds.\n\n**Field upgrade** — Snow Elf → Steel Elf\n\n* Friendly terrain — **130%**\n* Neutral terrain — **160%**\n* Hostile terrain with protection — **190%**\n\n**Corruption without protection** — Snow Elf\n\n* Lava — **Gog**\n* Dirt — **Skeleton**\n* Subterranean — **Beholder**\n* Swamp — **Lizardman**\n\n**Additional training**\n\nFrom **level 15**, Sharpshooters gain +1 Speed and +20% Attack and Defense for every 4 full hero levels.\n\nFrom **level 30** — Snow Elf or Steel Elf → Sharpshooter\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Steel Elf from level 30\n\n* Lava — **Gog**\n* Dirt — **Skeleton**\n* Subterranean — **Medusa**\n* Swamp — **Pirate**\n\n## Spadum\n\n**Starting army** — 2–4 Yeti, 20–30 Kobolds, 6–8 Mountain Rams.\n\n**Field upgrade** — Yeti → Yeti Runemaster\n\n* Friendly terrain — **140%**\n* Neutral terrain — **180%**\n* Hostile terrain with protection — **220%**\n\n**Corruption without protection** — Yeti\n\n* Lava — **Demon**\n* Dirt — **Walking Dead**\n* Subterranean — **Minotaur**\n* Swamp — **Basilisk**\n\n## Kriv\n\n**Starting army** — 2 Shamans, 20–30 Kobolds, 6–8 Mountain Rams.\n\n**Field upgrade** — Shaman → Great Shaman\n\n* Friendly terrain — **150%**\n* Neutral terrain — **200%**\n* Hostile terrain with protection — **250%**\n\n**Corruption without protection** — Shaman\n\n* Lava — **Pit Fiend**\n* Dirt — **Lich**\n* Subterranean — **Medusa**\n* Swamp — **Sorceress**\n\n**Additional training**\n\nFrom **level 15**, Enchanters gain +1 Speed and +20% Attack and Defense for every 6 full hero levels.\n\nFrom **level 30** — Shaman or Great Shaman → Enchanter\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Corruption without protection** — Great Shaman from level 30\n\n* Lava — **Pit Fiend**\n* Dirt — **Lich**\n* Subterranean — **Medusa**\n* Swamp — **Sorceress**\n\n## Creyle\n\n**Starting army** — 1 Mammoth, 10–15 Kobolds, 10–15 Kobolds.\n\n**Field upgrade** — Mammoth → War Mammoth\n\n* Friendly terrain — **160%**\n* Neutral terrain — **220%**\n* Hostile terrain with protection — **280%**\n\n**Corruption without protection** — Mammoth\n\n* Lava — **Hell Hound**\n* Dirt — **Black Knight**\n* Subterranean — **Minotaur**\n* Swamp — **Gorgon**",
+	"polish" : {
+		"name" : "Warownia",
+		"description" : "**Warownia** — teren natywny — śnieg. Trawa, śnieg i wyżyny są przyjazne. Ziemia skalista, piasek i pustkowia są neutralne. Na wrogim terenie załóż artefakt **Naszyjnik Świętości**, aby zapobiec korupcji.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Kynr\n\n**Armia początkowa** — 20–30 Koboldów, 20–30 Koboldów, 20–30 Koboldów.\n\n**Ulepszenie w polu** — Kobold → Kobold sztygar\n\n* Teren przyjazny — **110%**\n* Teren neutralny — **120%**\n* Teren wrogi z ochroną — **130%**\n\n**Korupcja bez ochrony** — Kobold\n\n* Lawa — **Chochlik**\n* Ziemia — **Szkielet**\n* Podziemia — **Troglodyta**\n* Bagna — **Gnoll**\n\n## Eikthurn\n\n**Armia początkowa** — 6–8 Koziorożców, 6–8 Koziorożców, 6–8 Koziorożców.\n\n**Ulepszenie w polu** — Koziorożec → Argali\n\n* Teren przyjazny — **120%**\n* Teren neutralny — **140%**\n* Teren wrogi z ochroną — **160%**\n\n**Korupcja bez ochrony** — Koziorożec\n\n* Lawa — **Piekielny ogar**\n* Ziemia — **Szkielet**\n* Podziemia — **Troglodyta**\n* Bagna — **Gnoll**\n\n## Dhuin\n\n**Armia początkowa** — 3–5 Śnieżnych elfów, 3–5 Śnieżnych elfów, 20–30 Koboldów.\n\n**Ulepszenie w polu** — Śnieżny elf → Stalowy elf\n\n* Teren przyjazny — **130%**\n* Teren neutralny — **160%**\n* Teren wrogi z ochroną — **190%**\n\n**Korupcja bez ochrony** — Śnieżny elf\n\n* Lawa — **Gog**\n* Ziemia — **Szkielet**\n* Podziemia — **Obserwator**\n* Bagna — **Jaszczuroludzie**\n\n**Dodatkowe szkolenie**\n\nOd **15. poziomu** neutralni Strzelcy zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 4 pełne poziomy bohatera.\n\nOd **30. poziomu** — Śnieżny elf lub Stalowy elf → neutralny Strzelec\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Stalowy elf od 30. poziomu\n\n* Lawa — **Gog**\n* Ziemia — **Szkielet**\n* Podziemia — **Meduza**\n* Bagna — **Pirat**\n\n## Spadum\n\n**Armia początkowa** — 2–4 Yeti, 20–30 Koboldów, 6–8 Koziorożców.\n\n**Ulepszenie w polu** — Yeti → Runowładny yeti\n\n* Teren przyjazny — **140%**\n* Teren neutralny — **180%**\n* Teren wrogi z ochroną — **220%**\n\n**Korupcja bez ochrony** — Yeti\n\n* Lawa — **Demon**\n* Ziemia — **Ożywieniec**\n* Podziemia — **Minotaur**\n* Bagna — **Bazyliszek**\n\n## Kriv\n\n**Armia początkowa** — 2 Szamanów, 20–30 Koboldów, 6–8 Koziorożców.\n\n**Ulepszenie w polu** — Szaman → Wielki szaman\n\n* Teren przyjazny — **150%**\n* Teren neutralny — **200%**\n* Teren wrogi z ochroną — **250%**\n\n**Korupcja bez ochrony** — Szaman\n\n* Lawa — **Czart**\n* Ziemia — **Lisz**\n* Podziemia — **Meduza**\n* Bagna — **Czarodziejka**\n\n**Dodatkowe szkolenie**\n\nOd **15. poziomu** Czarodzieje zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 6 pełnych poziomów bohatera.\n\nOd **30. poziomu** — Szaman lub Wielki szaman → Czarodziej\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Korupcja bez ochrony** — Wielki szaman od 30. poziomu\n\n* Lawa — **Czart**\n* Ziemia — **Lisz**\n* Podziemia — **Meduza**\n* Bagna — **Czarodziejka**\n\n## Creyle\n\n**Armia początkowa** — 1 Mamut, 10–15 Koboldów, 10–15 Koboldów.\n\n**Ulepszenie w polu** — Mamut → Mamut bojowy\n\n* Teren przyjazny — **160%**\n* Teren neutralny — **220%**\n* Teren wrogi z ochroną — **280%**\n\n**Korupcja bez ochrony** — Mamut\n\n* Lawa — **Piekielny ogar**\n* Ziemia — **Czarny rycerz**\n* Podziemia — **Minotaur**\n* Bagna — **Gorgona**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.bulwark",
+		"hota.cove"
+	],
+	"heroes" : [
+		"config/heroes/Kynr.json",
+		"config/heroes/Eikthurn.json",
+		"config/heroes/Dhuin.json",
+		"config/heroes/Spadum.json",
+		"config/heroes/Kriv.json",
+		"config/heroes/Creyle.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

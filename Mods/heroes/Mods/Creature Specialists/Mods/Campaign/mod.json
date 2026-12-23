@@ -1,0 +1,17 @@
+{
+	"name" : "Campaign Heroes",
+	"description" : "Optional creature specialists from campaigns.",
+	"polish" : {
+		"name" : "Bohaterowie kampanijni",
+		"description" : "Opcjonalni specjaliści jednostek z kampanii."
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"keepDisabled" : true,
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

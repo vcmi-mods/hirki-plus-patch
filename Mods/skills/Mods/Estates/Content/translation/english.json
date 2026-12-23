@@ -1,5 +1,5 @@
 {
-	"skill.core.estates.description.advanced" : "{Advanced Estates}\n\nThe hero generates {500} gold per day {for the owning player}. In addition, the hero improves {Marketplace exchange rates for the entire team} as if it had {2} additional Marketplaces.",
-	"skill.core.estates.description.basic" : "{Basic Estates}\n\nThe hero generates {250} gold per day {for the owning player}. In addition, the hero improves {Marketplace exchange rates for the entire team} as if it had {1} additional Marketplace.",
-	"skill.core.estates.description.expert" : "{Expert Estates}\n\nThe hero generates {1000} gold per day {for the owning player}. In addition, the hero improves {Marketplace exchange rates for the entire team} as if it had {3} additional Marketplaces."
+	"skill.core.estates.description.advanced" : "{Advanced Estates}\n\nThe hero earns {500} gold per day for the owner. The {entire team} trades as if it had {1} extra Marketplace.",
+	"skill.core.estates.description.basic" : "{Basic Estates}\n\nThe hero earns {250} gold per day for the owner. Only {the owning player} trades as if they had {1} extra Marketplace.",
+	"skill.core.estates.description.expert" : "{Expert Estates}\n\nThe hero earns {1000} gold per day for the owner. The {entire team} trades as if it had {2} extra Marketplaces.\n\nIf short of gold for {surrender}, this hero can sell resources during battle at a {Marketplace} built in one of the owner’s towns."
 }

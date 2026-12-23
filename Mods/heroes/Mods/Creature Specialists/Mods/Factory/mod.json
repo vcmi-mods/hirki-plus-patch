@@ -1,0 +1,40 @@
+{
+	"name" : "Factory",
+	"description" : "**Factory** — native terrain — wasteland. Field upgrades cost less on native terrain. Units are immune to **corruption and purification**.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Henrietta\n\n**Starting army** — 15–25 Halflings, 15–25 Halflings, 15–25 Halflings.\n\n**Field upgrade** — Halfling → Halfling Grenadier\n\n* Native terrain — **110%**\n* Other land — **130%**\n\n## Sam\n\n**Starting army** — 7–9 Mechanics, 7–9 Mechanics, 7–9 Mechanics.\n\n**Field upgrade** — Mechanic → Engineer\n\n* Native terrain — **120%**\n* Other land — **150%**\n\n## Celestine\n\n**Starting army** — 4–6 Armadillos, 4–6 Armadillos, 15–25 Halflings.\n\n**Field upgrade** — Armadillo → Bellwether Armadillo\n\n* Native terrain — **130%**\n* Other land — **170%**\n\n## Todd\n\n**Starting army** — 3–5 Automatons, 15–25 Halflings, 4–6 Armadillos.\n\n**Field upgrade** — Automaton → Sentinel Automaton\n\n* Native terrain — **140%**\n* Other land — **190%**\n\n## Agar\n\n**Starting army** — 2 Sandworms, 7–9 Mechanics, 4–6 Armadillos.\n\n**Field upgrade** — Sandworm → Olgoi-Khorkhoi\n\n* Native terrain — **150%**\n* Other land — **210%**\n\n## Tancred\n\n**Starting army** — 1 Gunslinger, 4–5 Mechanics, 4–5 Mechanics.\n\n**Field upgrade** — Gunslinger → Bounty Hunter\n\n* Native terrain — **160%**\n* Other land — **230%**",
+	"polish" : {
+		"name" : "Fabryka",
+		"description" : "**Fabryka** — teren natywny — pustkowia. Na terenie natywnym ulepszenia w polu kosztują mniej. Jednostki są odporne na **korupcję i oczyszczenie**.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Henrietta\n\n**Armia początkowa** — 15–25 Niziołków, 15–25 Niziołków, 15–25 Niziołków.\n\n**Ulepszenie w polu** — Niziołek → Niziołek grenadier\n\n* Teren natywny — **110%**\n* Pozostałe tereny lądowe — **130%**\n\n## Sam\n\n**Armia początkowa** — 7–9 Mechaników, 7–9 Mechaników, 7–9 Mechaników.\n\n**Ulepszenie w polu** — Mechanik → Inżynier\n\n* Teren natywny — **120%**\n* Pozostałe tereny lądowe — **150%**\n\n## Celestine\n\n**Armia początkowa** — 4–6 Pancerników, 4–6 Pancerników, 15–25 Niziołków.\n\n**Ulepszenie w polu** — Pancernik → Pancernik alfa\n\n* Teren natywny — **130%**\n* Pozostałe tereny lądowe — **170%**\n\n## Todd\n\n**Armia początkowa** — 3–5 Automatonów, 15–25 Niziołków, 4–6 Pancerników.\n\n**Ulepszenie w polu** — Automaton → Automaton strażniczy\n\n* Teren natywny — **140%**\n* Pozostałe tereny lądowe — **190%**\n\n## Agar\n\n**Armia początkowa** — 2 Czerwie pustynne, 7–9 Mechaników, 4–6 Pancerników.\n\n**Ulepszenie w polu** — Czerw pustynny → Olgoi-Chorchoj\n\n* Teren natywny — **150%**\n* Pozostałe tereny lądowe — **210%**\n\n## Tancred\n\n**Armia początkowa** — 1 Najemnik, 4–5 Mechaników, 4–5 Mechaników.\n\n**Ulepszenie w polu** — Najemnik → Łowca nagród\n\n* Teren natywny — **160%**\n* Pozostałe tereny lądowe — **230%**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.factory"
+	],
+	"heroes" : [
+		"config/heroes/Henrietta.json",
+		"config/heroes/Sam.json",
+		"config/heroes/Celestine.json",
+		"config/heroes/Todd.json",
+		"config/heroes/Agar.json",
+		"config/heroes/Tancred.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

@@ -1,0 +1,157 @@
+{
+	"hota.bulwark:17haugir" : {
+		"specialty" : {
+			"bonuses" : {
+				"hppSeaKoboldBasic" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.bulwark:koboldForeman",
+					"val" : 30,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.bulwark:kobold",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 200,
+							"bonusMaxValue" : 200
+						}
+					]
+				},
+				"hppSeaKoboldAdvanced" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.bulwark:koboldForeman",
+					"val" : 15,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.bulwark:kobold",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 500,
+							"bonusMaxValue" : 500
+						}
+					]
+				},
+				"hppSeaMountainRamAdvanced" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.bulwark:argali",
+					"val" : 15,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.bulwark:mountainRam",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 500,
+							"bonusMaxValue" : 500
+						}
+					]
+				},
+				"hppSeaKoboldExpert" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.bulwark:koboldForeman",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.bulwark:kobold",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 700,
+							"bonusMaxValue" : 700
+						}
+					]
+				},
+				"hppSeaMountainRamExpert" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.bulwark:argali",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.bulwark:mountainRam",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 700,
+							"bonusMaxValue" : 700
+						}
+					]
+				},
+				"hppSeaSnowElfExpert" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.bulwark:steelElf",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.bulwark:snowElf",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "FREE_SHIP_BOARDING",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "core:navigation",
+							"bonusMinValue" : 700,
+							"bonusMaxValue" : 700
+						}
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "With Navigation, Haugir gains 5% extra movement at sea per hero level.\n\nCan upgrade {Kobolds} at sea, then also {Mountain Rams} with Advanced Navigation and {Snow Elves} with Expert Navigation.\n\nCost at sea relative to the town price\nBasic – {130%}\nAdvanced – {115%}\nExpert – {100%}"
+			}
+		}
+	}
+}

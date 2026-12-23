@@ -1,0 +1,7 @@
+{
+  "core:rustDragon": {
+    "graphics": {
+      "animation": "xmas/dragon-breath/CRSDGN.def"
+    }
+  }
+}

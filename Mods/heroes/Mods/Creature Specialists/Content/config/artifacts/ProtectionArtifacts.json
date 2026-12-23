@@ -1,0 +1,20 @@
+{
+	"core:pendantOfHoliness" : {
+		"bonuses" : {
+			"hppProtection" : {
+				"type" : "HPP_CORRUPTION_PROTECTION",
+				"val" : 1,
+				"hidden" : true
+			}
+		}
+	},
+	"core:pendantOfDeath" : {
+		"bonuses" : {
+			"hppProtection" : {
+				"type" : "HPP_PURIFICATION_PROTECTION",
+				"val" : 1,
+				"hidden" : true
+			}
+		}
+	}
+}

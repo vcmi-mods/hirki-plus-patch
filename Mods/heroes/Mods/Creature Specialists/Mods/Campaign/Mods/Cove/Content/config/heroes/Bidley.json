@@ -1,0 +1,48 @@
+{
+	"hota.cove:10bidley" : {
+		"specialty" : {
+			"bonuses" : {
+				"pirate2seadog" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:seadog",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:pirate",
+							"includeUpgrades" : true
+						},
+						[
+							"noneOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "water"
+							}
+						]
+					]
+				},
+				"hppBidleySea" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.cove:seadog",
+					"val" : -25,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.cove:pirate",
+							"includeUpgrades" : true
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "water"
+						}
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Can upgrade Pirates or Corsairs directly to Sea Dogs on any terrain. At sea, these upgrades cost {25% less}."
+			}
+		}
+	}
+}

@@ -1,0 +1,48 @@
+{
+	"name" : "Stronghold",
+	"description" : "**Stronghold** — native terrain — rough. Field upgrades cost less on native terrain. Units are immune to **corruption and purification**.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Gretchin\n\n**Starting army** — 20–30 Goblins, 20–30 Goblins, 20–30 Goblins.\n\n**Field upgrade** — Goblin → Hobgoblin\n\n* Native terrain — **110%**\n* Other land — **130%**\n\n## Tyraxor\n\n**Starting army** — 5–7 Wolf Riders, 5–7 Wolf Riders, 5–7 Wolf Riders.\n\n**Field upgrade** — Wolf Rider → Wolf Raider\n\n* Native terrain — **120%**\n* Other land — **150%**\n\n## Jabarkas\n\n**Starting army** — 5–6 Orcs, 5–6 Orcs, 20–30 Goblins.\n\n**Field upgrade** — Orc → Orc Chieftain\n\n* Native terrain — **130%**\n* Other land — **170%**\n\n## Krellion\n\n**Starting army** — 3–5 Ogres, 20–30 Goblins, 5–6 Orcs.\n\n**Field upgrade** — Ogre → Ogre Mage\n\n* Native terrain — **140%**\n* Other land — **190%**\n\n**Additional training**\n\nFrom **level 1**, Trolls gain +1 Speed and +20% Attack and Defense for every 5 full hero levels.\n\n**Trolls** — Stronghold, native terrain — rough.\n\nFrom **level 25** — Ogre or Ogre Mage → Troll\n\n* Native terrain — **150%**\n* Other land — **210%**\n\n## Vey\n\n**Starting army** — 3–5 Ogres, 20–30 Goblins, 5–6 Orcs.\n\n**Field upgrade** — Ogre → Ogre Mage\n\n* Native terrain — **140%**\n* Other land — **190%**\n\n**Additional training**\n\nFrom **level 1**, Trolls gain +1 Speed and +20% Attack and Defense for every 5 full hero levels.\n\n**Trolls** — Stronghold, native terrain — rough.\n\nFrom **level 25** — Ogre or Ogre Mage → Troll\n\n* Native terrain — **150%**\n* Other land — **210%**\n\n## Shiva\n\n**Starting army** — 2 Rocs, 5–7 Wolf Riders, 5–6 Orcs.\n\n**Field upgrade** — Roc → Thunderbird\n\n* Native terrain — **150%**\n* Other land — **210%**\n\n## Yog\n\n**Starting army** — 1 Cyclops, 3–4 Wolf Riders, 3–4 Wolf Riders.\n\n**Field upgrade** — Cyclops → Cyclops King\n\n* Native terrain — **160%**\n* Other land — **230%**",
+	"polish" : {
+		"name" : "Twierdza",
+		"description" : "**Twierdza** — teren natywny — ziemia skalista. Na terenie natywnym ulepszenia w polu kosztują mniej. Jednostki są odporne na **korupcję i oczyszczenie**.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Gretchin\n\n**Armia początkowa** — 20–30 Goblinów, 20–30 Goblinów, 20–30 Goblinów.\n\n**Ulepszenie w polu** — Goblin → Hobgoblin\n\n* Teren natywny — **110%**\n* Pozostałe tereny lądowe — **130%**\n\n## Tyraxor\n\n**Armia początkowa** — 5–7 Wilczych jeźdźców, 5–7 Wilczych jeźdźców, 5–7 Wilczych jeźdźców.\n\n**Ulepszenie w polu** — Wilczy jeździec → Wilczy rycerz\n\n* Teren natywny — **120%**\n* Pozostałe tereny lądowe — **150%**\n\n## Jabarkas\n\n**Armia początkowa** — 5–6 Orków, 5–6 Orków, 20–30 Goblinów.\n\n**Ulepszenie w polu** — Ork → Uruk\n\n* Teren natywny — **130%**\n* Pozostałe tereny lądowe — **170%**\n\n## Krellion\n\n**Armia początkowa** — 3–5 Ogrów, 20–30 Goblinów, 5–6 Orków.\n\n**Ulepszenie w polu** — Ogr → Ogr szaman\n\n* Teren natywny — **140%**\n* Pozostałe tereny lądowe — **190%**\n\n**Dodatkowe szkolenie**\n\nOd **1. poziomu** Trolle zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 5 pełnych poziomów bohatera.\n\n**Trolle** — Twierdza, teren natywny — ziemia skalista.\n\nOd **25. poziomu** — Ogr lub Ogr szaman → Troll\n\n* Teren natywny — **150%**\n* Pozostałe tereny lądowe — **210%**\n\n## Vey\n\n**Armia początkowa** — 3–5 Ogrów, 20–30 Goblinów, 5–6 Orków.\n\n**Ulepszenie w polu** — Ogr → Ogr szaman\n\n* Teren natywny — **140%**\n* Pozostałe tereny lądowe — **190%**\n\n**Dodatkowe szkolenie**\n\nOd **1. poziomu** Trolle zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 5 pełnych poziomów bohatera.\n\n**Trolle** — Twierdza, teren natywny — ziemia skalista.\n\nOd **25. poziomu** — Ogr lub Ogr szaman → Troll\n\n* Teren natywny — **150%**\n* Pozostałe tereny lądowe — **210%**\n\n## Shiva\n\n**Armia początkowa** — 2 Roki, 5–7 Wilczych jeźdźców, 5–6 Orków.\n\n**Ulepszenie w polu** — Rok → Ptak gromu\n\n* Teren natywny — **150%**\n* Pozostałe tereny lądowe — **210%**\n\n## Yog\n\n**Armia początkowa** — 1 Cyklop, 3–4 Wilczych jeźdźców, 3–4 Wilczych jeźdźców.\n\n**Ulepszenie w polu** — Cyklop → Cyklop królewski\n\n* Teren natywny — **160%**\n* Pozostałe tereny lądowe — **230%**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain"
+	],
+	"heroes" : [
+		"config/heroes/Gretchin.json",
+		"config/heroes/Tyraxor.json",
+		"config/heroes/Jabarkas.json",
+		"config/heroes/Krellion.json",
+		"config/heroes/Vey.json",
+		"config/heroes/Shiva.json",
+		"config/heroes/Yog.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"creatures" : [
+		"config/creatures/Troll.json"
+	],
+	"bonuses" : {
+		"HPP_OGRE_SPECIALIST_LEVEL" : {
+			"hidden" : true
+		}
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

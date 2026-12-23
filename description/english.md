@@ -2,6 +2,15 @@
 
 The patch focuses on making underused creatures, skills, spells, heroes, war machines, town buildings, and map interactions more practical and interesting while preserving the classic feel of Heroes III. Its changes are intentionally modular, so players can enable the parts they want and keep the rest of their setup close to the original game.
 
+## Version 1.5.0 highlights
+
+- When equipped, **Armageddon's Blade** now grants the hero a **Spell Book** if they do not already have one.
+- **Estates** improves Marketplace rates for the owner at Basic and for the whole team at Advanced and Expert. At Expert, the hero can sell resources to pay for surrender if the player owns a Marketplace.
+- **Scouting** now grants the equivalent of **1 extra Tavern** in the Thieves' Guild at Advanced for the owner and at Expert for the whole team. Basic only increases the hero's scouting radius.
+- **Diplomat's Cloak** grants **Expert Disguise**. Only a hero wearing the cloak with **Expert Diplomacy** can retreat or surrender despite **Shackles of War**.
+- **Creature Specialists** introduces field upgrades for all 12 factions. Terrain determines the cost and can turn an upgrade into corruption or purification. Navigation specialists can train troops at sea.
+- **Seasonal Xmas Pack** offers 13 optional holiday themes for creatures, adventure map objects, Inferno and resources. The pack is off by default.
+
 ## A Modular Patch for Heroes III
 
 _Hirki Plus Patch_ expands selected systems rather than replacing the whole game. The main goal is to give more meaningful choices to the player: secondary skills should feel more rewarding to pick, creature abilities should better reflect the identity of their units, ranged combat should have a clearer economy, and narrow spells should gain more tactical value.
@@ -24,7 +33,7 @@ H.P.P. is built to work alongside **Horn of the Abyss** on VCMI and uses the con
 
 * **Reworked:** **Melodia**
 * **Added as a regular playable hero:** **Roland**
-* **Starting armies adjusted:** **tier 3–6 creature specialists**
+* **Creature Specialists** — starting armies for tiers 1–6, terrain-based field upgrades, additional training at higher hero levels and optional campaign heroes.
 
 ### New Intelligence
 

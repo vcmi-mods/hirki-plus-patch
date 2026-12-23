@@ -16,13 +16,24 @@ The mod focuses on making underused creatures, skills, spells, heroes, war machi
 - New Intelligence and combat mana support
 - ranged combat and war machine changes
 - selected spell improvements
-- selected hero updates
+- hero specialties, terrain-based field upgrades and training at sea
+- optional Seasonal Xmas Pack
 - selected artifact reworks and related interactions
 - creature ability modules
 - town building modules
 - map object reward modules
 - English wording cleanup
 - Polish localization
+
+## Version 1.5.0 highlights
+
+- When equipped, **Armageddon's Blade** now grants the hero a **Spell Book** if they do not already have one.
+- **Estates** improves Marketplace rates for the owner at Basic and for the whole team at Advanced and Expert. At Expert, the hero can sell resources to pay for surrender if the player owns a Marketplace.
+- **Scouting** now grants the equivalent of **1 extra Tavern** in the Thieves' Guild at Advanced for the owner and at Expert for the whole team. Basic only increases the hero's scouting radius.
+- **Diplomat's Cloak** grants **Expert Disguise**. Only a hero wearing the cloak with **Expert Diplomacy** can retreat or surrender despite **Shackles of War**.
+- **Creature Specialists** replaces the four tier 3–6 starting army modules. Specialists from all 12 factions can upgrade troops in the field. Terrain determines the price. On hostile terrain, unprotected troops undergo corruption or purification. Navigation specialists can train their own faction’s troops at sea. Campaign heroes are optional.
+- **Seasonal Xmas Pack** adds 13 optional visual changes to creatures, adventure map objects, Inferno and resources. The pack is off by default. You can use the festive resource graphics with or without the town bonuses.
+- **Launcher gallery** adds three screenshots of the seasonal map, resources and Inferno, bringing the total to eight.
 
 ## Version 1.4.0 highlights
 
@@ -75,7 +86,9 @@ For manual installation, use a packaged ZIP from **GitHub Releases** when availa
 Mods/hirki-plus-patch/mod.json
 ```
 
-GitHub's **Code → Download ZIP** source archives add the branch name to the extracted folder. If the folder is named, for example, `hirki-plus-patch-main` or `hirki-plus-patch-vcmi-1.7`, rename it to `hirki-plus-patch` before placing it in the VCMI `Mods` directory.
+GitHub's **Code → Download ZIP** source archives add the branch name to the extracted folder. If the folder is named, for example, `hirki-plus-patch-main` or `hirki-plus-patch-vcmi-1.8`, rename it to `hirki-plus-patch` before placing it in the VCMI `Mods` directory.
+
+When updating manually to 1.5.0, move the previous HPP folder outside the VCMI Mods directory before extracting the new version. This prevents the old tier 3–6 specialist modules from loading alongside Creature Specialists.
 
 ## Updates and compatibility
 
@@ -98,6 +111,18 @@ You can also contact me on the VCMI Discord server as `@bew_`, especially for qu
 ## Polska wersja
 
 HPP zawiera polską lokalizację opisów Launchera oraz wybranych tekstów w grze.
+
+Przy ręcznej aktualizacji do 1.5.0 przenieś poprzedni folder HPP poza katalog Mods przed rozpakowaniem nowej wersji. Dzięki temu stare moduły specjalistów poziomów 3–6 nie będą się wczytywać razem z nowym modułem.
+
+## Najważniejsze elementy wersji 1.5.0
+
+- Po założeniu **Ostrze Armagedonu** daje bohaterowi **Księgę czarów**, jeśli jeszcze jej nie ma.
+- **Finanse** poprawiają kursy wymiany na poziomie podstawowym dla właściciela bohatera, a od zaawansowanego dla całej drużyny. Na poziomie mistrzowskim bohater może sprzedać surowce, by opłacić kapitulację, jeśli gracz ma wybudowane Targowisko.
+- **Odkrywanie** na poziomie podstawowym zwiększa tylko pole widzenia bohatera. Na poziomie zaawansowanym Gildia Złodziei uwzględnia **1 dodatkową Karczmę** dla właściciela bohatera, a na mistrzowskim dla całej drużyny.
+- **Płaszcz Dyplomaty** zapewnia mistrzowskie **Ukrycie**. Tylko bohater z **mistrzowską Dyplomacją** i założonym Płaszczem może uciec lub poddać się mimo **Kajdan Wojny**.
+- **Specjaliści jednostek** zastępują cztery moduły armii początkowych dla poziomów 3–6. Specjaliści ze wszystkich 12 frakcji mogą ulepszać oddziały w polu. Teren wpływa na cenę. Na wrogim terenie bez ochrony ulepszenie powoduje korupcję lub oczyszczenie. Specjaliści Nawigacji mogą szkolić jednostki własnej frakcji na morzu. Bohaterów kampanijnych można włączyć osobno.
+- **Seasonal Xmas Pack** to 13 opcjonalnych dodatków ze świątecznymi grafikami jednostek, obiektów mapy, Inferna i zasobów. Pakiet jest domyślnie wyłączony. Świąteczne grafiki zasobów działają niezależnie od premii miejskich.
+- **Galeria w Launcherze** zawiera osiem zrzutów ekranu. Trzy nowe pokazują świąteczny wygląd mapy, zasobów i Inferna.
 
 ## Najważniejsze elementy wersji 1.4.0
 
@@ -146,6 +171,6 @@ Można też kontaktować się ze mną na serwerze Discord VCMI jako `@bew_`, szc
 
 Feel free to reuse or adapt HPP-created content in your own VCMI mods — just credit Hirki Plus Patch.
 
-This does not apply to third-party or game-derived material listed in `THIRD_PARTY_ASSETS.md`.
+This does not apply to third-party or game-derived material listed in [THIRD_PARTY_ASSETS.md](THIRD_PARTY_ASSETS.md).
 
 VCMI maintainers are welcome to make compatibility, translation, and repository-maintenance changes when needed.

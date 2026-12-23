@@ -1,0 +1,97 @@
+{
+	"hota.factory:jangaard" : {
+		"army" : [
+			{
+				"creature" : "hota.factory:gunslinger",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "hota.factory:hotaMechanic",
+				"min" : 4,
+				"max" : 5
+			},
+			{
+				"creature" : "hota.factory:hotaMechanic",
+				"min" : 4,
+				"max" : 5
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"hppGunslingerNative" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.factory:bountyHunter",
+					"val" : 60,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.factory:gunslinger",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "TERRAIN_LIMITER",
+							"terrain" : "wasteland"
+						}
+					]
+				},
+				"hppGunslingerOtherLand" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "hota.factory:bountyHunter",
+					"val" : 130,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hota.factory:gunslinger",
+							"includeUpgrades" : false
+						},
+						[
+							"anyOf",
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "rough"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "sand"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "grass"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "snow"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "highlands"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "dirt"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "lava"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "swamp"
+							},
+							{
+								"type" : "TERRAIN_LIMITER",
+								"terrain" : "subterra"
+							}
+						]
+					]
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Gunslingers and Bounty Hunters by 1 and their Attack and Defense by 20% for every 6 full hero levels.\n\nCan upgrade Gunslingers in the field at an increased cost. Upgrades cost less on wasteland. Units are immune to {corruption} and {purification}."
+			}
+		}
+	}
+}

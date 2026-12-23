@@ -1,0 +1,37 @@
+{
+	"name" : "Stronghold (Campaign)",
+	"description" : "**Stronghold** — native terrain — rough. Field upgrades cost less on native terrain. Units are immune to **corruption and purification**.\n\nRates apply to the difference in recruitment costs per creature. Starting stacks are listed in slot order.\n\n## Boragus\n\n**Starting army** — 3–5 Ogres, 20–30 Goblins, 5–6 Orcs.\n\n**Field upgrade** — Ogre → Ogre Mage\n\n* Native terrain — **140%**\n* Other land — **190%**\n\n**Additional training**\n\nFrom **level 1**, Trolls gain +1 Speed and +20% Attack and Defense for every 5 full hero levels.\n\n**Trolls** — Stronghold, native terrain — rough.\n\nFrom **level 25** — Ogre or Ogre Mage → Troll\n\n* Native terrain — **150%**\n* Other land — **210%**\n\n## Zog\n\n**Starting army** — 3–5 Ogres, 20–30 Goblins, 5–6 Orcs.\n\n**Field upgrade** — Ogre → Ogre Mage\n\n* Native terrain — **140%**\n* Other land — **190%**\n\n**Additional training**\n\nFrom **level 1**, Trolls gain +1 Speed and +20% Attack and Defense for every 5 full hero levels.\n\n**Trolls** — Stronghold, native terrain — rough.\n\nFrom **level 25** — Ogre or Ogre Mage → Troll\n\n* Native terrain — **150%**\n* Other land — **210%**",
+	"polish" : {
+		"name" : "Twierdza (kampania)",
+		"description" : "**Twierdza** — teren natywny — ziemia skalista. Na terenie natywnym ulepszenia w polu kosztują mniej. Jednostki są odporne na **korupcję i oczyszczenie**.\n\nPodane stawki dotyczą różnicy cen rekrutacji za jedną jednostkę. Oddziały początkowe podano w kolejności miejsc w armii.\n\n## Boragus\n\n**Armia początkowa** — 3–5 Ogrów, 20–30 Goblinów, 5–6 Orków.\n\n**Ulepszenie w polu** — Ogr → Ogr szaman\n\n* Teren natywny — **140%**\n* Pozostałe tereny lądowe — **190%**\n\n**Dodatkowe szkolenie**\n\nOd **1. poziomu** Trolle zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 5 pełnych poziomów bohatera.\n\n**Trolle** — Twierdza, teren natywny — ziemia skalista.\n\nOd **25. poziomu** — Ogr lub Ogr szaman → Troll\n\n* Teren natywny — **150%**\n* Pozostałe tereny lądowe — **210%**\n\n## Zog\n\n**Armia początkowa** — 3–5 Ogrów, 20–30 Goblinów, 5–6 Orków.\n\n**Ulepszenie w polu** — Ogr → Ogr szaman\n\n* Teren natywny — **140%**\n* Pozostałe tereny lądowe — **190%**\n\n**Dodatkowe szkolenie**\n\nOd **1. poziomu** Trolle zyskują +1 do szybkości oraz +20% do ataku i obrony za każde 5 pełnych poziomów bohatera.\n\n**Trolle** — Twierdza, teren natywny — ziemia skalista.\n\nOd **25. poziomu** — Ogr lub Ogr szaman → Troll\n\n* Teren natywny — **150%**\n* Pozostałe tereny lądowe — **210%**",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"version" : "1.0.0",
+	"author" : "bew_",
+	"modType" : "Heroes",
+	"depends" : [
+		"hota",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.highlandsterrain",
+		"hota.wastelandterrain",
+		"hota.heroes",
+		"hirki-plus-patch.heroes.creature specialists.stronghold"
+	],
+	"heroes" : [
+		"config/heroes/Boragus.json",
+		"config/heroes/Zog.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	}
+}

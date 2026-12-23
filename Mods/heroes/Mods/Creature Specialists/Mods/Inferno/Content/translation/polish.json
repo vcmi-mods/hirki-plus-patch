@@ -1,0 +1,8 @@
+{
+	"hero.core.ignatius.specialty.description" : "Zwiększa szybkość Chochlików i Chowańców o 1 oraz ich atak i obronę o 10% za każdy poziom bohatera.\n\nMoże ulepszać Chochliki w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}.",
+	"hero.core.calh.specialty.description" : "Zwiększa szybkość Gogów i Magogów o 1 oraz ich atak i obronę o 20% za każde 2 pełne poziomy bohatera.\n\nMoże ulepszać Gogi w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}.",
+	"hero.core.fiona.specialty.description" : "Zwiększa szybkość Piekielnych ogarów i Cerberów o 1 oraz ich atak i obronę o 20% za każde 3 pełne poziomy bohatera.\n\nMoże ulepszać Piekielne ogary w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}.",
+	"hero.core.marius.specialty.description" : "Zwiększa szybkość Demonów i Rogatych demonów o 1 oraz ich atak i obronę o 20% za każde 4 pełne poziomy bohatera.\n\nMoże ulepszać Demony w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}.",
+	"hero.core.nymus.specialty.description" : "Zwiększa szybkość Czartów i Czarcich lordów o 1 oraz ich atak i obronę o 20% za każde 5 pełnych poziomów bohatera.\n\nMoże ulepszać Czarty w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}.",
+	"hero.core.rashka.specialty.description" : "Zwiększa szybkość Ifrytów i Sułtanów ifrytów o 1 oraz ich atak i obronę o 20% za każde 6 pełnych poziomów bohatera.\n\nMoże ulepszać Ifryty w polu za zwiększoną opłatą zależną od terenu. Tereny natywne przeciwnych frakcji powodują {oczyszczenie}."
+}
