@@ -9,12 +9,12 @@ opisach modułów podrzędnych.
 
 ## Aktualne moduły artefaktów
 
-- **Diplomatic Artifacts** — **Diplomat's Cloak** grants **Expert Disguise**.
-  Only a hero wearing the cloak with **Expert Diplomacy** can retreat or
-  surrender despite **Shackles of War**.
-- **Armageddon's Blade** — a six-component artifact that protects against fire
-  magic and lets the hero cast **Armag. Blade** for **0 mana**. When equipped,
-  it grants the hero a **Spell Book** if they do not already have one.
+- **Artefakty dyplomatyczne** — **Płaszcz Dyplomaty** zapewnia mistrzowskie
+  **Ukrycie**. Tylko bohater z **mistrzowską Dyplomacją** i założonym Płaszczem
+  może uciec lub poddać się mimo **Kajdan Wojny**.
+- **Ostrze Armagedonu** — artefakt składany z sześciu komponentów. Chroni przed
+  magią ognia i pozwala rzucać **Armag. Blade** za **0 many**. Po założeniu daje
+  bohaterowi **Księgę czarów**, jeśli jeszcze jej nie ma.
 - **Buty Odsieczy** — nowy czteroelementowy artefakt klasy **Relikt**, skupiony
   na logistyce armii i mobilności na mapie przygody, wraz z własnym czarem
   **Odsiecz**.

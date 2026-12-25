@@ -8,19 +8,22 @@ praktyczniejsze oraz ciekawsze, przy zachowaniu klasycznego ducha Heroes III.
 Zmiany są celowo modularne, dzięki czemu gracze mogą włączać wybrane części
 pakietu i zostawić resztę rozgrywki blisko oryginału.
 
-## Version 1.5.2 highlights
+## Najważniejsze zmiany w wersji 1.5.2
 
-- **Hydras** can return as Chaos Hydras when their entire stack falls. Each
-  additional enemy stack hit by **Chaos Hydras** adds 15% of base damage to
-  every hit, including retaliations. The attack preview shows total damage.
-- **Monks and Zealots** cast Cure on another eligible ally. Click the active
-  **Zealots** to cast mass Bless. Both spells share the same pool of casts.
-- **Gunslingers and Bounty Hunters** cast Precision directly on other allied
-  shooters. Both **Armadillos** cast Stone Skin directly on other allies. Each
-  group has its own casting animation and sound.
-- **Seasonal Xmas Pack** adds snowballs to Ballistics icons and the Catapult
-  ability on both Cyclops unit cards. The Christmas Card also works with the
-  HotA data patch.
+- **Hydry** po utracie całego oddziału mogą powrócić jako Hydry chaosu. Każdy
+  dodatkowy oddział trafiony przez **Hydry chaosu** zwiększa bazowe obrażenia
+  każdego trafienia o 15%, również przy kontrataku. Podgląd ataku pokazuje sumę
+  obrażeń.
+- **Mnisi i Kapłani** rzucają Uleczenie po kliknięciu innego sojuszniczego
+  oddziału wymagającego pomocy. Kliknij aktywny oddział **Kapłanów**, aby rzucić
+  masowe Błogosławieństwo. Oba czary korzystają ze wspólnej puli użyć.
+- **Najemnicy i Łowcy Nagród** rzucają Precyzję bezpośrednio na innych
+  sojuszniczych strzelców. Oba rodzaje **Pancerników** rzucają Kamienną skórę
+  bezpośrednio na inne sojusznicze oddziały. Każda z tych grup ma własną
+  animację i dźwięk rzucania czaru.
+- **Seasonal Xmas Pack** dodaje śnieżki na ikonach Balistyki i na ikonie
+  Katapulty w oknach obu rodzajów Cyklopów. Kartka świąteczna działa również z
+  poprawką danych HotA.
 
 ## Modularna poprawka dla Heroes III
 
@@ -47,18 +50,18 @@ systemach rozgrywki zapewnianych przez HotA.
 
 * **Rzucanie czarów:** **Pancerniki** | **Ifryty** | **Rewolwerowcy** | **Kler**
   | **Ożywieńcy i Zombie**
-* **New abilities:** **Cerberus**
-* **Hydras** — Fallen Hydras can return as Chaos Hydras through
-  **Reincarnation**. **Voracity** makes Chaos Hydras deal more damage to each
-  enemy stack when they hit several at once.
+* **Nowe zdolności:** **Cerber**
+* **Hydry** — Dzięki **Reinkarnacji** poległe Hydry mogą powrócić jako Hydry
+  chaosu. Gdy Hydry chaosu trafiają kilka oddziałów naraz, **Żarłoczność**
+  zwiększa obrażenia zadawane każdemu z nich.
 
 ### Bohaterowie
 
 * **Rozbudowano:** **Melodia**
 * **Dodano jako regularnie grywalnego bohatera:** **Roland**
-* **Creature Specialists** — starting armies for tiers 1–6, terrain-based field
-  upgrades, additional training at higher hero levels and optional campaign
-  heroes.
+* **Specjaliści jednostek** — armie początkowe poziomów 1–6, ulepszenia w polu
+  zależne od terenu, dodatkowe szkolenie na wyższych poziomach bohatera i
+  opcjonalni bohaterowie kampanijni.
 
 ### Nowa Inteligencja
 
@@ -135,8 +138,8 @@ systemach rozgrywki zapewnianych przez HotA.
 
 ## Kompatybilność i lokalizacja
 
-_Hirki Plus Patch (H.P.P.)_ requires **VCMI 1.8.0 or newer** and depends on
-**Horn of the Abyss**.
+_Hirki Plus Patch (H.P.P.)_ wymaga **VCMI 1.8.0 lub nowszego** oraz **Horn of
+the Abyss**.
 
 H.P.P. jest modularnym patchem dla HotA na VCMI, a poszczególne submoduły
 opisują własne szczegółowe mechaniki, progi, wartości i uwagi dotyczące
