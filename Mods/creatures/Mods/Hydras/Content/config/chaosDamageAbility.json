@@ -1,0 +1,14 @@
+{
+  "core:chaosHydra": {
+    "abilities": {
+      "hydraManyHeads": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "hirki-plus-patch.creatures.hydras:hydraManyHeads",
+        "val": 15,
+        "icon": "hplus/hydras/manyHeads"
+      }
+    },
+    "hitPoints": 300,
+    "defense": 25
+  }
+}

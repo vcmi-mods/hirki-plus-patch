@@ -34,9 +34,6 @@
 					"stepValue" : 1
 				}
 			},
-			"noCastByDefault" : {
-				"type" : "NO_SPELLCAST_BY_DEFAULT"
-			},
 			"zealotCure" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.cure",
@@ -44,7 +41,7 @@
 			},
 			"zealotBless" : {
 				"type" : "SPELLCASTER",
-				"subtype" : "spell.bless",
+				"subtype" : "spell.hppZealotBless",
 				"val" : 3
 			},
 			"zealotBlessDurationBase" : {
@@ -112,7 +109,8 @@
 			}
 		},
 		"sound" : {
-			"shoot" : "MONKSHOT.wav"
+			"shoot" : "ZELTSHOT.wav",
+			"cast" : "HPPPRCST.wav"
 		}
 	}
 }

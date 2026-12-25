@@ -1,5 +1,10 @@
 {
 	"core:cyclop" : {
+		"abilities" : {
+			"canShootWalls" : {
+				"icon" : "xmas/cyclops-snowball/Ballistics_Basic_51x51"
+			}
+		},
 		"graphics" : {
 			"animation" : "xmas/cyclops-snowball/CCYCLR.def",
 			"map" : "xmas/cyclops-snowball/AVWcycl0.def",
@@ -15,6 +20,11 @@
 		}
 	},
 	"core:cyclopKing" : {
+		"abilities" : {
+			"canShootWalls" : {
+				"icon" : "xmas/cyclops-snowball/Ballistics_Basic_51x51"
+			}
+		},
 		"graphics" : {
 			"animation" : "xmas/cyclops-snowball/CCYCLLOR.def",
 			"missile" : {

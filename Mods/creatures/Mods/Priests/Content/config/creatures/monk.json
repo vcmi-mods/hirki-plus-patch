@@ -23,9 +23,6 @@
 					"stepValue" : 1
 				}
 			},
-			"noCastByDefault" : {
-				"type" : "NO_SPELLCAST_BY_DEFAULT"
-			},
 			"monkCure" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.cure",
@@ -35,6 +32,10 @@
 				"type" : "CREATURE_SPELL_POWER",
 				"val" : 35
 			}
+		},
+		"sound" : {
+			"shoot" : "ZELTSHOT.wav",
+			"cast" : "HPPPRCST.wav"
 		}
 	}
 }
