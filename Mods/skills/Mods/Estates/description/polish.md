@@ -1,15 +1,21 @@
-**Finanse** zapewniają właścicielowi bohatera codzienny dochód w złocie i poprawiają kursy wymiany w Targowiskach. Dochody i premie do kursów wymiany od kilku bohaterów sumują się.
+**Estates** provides daily gold for the hero's owner and improves Marketplace
+exchange rates. Income and exchange rate bonuses from multiple heroes stack.
 
-## Efekty umiejętności
+## Skill effects
 
-* **Poziom podstawowy** daje **250 sztuk złota** dziennie. Tylko właściciel bohatera korzysta z kursów wymiany jak za **1 dodatkowe Targowisko**.
-* **Poziom zaawansowany** daje **500 sztuk złota** dziennie. Cała drużyna korzysta z kursów wymiany jak za **1 dodatkowe Targowisko**.
-* **Poziom mistrzowski** daje **1000 sztuk złota** dziennie. Cała drużyna korzysta z kursów wymiany jak za **2 dodatkowe Targowiska**.
+* **Basic** grants **250 gold** per day. Only the owner trades as if they had
+  **1 extra Marketplace**.
+* **Advanced** grants **500 gold** per day. The whole team trades as if it had
+  **1 extra Marketplace**.
+* **Expert** grants **1000 gold** per day. The whole team trades as if it had
+  **2 extra Marketplaces**.
 
-## Kapitulacja
+## Surrender
 
-Gdy graczowi brakuje złota na kapitulację, bohater z **mistrzowskimi Finansami** może w trakcie bitwy sprzedać surowce. Gracz musi mieć wybudowane **Targowisko** w co najmniej jednym mieście. Z tej możliwości korzysta tylko ten bohater.
+If the player lacks the gold to surrender, the hero with **Expert Estates** can
+sell resources during battle. The player must have a **Marketplace** built in at
+least one town. This ability applies only to that hero.
 
 ## Lord Haart
 
-Specjalność Lorda Haarta zwiększa wyłącznie dochód w złocie z Finansów.
+Lord Haart's specialty increases only the gold income from Estates.

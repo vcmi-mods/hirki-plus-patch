@@ -10,7 +10,11 @@ możliwe.
 
 * **Talent magiczny** — zwiększa **Moc bohatera podczas walki**, działając jako
   bezpośredni odpowiednik umiejętności osłabiających Moc przeciwnika.
-* **Finanse** — dochód w złocie pozostaje taki jak w **HotA**. Na poziomie podstawowym właściciel bohatera zyskuje kursy wymiany jak za **1** dodatkowe Targowisko. Na poziomie zaawansowanym i mistrzowskim cała drużyna zyskuje odpowiednio **1** i **2** dodatkowe Targowiska do obliczania kursu. Na poziomie mistrzowskim bohater może sprzedać surowce w miejskim Targowisku, gdy brakuje złota na kapitulację.
+* **Estates** — heroes keep their daily gold income from **HotA**. Basic
+  improves exchange rates for the owner by the equivalent of **1 Marketplace**.
+  Advanced and Expert give the whole team the equivalent of **1** and **2**
+  extra Marketplaces respectively. At Expert, the hero can sell resources at a
+  town Marketplace if short of gold for surrender.
 * **Pierwsza pomoc** — zachowuje premię Namiotu medyka do maks. liczby punktów
   życia jednostek, a jednocześnie zwiększa wytrzymałość Namiotu medyka dzięki
   **silniejszemu limitowi obrażeń**; na poziomie mistrzowskim ochronę przed
@@ -24,4 +28,6 @@ możliwe.
 * **Mistycyzm** — zachowuje regenerację punktów many z **HotA** i dodaje
   **Mistyczny Impet**, dający dodatkowe punkty ruchu następnego dnia po udanym
   rzuceniu wspieranych czarów kontrolnych na mapie przygody.
-* **Odkrywanie** — zwiększa pole widzenia bohatera o **1, 3 lub 5 pól**. Gildia Złodziei uwzględnia **1 dodatkową Karczmę** na poziomie zaawansowanym dla właściciela bohatera, a na mistrzowskim dla całej drużyny. Premie od kilku bohaterów sumują się.
+* **Scouting** — increases the hero's scouting radius by **1, 3 or 5 tiles**.
+  The Thieves' Guild counts **1 extra Tavern** for the owner at Advanced or for
+  the whole team at Expert. Bonuses from multiple heroes stack.

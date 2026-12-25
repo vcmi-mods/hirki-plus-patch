@@ -16,13 +16,18 @@ pierwotnego charakteru, gdy tylko jest to możliwe.
   Płatnerzem, a jego specjalność **Majestat Króla** daje +1 do morale i chroni
   armię przed zwykłymi karami do morale.
 
-## Specjaliści jednostek
+## Creature Specialists
 
-Specjaliści ze wszystkich 12 frakcji mogą ulepszać oddziały w polu. Bohaterowie specjalizujący się w jednostkach poziomów 1–6 zaczynają z oddziałem swojej specjalizacji na pierwszym miejscu w armii. Po ucieczce wracają do Karczmy z jedną taką jednostką.
+Specialists from all 12 factions can upgrade their troops in the field. Tier 1–6
+specialists start with their specialty creature in the first army slot and
+return to the Tavern with one such creature after retreating.
 
-* **Teren** decyduje o cenie i wyniku ulepszenia. Naszyjnik Świętości chroni przed korupcją, a Naszyjnik Śmierci przed oczyszczeniem.
-* **Dodatkowe szkolenie** daje wybranym bohaterom nowe możliwości ulepszania jednostek wraz ze wzrostem poziomu.
-* **Specjaliści Nawigacji** mogą szkolić na morzu jednostki własnej frakcji.
-* **Bohaterowie kampanijni** to opcjonalny moduł, domyślnie wyłączony.
+* **Terrain** determines the cost and outcome. The Pendant of Holiness prevents
+  corruption and the Pendant of Death prevents purification.
+* **Additional training** unlocks new upgrade paths for selected heroes as they
+  gain levels.
+* **Navigation specialists** can train troops from their own faction at sea.
+* **Campaign Heroes** is optional and disabled by default.
 
-W opisach frakcji znajdziesz armie początkowe, koszty i wyniki przemian dla każdego bohatera.
+Open the faction modules to see each hero’s starting army, costs and
+transformations.
