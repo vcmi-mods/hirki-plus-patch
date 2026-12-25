@@ -1,10 +1,10 @@
 {
-  "sequences": [
-    {
-      "group": 0,
-      "frames": [
-        "hplus/hydras/blank.png"
-      ]
-    }
-  ]
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"hplus/hydras/blank.png"
+			]
+		}
+	]
 }

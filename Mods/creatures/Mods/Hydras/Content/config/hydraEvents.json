@@ -1,13 +1,13 @@
 {
-  "hydraPairRebirth": {
-    "implements": "battleEvent",
-    "script": "battleEvent/hydraPairRebirth",
-    "patches": [],
-    "priority": 0,
-    "schema": {
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Reincarnation}\nIf the stack dies, each pair returns as one Chaos Hydra."
-  }
+	"hydraPairRebirth" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/hydraPairRebirth",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Reincarnation}\nIf the stack dies, each pair returns as one Chaos Hydra."
+	}
 }

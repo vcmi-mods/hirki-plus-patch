@@ -1,18 +1,18 @@
 {
-  "hydraManyHeads": {
-    "implements": "battleEvent",
-    "script": "battleEvent/hydraManyHeads",
-    "patches": [],
-    "priority": 900,
-    "schema": {
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Voracity}\n+${val}% base damage per extra target when attacking or retaliating."
-  },
-  "core:damageCalculator": {
-    "patches": {
-      "append": "damage/hppChaosManyHeads"
-    }
-  }
+	"hydraManyHeads" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/hydraManyHeads",
+		"patches" : [],
+		"priority" : 900,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Voracity}\n+${val}% base damage per extra target when attacking or retaliating."
+	},
+	"core:damageCalculator" : {
+		"patches" : {
+			"append" : "damage/hppChaosManyHeads"
+		}
+	}
 }
