@@ -25,6 +25,18 @@ The mod focuses on making underused creatures, skills, spells, heroes, war machi
 - English wording cleanup
 - Polish localization
 
+## Version 1.5.2 highlights
+
+- **Hydras** can return as Chaos Hydras when their entire stack falls. Each additional enemy stack hit by **Chaos Hydras** adds 15% of base damage to every hit, including retaliations. The attack preview shows total damage.
+- **Monks and Zealots** cast Cure on another eligible ally. Click the active **Zealots** to cast mass Bless. Both spells share the same pool of casts.
+- **Gunslingers and Bounty Hunters** cast Precision directly on other allied shooters. Both **Armadillos** cast Stone Skin directly on other allies. Each group has its own casting animation and sound.
+- **Seasonal Xmas Pack** adds snowballs to Ballistics icons and the Catapult ability on both Cyclops unit cards. The Christmas Card also works with the HotA data patch.
+
+## Version 1.5.1 hotfix
+
+- Restored missing English text for Creature Specialists, Gold Specialist Halls, Resource Specialist Silos and the Seasonal Xmas Pack.
+- Fixed the seasonal icons for Yog’s specialty and the Catapult when the HotA data patch is enabled.
+
 ## Version 1.5.0 highlights
 
 - When equipped, **Armageddon's Blade** now grants the hero a **Spell Book** if they do not already have one.
@@ -88,7 +100,7 @@ Mods/hirki-plus-patch/mod.json
 
 GitHub's **Code → Download ZIP** source archives add the branch name to the extracted folder. If the folder is named, for example, `hirki-plus-patch-main` or `hirki-plus-patch-vcmi-1.8`, rename it to `hirki-plus-patch` before placing it in the VCMI `Mods` directory.
 
-When updating manually to 1.5.0, move the previous HPP folder outside the VCMI Mods directory before extracting the new version. This prevents the old tier 3–6 specialist modules from loading alongside Creature Specialists.
+When updating manually, move the previous HPP folder outside the VCMI Mods directory before extracting the new version. This keeps obsolete Hydra and creature specialist files out of the new installation.
 
 ## Updates and compatibility
 
@@ -112,7 +124,19 @@ You can also contact me on the VCMI Discord server as `@bew_`, especially for qu
 
 HPP zawiera polską lokalizację opisów Launchera oraz wybranych tekstów w grze.
 
-Przy ręcznej aktualizacji do 1.5.0 przenieś poprzedni folder HPP poza katalog Mods przed rozpakowaniem nowej wersji. Dzięki temu stare moduły specjalistów poziomów 3–6 nie będą się wczytywać razem z nowym modułem.
+Przy ręcznej aktualizacji przenieś poprzedni folder HPP poza katalog Mods przed rozpakowaniem nowej wersji. Dzięki temu w nowej instalacji nie pozostaną stare pliki Hydr i specjalistów jednostek.
+
+## Najważniejsze zmiany w wersji 1.5.2
+
+- **Hydry** po utracie całego oddziału mogą powrócić jako Hydry chaosu. Każdy dodatkowy oddział trafiony przez **Hydry chaosu** zwiększa bazowe obrażenia każdego trafienia o 15%, również przy kontrataku. Podgląd ataku pokazuje sumę obrażeń.
+- **Mnisi i Kapłani** rzucają Uleczenie po kliknięciu innego sojuszniczego oddziału wymagającego pomocy. Kliknij aktywny oddział **Kapłanów**, aby rzucić masowe Błogosławieństwo. Oba czary korzystają ze wspólnej puli użyć.
+- **Najemnicy i Łowcy Nagród** rzucają Precyzję bezpośrednio na innych sojuszniczych strzelców. Oba rodzaje **Pancerników** rzucają Kamienną skórę bezpośrednio na inne sojusznicze oddziały. Każda z tych grup ma własną animację i dźwięk rzucania czaru.
+- **Seasonal Xmas Pack** dodaje śnieżki na ikonach Balistyki i na ikonie Katapulty w oknach obu rodzajów Cyklopów. Kartka świąteczna działa również z poprawką danych HotA.
+
+## Hotfix 1.5.1
+
+- Przywrócono brakujące angielskie teksty w modułach Creature Specialists, Gold Specialist Halls, Resource Specialist Silos i Seasonal Xmas Pack.
+- Poprawiono świąteczne ikony specjalizacji Yoga i Katapulty przy włączonej poprawce danych HotA.
 
 ## Najważniejsze elementy wersji 1.5.0
 
