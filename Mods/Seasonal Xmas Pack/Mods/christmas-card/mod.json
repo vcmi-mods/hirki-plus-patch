@@ -1,11 +1,14 @@
 {
 	"name" : "Christmas Card",
 	"description" : "A **Christmas Card** replaces the Spell Scroll on the adventure map and in the information window. The spell inside works just like a spell on a scroll.",
-	"version" : "1.0.0",
+	"version" : "1.0.1",
 	"author" : "bew_",
 	"modType" : "Objects",
 	"depends" : [
 		"hota"
+	],
+	"softDepends" : [
+		"hota.heroes3datapatch"
 	],
 	"polish" : {
 		"name" : "Świąteczna kartka",
@@ -15,6 +18,9 @@
 		]
 	},
 	"changelog" : {
+		"1.0.1" : [
+			"Improved Christmas Card icon compatibility with the HotA data patch."
+		],
 		"1.0.0" : [
 			"Initial release"
 		]

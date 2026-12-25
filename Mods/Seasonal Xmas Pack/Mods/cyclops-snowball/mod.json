@@ -1,12 +1,12 @@
 {
 	"name" : "Snowball",
-	"description" : "**Cyclopes and Cyclops Kings** throw snowballs. Even the Catapult fires snowballs during sieges.\n\nThe new artwork also appears on the adventure map, in creature portraits and on the icons for the Catapult and Yog’s specialty. Range and damage stay the same.",
+	"description" : "**Cyclopes and Cyclops Kings** throw snowballs. Even the Catapult fires snowballs during sieges.\n\nThe new artwork also appears on the adventure map, in creature portraits and on the icons for Ballistics, the Catapult, Yog’s specialty and the Catapult ability of both Cyclops units. Range and damage stay the same.",
 	"author" : "bew_",
-	"version" : "1.0.0",
+	"version" : "1.1.0",
 	"modType" : "Graphical",
 	"polish" : {
 		"name" : "Snowball",
-		"description" : "**Cyklopy i Cyklopy Królewskie** rzucają śnieżkami. Nawet Katapulta strzela kulami śniegu.\n\nŚwiąteczne grafiki widać też na mapie przygody, na portretach jednostek oraz na ikonach Katapulty i specjalizacji Yoga. Zasięg i obrażenia pozostają bez zmian."
+		"description" : "**Cyklopy i Cyklopy Królewskie** rzucają śnieżkami. Nawet Katapulta strzela kulami śniegu.\n\nŚwiąteczne grafiki widać też na mapie przygody, na portretach jednostek oraz na ikonach Balistyki, Katapulty i specjalizacji Yoga oraz w oknach obu rodzajów Cyklopów. Zasięg i obrażenia pozostają bez zmian."
 	},
 	"softDepends" : [
 		"hota.heroes3datapatch"
@@ -15,6 +15,9 @@
 		"config/creatures/CyclopsSnowball.json"
 	],
 	"changelog" : {
+		"1.1.0" : [
+			"Added snowball artwork to Ballistics and the Catapult ability of both Cyclops units."
+		],
 		"1.0.0" : [
 			"Initial release"
 		]

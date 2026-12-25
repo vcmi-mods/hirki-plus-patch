@@ -1,0 +1,19 @@
+{
+  "core:hydra": {
+    "abilities": {
+      "hydraPairRebirth": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "hirki-plus-patch.creatures.hydras:hydraPairRebirth",
+        "val": 1,
+        "icon": "hplus/hydras/rebirth"
+      },
+      "hydraOddInfo": {
+        "type": "NONE",
+        "icon": "hplus/hydras/rebirth",
+        "description": "{Reincarnation}\nThe unpaired Hydra has a 20% chance to return as a Chaos Hydra."
+      }
+    },
+    "hitPoints": 200,
+    "defense": 20
+  }
+}

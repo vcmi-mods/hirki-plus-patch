@@ -1,5 +1,8 @@
 {
 	"hota.factory:armadillo" : {
+		"sound" : {
+			"cast" : "HPPARMCST.wav"
+		},
 		"abilities" : {
 			"armadilloBaseCasts" : {
 				"type" : "CASTS",
@@ -21,9 +24,6 @@
 					"stepSize" : 50,
 					"stepValue" : 1
 				}
-			},
-			"noCastByDefault" : {
-				"type" : "NO_SPELLCAST_BY_DEFAULT"
 			},
 			"armadilloStone" : {
 				"type" : "SPELLCASTER",

@@ -1,5 +1,8 @@
 {
 	"hota.factory:bellwetherArmadillo" : {
+		"sound" : {
+			"cast" : "HPPARMCST.wav"
+		},
 		"abilities" : {
 			"bellwetherBaseCasts" : {
 				"type" : "CASTS",
@@ -21,9 +24,6 @@
 					"stepSize" : 50,
 					"stepValue" : 1
 				}
-			},
-			"noCastByDefault" : {
-				"type" : "NO_SPELLCAST_BY_DEFAULT"
 			},
 			"bellwetherStone" : {
 				"type" : "SPELLCASTER",

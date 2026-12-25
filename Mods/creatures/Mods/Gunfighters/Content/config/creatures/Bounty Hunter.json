@@ -1,5 +1,8 @@
 {
 	"hota.factory:bountyHunter" : {
+		"sound" : {
+			"cast" : "HPPGFCAST.wav"
+		},
 		"abilities" : {
 			"hirkyBountyHunterPrecisionCast2" : {
 				"type" : "CASTS",
@@ -33,9 +36,6 @@
 					"stepSize" : 10,
 					"stepValue" : 1
 				}
-			},
-			"hirkyBountyHunterNoCastByDefault" : {
-				"type" : "NO_SPELLCAST_BY_DEFAULT"
 			},
 			"hirkyBountyHunterPrecision" : {
 				"type" : "SPELLCASTER",

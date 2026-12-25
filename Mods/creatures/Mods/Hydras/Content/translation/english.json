@@ -1,0 +1,6 @@
+{
+  "hpp.hydras.log.one": "Reincarnation! One Chaos Hydra returns to battle.",
+  "hpp.hydras.log.few": "Reincarnation! %d Chaos Hydras return to battle.",
+  "hpp.hydras.log.many": "Reincarnation! %d Chaos Hydras return to battle.",
+  "hpp.hydras.log.voracity": "Voracity (+%d% base damage). Damage per target — %s."
+}

@@ -2,14 +2,12 @@
 
 The patch focuses on making underused creatures, skills, spells, heroes, war machines, town buildings, and map interactions more practical and interesting while preserving the classic feel of Heroes III. Its changes are intentionally modular, so players can enable the parts they want and keep the rest of their setup close to the original game.
 
-## Version 1.5.0 highlights
+## Version 1.5.2 highlights
 
-- When equipped, **Armageddon's Blade** now grants the hero a **Spell Book** if they do not already have one.
-- **Estates** improves Marketplace rates for the owner at Basic and for the whole team at Advanced and Expert. At Expert, the hero can sell resources to pay for surrender if the player owns a Marketplace.
-- **Scouting** now grants the equivalent of **1 extra Tavern** in the Thieves' Guild at Advanced for the owner and at Expert for the whole team. Basic only increases the hero's scouting radius.
-- **Diplomat's Cloak** grants **Expert Disguise**. Only a hero wearing the cloak with **Expert Diplomacy** can retreat or surrender despite **Shackles of War**.
-- **Creature Specialists** introduces field upgrades for all 12 factions. Terrain determines the cost and can turn an upgrade into corruption or purification. Navigation specialists can train troops at sea.
-- **Seasonal Xmas Pack** offers 13 optional holiday themes for creatures, adventure map objects, Inferno and resources. The pack is off by default.
+- **Hydras** can return as Chaos Hydras when their entire stack falls. Each additional enemy stack hit by **Chaos Hydras** adds 15% of base damage to every hit, including retaliations. The attack preview shows total damage.
+- **Monks and Zealots** cast Cure on another eligible ally. Click the active **Zealots** to cast mass Bless. Both spells share the same pool of casts.
+- **Gunslingers and Bounty Hunters** cast Precision directly on other allied shooters. Both **Armadillos** cast Stone Skin directly on other allies. Each group has its own casting animation and sound.
+- **Seasonal Xmas Pack** adds snowballs to Ballistics icons and the Catapult ability on both Cyclops unit cards. The Christmas Card also works with the HotA data patch.
 
 ## A Modular Patch for Heroes III
 
@@ -27,7 +25,8 @@ H.P.P. is built to work alongside **Horn of the Abyss** on VCMI and uses the con
 ### Creatures
 
 * **Spellcasting:** **Armadillos** | **Efreets** | **Gunfighters** | **Priests** | **Zombies**
-* **New abilities:** **Cerberus** | **Hydras**
+* **New abilities:** **Cerberus**
+* **Hydras** — Fallen Hydras can return as Chaos Hydras through **Reincarnation**. **Voracity** makes Chaos Hydras deal more damage to each enemy stack when they hit several at once.
 
 ### Heroes
 

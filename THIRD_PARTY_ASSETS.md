@@ -23,9 +23,7 @@ Original or modified Heroes III assets are used in:
 
 - **Acid Burst** — recolored Rust Dragon animation
 - **Zombies / Grave Ripple** — Zombie assets and modified Death Ripple animation and icons
-- **Hydras** — Hydra / Chaos Hydra animations and selected spell/effect assets
-- **Bloodwake III** — artwork based on the Frenzy spell
-- **Priests** — unused original Monk spellcasting animation
+- **Priests** — Monk spellcasting frames adapted from the original Monk and Zealot sprites (CMONKK.DEF and CZEALT.DEF)
 - **Cerberus** — additional animation built from original Cerberus frames
 - **Melodia** — original Heroes III graphics included locally for the hero override
 - **Roland** — original Heroes III graphics included locally for the hero override
@@ -60,3 +58,17 @@ The following notes identify the source files for the large and small specialty 
 - [Dhuin — Snow Elf specialty](Mods/Seasonal%20Xmas%20Pack/Mods/elves/THIRD_PARTY_ASSETS.md)
 
 These credits describe the origin of the artwork. They do not establish a license for the third-party images.
+
+## Hydras • Reincarnation and Voracity
+
+- **Voracity** (manyHeads.png) uses a cropped and resized Might and Magic VI frame (HYDDYIB0.bmp) with the cyan background removed. The background texture comes from the King ability in a VCMI screenshot.
+- **Reincarnation** (rebirth.png) uses AI-generated artwork based on in-game screenshots.
+- **Reincarnation sound** (HPPHYREI.wav) uses 0.30–2.20 seconds of [Hydra Sounds](https://www.youtube.com/watch?v=10fPTyxDY3w) by Mazellmi (26 June 2020), with a 150 ms fade-out. The author permits free use with credit in the video description.
+
+## Creature casting animations and audio
+
+- **Priests** — The Monk casting sequence adapts Heroes III Monk and Zealot sprites. Both use the original Zealot shot. HPPPRCST.wav is an edited excerpt of ERA, *Ameno* (18.37–19.72 s).
+- **Gunfighters** — The revolver spins adapt the HotA Factory battle sprites. See [animation credits](Mods/creatures/Mods/Gunfighters/THIRD_PARTY_ASSETS.md). HPPGFCAST.wav is an edited excerpt of Ennio Morricone, *The Good, the Bad and the Ugly*, main theme (14.13–15.84 s).
+- **Armadillos** — The casting groups reuse existing frames from HotA Factory CARMADL.def and CBLWARM.def. HPPARMCST.wav comes from the supplied recording *dragging Stone - sound effect.mp3* (2.00–3.55 s). The author and license have not been verified.
+
+These acknowledgments describe provenance only. Redistribution permissions for the three recordings have not been verified.

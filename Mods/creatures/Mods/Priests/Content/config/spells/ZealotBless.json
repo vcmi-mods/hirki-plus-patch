@@ -1,0 +1,90 @@
+{
+	"hppZealotBless" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"canCastOnlyOnSelf" : true,
+		"name" : "Bless",
+		"school" : {
+			"water" : true
+		},
+		"level" : 1,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"flags" : {
+			"positive" : true,
+			"special" : true
+		},
+		"sounds" : {
+			"cast" : "BLESS"
+		},
+		"animation" : {
+			"affect" : [
+				"C01SPW"
+			]
+		},
+		"graphics" : {
+			"iconBook" : "SPELLS:0:41",
+			"iconEffect" : "SPELLINT:0:42",
+			"iconScenarioBonus" : "SPELLBON:0:41",
+			"iconScroll" : "SPELLSCR:0:41",
+			"iconImmune" : "SPELLS:0:41"
+		},
+		"targetCondition" : {
+			"noneOf" : {
+				"core:creature.firstAidTent" : "absolute",
+				"core:creature.ammoCart" : "absolute",
+				"core:creature.catapult" : "absolute",
+				"bonus.UNDEAD" : "absolute"
+			}
+		},
+		"counters" : {
+			"curse" : true,
+			"bless" : true
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Bless}\n\nClick the active Zealots to cast Expert Bless on all eligible allies.",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0-21",
+				"targetModifier" : {
+					"smart" : true,
+					"clearAffected" : false
+				},
+				"battleEffects" : {
+					"bless" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"alwaysMaximumDamage" : {
+								"val" : 1,
+								"type" : "ALWAYS_MAXIMUM_DAMAGE",
+								"valueType" : "AT_LEAST",
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		}
+	},
+	"core:curse" : {
+		"counters" : {
+			"hppZealotBless" : true
+		}
+	},
+	"core:bless" : {
+		"counters" : {
+			"hppZealotBless" : true
+		}
+	},
+	"core:dispel" : {
+		"counters" : {
+			"hppZealotBless" : true
+		}
+	}
+}

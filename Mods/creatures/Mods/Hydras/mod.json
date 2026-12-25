@@ -1,24 +1,21 @@
 {
 	"name" : "Hydras",
-	"description" : "Hydra and Chaos Hydra gain the Bloodwake chain, a staged active ability system that lets them gather power and release damaging pulses around themselves.\n\n## Shared Features\n\n* **Increased durability** — **Hydra** now has 200 Health and 20 Defense. **Chaos Hydra** now has 300 Health and 25 Defense.\n* **Bloodwake** — both units can activate **Bloodwake** on themselves to unlock later abilities in the chain.\n* **Uses** — **Bloodwake** and **Pulse** abilities share a pool of 20 uses per combat.\n* **Dispel protection** — Bloodwake states cannot be removed by **Dispel**.\n* **Pulse targeting** — Pulse abilities affect nearby enemy units only.\n* **Scaling** — Pulse damage scales with the number of units in the stack.\n\n## Bloodwake Chain\n\n* **Bloodwake 1** — the Hydra spends its turn gathering strength. On the next round, it can use **Pulse I** or advance to **Bloodwake 2**. This state lasts 4 rounds.\n* **Bloodwake 2** — the Hydra spends its turn gathering greater fury. On the next round, it can use **Pulse I**, **Pulse II**, or advance to **Bloodwake 3**. This state lasts 3 rounds.\n* **Bloodwake 3** — the Hydra enters a frenzy-like state until its next attack.\n\n## Pulse I\n\n* **Effect** — deals 70 damage × the number of Hydras in the stack to nearby enemy units and reduces their Speed.\n* **Persistence** — the Speed reduction lasts until the end of combat, cannot be removed by **Dispel**, and can combine with other Speed-reducing effects.\n* **Stacking** — the Speed reduction is cumulative, but Speed cannot be reduced below 2.\n* **Hydra** — affects enemies within 1 hex and reduces Speed by 1.\n* **Chaos Hydra** — affects enemies within 2 hexes and reduces Speed by 2.\n\n## Pulse II\n\n* **Effect** — deals 105 damage × the number of Hydras in the stack to nearby enemy units and reduces their Defense.\n* **Persistence** — the Defense reduction lasts until the end of combat, cannot be removed by **Dispel**, and can combine with other Defense-reducing effects.\n* **Stacking** — the Defense reduction is cumulative.\n* **Hydra** — affects enemies within 1 hex and reduces Defense by 3.\n* **Chaos Hydra** — affects enemies within 2 hexes and reduces Defense by 4.",
+	"description" : "Hydras gain **Reincarnation** and Chaos Hydras gain **Voracity**. Both abilities trigger automatically.\n\n## Hydra — Reincarnation\n\n**200 Health** and **20 Defense**\n\n* Once per battle, when the entire stack dies, **one Chaos Hydra** returns for every **two Hydras** in the stack at the start of battle.\n* If the starting number was odd, the unpaired Hydra has a **20% chance** to return as an additional Chaos Hydra. A lone Hydra has the same chance.\n* For example, a stack of **3 Hydras** brings back **1 Chaos Hydra**, with a **20% chance** of a second.\n* The new stack takes the place of the fallen Hydras and can act from the **next round**. It has Voracity and cannot reincarnate again.\n* Clones and temporary stacks cannot reincarnate. The **Ring of Oblivion** blocks Reincarnation.\n\n## Chaos Hydra — Voracity\n\n**300 Health** and **25 Defense**\n\n* Each additional enemy stack hit by a melee attack or retaliation adds **15% of base damage** against **every target**, including the first.\n* Hitting one stack grants no bonus. Hitting **2 stacks** grants **+15%** against each, and hitting **3 stacks** grants **+30%** against each.\n* The damage preview includes the bonus and shows the total across all targets. The battle log shows the bonus and the damage dealt to each stack.\n* Cloned Chaos Hydras retain Voracity.",
 	"author" : "bew_",
-	"version" : "1.1.1",
+	"version" : "1.2.0",
 	"modType" : "Creatures",
 	"depends" : [
-		"hota"
+		"hota",
+		"hota.artifacts"
 	],
 	"creatures" : [
-		"config/creatures/Hydra.json",
-		"config/creatures/Chaos Hydra.json"
-	],
-	"spells" : [
-		"config/spells/Chaos Hydra Bloodwake 1.json",
-		"config/spells/Chaos Hydra Bloodwake 2.json",
-		"config/spells/Hydra Pulse 1 Slow Shared.json",
-		"config/spells/Chaos Hydra Bloodwake 3.json",
-		"config/spells/Hydra Pulse 2 DisruptingRay.json"
+		"config/hydraAbility.json",
+		"config/chaosDamageAbility.json"
 	],
 	"changelog" : {
+		"1.2.0" : [
+			"Replaced the active ability chain with Reincarnation for Hydras and Voracity for Chaos Hydras."
+		],
 		"1.1.1" : [
 			"Fixed Polish localization keys for current HPP runtime IDs."
 		],
@@ -28,9 +25,18 @@
 	},
 	"polish" : {
 		"name" : "Hydry",
-		"description" : "Rozwija **Hydrę** i **Hydrę Chaosu**, zwiększając ich wytrzymałość oraz dodając im łańcuch aktywnych zdolności **Krwawego Zewu**.\n\n## Wspólne zmiany\n\n* **Większa wytrzymałość** — **Hydra** ma teraz 200 punktów życia i 20 obrony. **Hydra Chaosu** ma teraz 300 punktów życia i 25 obrony.\n* **Krwawy Zew** — obie jednostki mogą aktywować **Krwawy Zew** na sobie, aby odblokować kolejne zdolności łańcucha.\n* **Użycia** — zdolności **Krwawego Zewu** i **Pulsu** korzystają ze wspólnej puli 20 użyć na bitwę.\n* **Ochrona przed Dispel** — stany **Krwawego Zewu** nie mogą zostać usunięte czarem **Dispel**.\n* **Cele Pulsu** — zdolności **Pulsu** działają tylko na pobliskie wrogie jednostki.\n* **Skalowanie** — obrażenia **Pulsu** skalują się z liczbą jednostek w oddziale.\n\n## Łańcuch Krwawego Zewu\n\n* **Krwawy Zew I** — Hydra poświęca turę, aby zebrać siłę. W następnej rundzie może aktywować **Puls I** albo przejść do **Krwawego Zewu II**. Ten stan trwa 4 rundy.\n* **Krwawy Zew II** — Hydra poświęca turę, aby zebrać większą furię. W następnej rundzie może aktywować **Puls I**, **Puls II** albo przejść do **Krwawego Zewu III**. Ten stan trwa 3 rundy.\n* **Krwawy Zew III** — Hydra wpada w stan podobny do szału do swojego następnego ataku.\n\n## Puls I\n\n* **Efekt** — zadaje 70 obrażeń × liczba Hydr w oddziale pobliskim wrogim jednostkom i zmniejsza ich Szybkość.\n* **Trwałość** — obniżenie Szybkości trwa do końca bitwy, nie może zostać usunięte przez **Dispel** i może łączyć się z innymi efektami obniżającymi Szybkość.\n* **Kumulacja** — obniżenie Szybkości kumuluje się, ale Szybkość nie może spaść poniżej 2.\n* **Hydra** — działa na wrogów w zasięgu 1 heksa i zmniejsza Szybkość o 1.\n* **Hydra Chaosu** — działa na wrogów w zasięgu 2 heksów i zmniejsza Szybkość o 2.\n\n## Puls II\n\n* **Efekt** — zadaje 105 obrażeń × liczba Hydr w oddziale pobliskim wrogim jednostkom i zmniejsza ich Obronę.\n* **Trwałość** — obniżenie Obrony trwa do końca bitwy, nie może zostać usunięte przez **Dispel** i może łączyć się z innymi efektami obniżającymi Obronę.\n* **Kumulacja** — obniżenie Obrony kumuluje się.\n* **Hydra** — działa na wrogów w zasięgu 1 heksa i zmniejsza Obronę o 3.\n* **Hydra Chaosu** — działa na wrogów w zasięgu 2 heksów i zmniejsza Obronę o 4.",
+		"description" : "Hydry zyskują **Reinkarnację**, a Hydry chaosu **Żarłoczność**. Obie zdolności działają automatycznie.\n\n## Hydra — Reinkarnacja\n\n**200 punktów życia** i **20 obrony**\n\n* Raz na bitwę, po śmierci całego oddziału, z każdej pary Hydr z początku bitwy odradza się **jedna Hydra chaosu**.\n* Jeśli początkowa liczba Hydr była nieparzysta, Hydra bez pary ma **20% szans** na powrót jako dodatkowa Hydra chaosu. Taką samą szansę ma samotna Hydra.\n* Przykładowo z oddziału **3 Hydr** odradza się **1 Hydra chaosu**. Szansa na drugą wynosi **20%**.\n* Nowy oddział zajmuje miejsce poległych Hydr i może działać od **następnej rundy**. Zyskuje Żarłoczność i nie może odrodzić się ponownie.\n* Klony i oddziały tymczasowe nie mogą się odrodzić. **Pierścień zapomnienia** blokuje Reinkarnację.\n\n## Hydra chaosu — Żarłoczność\n\n**300 punktów życia** i **25 obrony**\n\n* Każdy dodatkowy oddział wroga trafiony podczas ataku wręcz lub kontrataku zwiększa obrażenia zadawane **każdemu celowi** o **15% obrażeń bazowych**. Premia obejmuje również pierwszy cel.\n* Przy jednym celu premia wynosi zero. Przy **2 celach** każdy otrzymuje **+15%** obrażeń bazowych, a przy **3 celach** każdy otrzymuje **+30%**.\n* Podgląd przed atakiem uwzględnia premię i pokazuje sumę obrażeń. Dziennik bitwy podaje wysokość premii oraz obrażenia zadane poszczególnym oddziałom.\n* Klony Hydr chaosu zachowują Żarłoczność.",
 		"translations" : [
 			"translation/polish.json"
+		]
+	},
+	"scripts" : [
+		"config/hydraEvents.json",
+		"config/chaosDamageEvents.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
 		]
 	}
 }

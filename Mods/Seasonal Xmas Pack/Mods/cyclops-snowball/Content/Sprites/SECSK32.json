@@ -1,0 +1,19 @@
+{
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 33,
+			"file" : "xmas/cyclops-snowball/Ballistics_Basic_32x32.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 34,
+			"file" : "xmas/cyclops-snowball/Ballistics_Advanced_32x32.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 35,
+			"file" : "xmas/cyclops-snowball/Ballistics_Expert_32x32.png"
+		}
+	]
+}

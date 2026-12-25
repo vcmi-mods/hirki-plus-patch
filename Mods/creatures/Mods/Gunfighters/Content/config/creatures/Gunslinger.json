@@ -1,5 +1,8 @@
 {
 	"hota.factory:gunslinger" : {
+		"sound" : {
+			"cast" : "HPPGFCAST.wav"
+		},
 		"abilities" : {
 			"hirkyGunslingerPrecisionCast2" : {
 				"type" : "CASTS",
@@ -33,9 +36,6 @@
 					"stepSize" : 12,
 					"stepValue" : 1
 				}
-			},
-			"hirkyGunslingerNoCastByDefault" : {
-				"type" : "NO_SPELLCAST_BY_DEFAULT"
 			},
 			"hirkyGunslingerPrecision" : {
 				"type" : "SPELLCASTER",
