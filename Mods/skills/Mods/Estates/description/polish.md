@@ -2,7 +2,7 @@
 poprawiają kursy wymiany w Targowiskach. Dochody i premie do kursów wymiany od
 kilku bohaterów sumują się.
 
-## Efekty umiejętnościSkill effects
+## Efekty umiejętności
 
 * **Poziom podstawowy** daje **250 sztuk złota** dziennie. Tylko właściciel
   bohatera korzysta z kursów wymiany jak za **1 dodatkowe Targowisko**.
